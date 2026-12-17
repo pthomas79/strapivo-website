@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>20 website versions | Strapivo</title>
+<link rel="stylesheet" href="/v3/_index/orb.css">
+<script defer src="/v3/_index/orb.js"></script>
+<style>
+@font-face{font-family:Inter;src:url(/v3/_index/fonts/regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/v3/_index/fonts/medium.woff2);font-weight:500 700;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url(/v3/_index/fonts/mono.woff2);font-display:swap}
+:root{--blue:#006FD1;--ink:#0A0A0A;--paper:#F6F9FB;--muted:#536377;--red:#D2452F;--pad:max(5vw,calc((100vw - 1280px)/2))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;letter-spacing:-.015em}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase}
+svg.strapivo-orb{--logo-field-light:#A9D6FF;--logo-field-soft:#3FA0FA;--logo-field-primary:#0082E6;--logo-field-dark:#004288;--logo-field-accent:#006fd1;display:block}
+
+header{padding:0 var(--pad)}
+header .bar{display:flex;align-items:center;justify-content:space-between;min-height:84px}
+.brand{display:flex;align-items:center;gap:6px;font-size:25px;font-weight:500;letter-spacing:-.06em}
+.brand svg{width:38px}
+.bar .tag{font-size:12px;color:var(--muted)}
+
+.hero{padding:56px var(--pad) 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end}
+.hero .kicker{font-size:12px;color:var(--blue);margin:0 0 18px}
+.hero h1{margin:0;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.05em;font-weight:500}
+.hero h1 .dot{color:var(--red)}
+.hero .side{font-size:18px;color:#2b3542;max-width:420px;margin:0}
+
+section{padding:0 var(--pad)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:28px 0 22px}
+.sec-head h2{margin:0;font-size:clamp(26px,3vw,38px);letter-spacing:-.04em;font-weight:500}
+.sec-head .note{font-size:12px;color:var(--muted)}
+
+/* Top picks */
+.picks{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px;align-items:stretch}
+.pick{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 0 rgba(10,10,10,.06),0 18px 40px -28px rgba(10,30,60,.35);transition:transform .25s ease,box-shadow .25s ease}
+.pick:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(10,10,10,.06),0 26px 50px -26px rgba(10,30,60,.45)}
+.pick.lead{background:var(--ink);color:#fff}
+.pick .shot{display:block;overflow:hidden;aspect-ratio:16/10;background:#e9eef3}
+.pick img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.pick .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pick.lead .body{padding:26px 30px 30px}
+.rank{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--blue)}
+.pick.lead .rank{color:#8cc6ff}
+.badge{display:inline-flex;align-items:center;gap:7px;background:var(--red);color:#fff;border-radius:999px;padding:5px 11px;font-size:11px}
+.pick h3{margin:0;font-size:24px;letter-spacing:-.035em;font-weight:500}
+.pick.lead h3{font-size:clamp(28px,2.6vw,38px);line-height:1.05}
+.pick p{margin:0;color:var(--muted);font-size:15px}
+.pick.lead p{color:#c9d3de;font-size:17px;max-width:560px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:11px;color:var(--muted);margin-top:2px}
+.pick.lead .meta{color:#9fb0c2}
+.links{display:flex;gap:8px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.links a{font-size:13px;font-weight:500;padding:7px 13px;border-radius:999px;background:#eef3f8;color:var(--ink)}
+.links a:hover{background:var(--blue);color:#fff}
+.pick.lead .links a{background:#1c2530;color:#fff}
+.pick.lead .links a:hover{background:var(--blue)}
+.links a.primary{background:var(--blue);color:#fff}
+
+/* Filter */
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:500 13px Inter,sans-serif;border:0;border-radius:999px;padding:9px 16px;background:#e9eef3;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.filters button .n{font-family:'JetBrains Mono',monospace;font-size:11px;opacity:.65;margin-left:6px}
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 22px;padding-bottom:70px}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 rgba(10,10,10,.06),0 14px 30px -26px rgba(10,30,60,.4);transition:transform .2s ease}
+.card:hover{transform:translateY(-3px)}
+.card[hidden]{display:none}
+.card .shot{display:block;aspect-ratio:16/10;overflow:hidden;background:#e9eef3}
+.card img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s ease}
+.card:hover img{transform:scale(1.025)}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card .top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}
+.card .num{color:var(--blue);font-size:13px}
+.tone{display:inline-flex;align-items:center;gap:6px}
+.tone::before{content:"";width:7px;height:7px;border-radius:50%;background:#9fb0c2}
+.tone.balanced::before{background:var(--blue)}
+.tone.extravagant::before{background:var(--red)}
+.tone.conservative::before{background:var(--ink)}
+.card h3{margin:0;font-size:19px;letter-spacing:-.03em;font-weight:500;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card h3 .star{font-size:10px;background:#fbeae6;color:var(--red);border-radius:999px;padding:3px 8px;font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
+.card p{margin:0;font-size:14px;color:var(--muted);line-height:1.45}
+.card .by{font-size:11px;color:var(--muted)}
+.card .links{padding-top:8px}
+.card .links a{font-size:12px;padding:6px 11px}
+
+footer{padding:0 var(--pad)}
+footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){
+ .hero{grid-template-columns:1fr;gap:18px;padding-top:36px}
+ .picks{grid-template-columns:1fr}
+ .picks{grid-template-columns:1fr}.pick.lead{grid-column:auto}
+ .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+ .grid{grid-template-columns:1fr;gap:20px}
+ .bar .tag{display:none}
+ .sec-head{flex-direction:column;align-items:flex-start;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="/v3"><svg aria-hidden="true" viewBox="0 0 100 100"><g data-ov-waves></g></svg>Strapivo</a>
+  <span class="tag mono">Website v3 · 20 versions</span>
+</div></header>
+
+<div class="hero">
+  <div>
+    <p class="kicker mono">Strapivo Dynamic Strategy · Website v3</p>
+    <h1>20 versions of<br>the new website<span class="dot">.</span></h1>
+  </div>
+  <p class="side">Each version has a home page, an About page and a Pricing page. Open any of them, and use "All versions" on the page to come back here.</p>
+</div>
+
+<section aria-labelledby="picks-title">
+  <div class="sec-head"><h2 id="picks-title">Top picks</h2><span class="note mono">Ranked 1 to 3</span></div>
+  <div class="picks" id="picks"></div>
+</section>
+
+<section aria-labelledby="all-title">
+  <div class="sec-head">
+    <h2 id="all-title">All 20 versions</h2>
+    <div class="filters" role="group" aria-label="Filter by tone">
+      <button type="button" data-tone="all" aria-pressed="true">All<span class="n">20</span></button>
+      <button type="button" data-tone="conservative" aria-pressed="false">Conservative<span class="n"></span></button>
+      <button type="button" data-tone="balanced" aria-pressed="false">Balanced<span class="n"></span></button>
+      <button type="button" data-tone="extravagant" aria-pressed="false">Extravagant<span class="n"></span></button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer><div class="bar"><span>Strapivo · Internal review of website v3</span><span class="mono">Thumbnails show the top of each home page</span></div></footer>
+
+<script>
+(function(){
+  var V = [
+    {n:'01', s:'01-hero-first', name:'Hero first', tone:'balanced', d:'Opens with "Your strategy. Last updated: just now." and follows one rival offer to Thursday\'s decision.'},
+    {n:'02', s:'02-problem-first', name:'Problem first', tone:'balanced', d:'Opens on the pain, "Set in January. Stale by spring.", then shows one decision at Fennowick Pumps.'},
+    {n:'03', s:'03-case-study-first', name:'Case study first', tone:'balanced', d:'A dark, five-chapter documentary about how Fennowick Pumps decided in one week.'},
+    {n:'04', s:'04-vivo-led', name:'Vivo led', tone:'balanced', d:'Vivo asks the questions and walks you through the page, from "When did you last update your strategy?"'},
+    {n:'05', s:'05-memory-first', name:'Memory first', tone:'balanced', d:'Starts six months later with "Why did we pick Antwerp?" and traces back to how the decision was kept.'},
+    {n:'06', s:'06-editorial', name:'Editorial', tone:'balanced', d:'A magazine cover story about one pump maker, one signal and one decision, in eight short sections.'},
+    {n:'07', s:'07-year-of-thursdays', name:'A year of Thursdays', tone:'extravagant', d:'Scroll through 52 Thursdays at one company while its January plan slowly stops being true.'},
+    {n:'08', s:'08-radar-interface', name:'Radar interface', tone:'extravagant', d:'The home page is a live radar. Sort market signals and watch one become decision SDS-2026-014.'},
+    {n:'09', s:'09-keynote', name:'Keynote', tone:'extravagant', d:'Nine full-screen scenes, one message each, with Vivo changing size as one signal becomes a decision.'},
+    {n:'10', s:'10-boardroom', name:'Boardroom', tone:'conservative', d:'Strapivo laid out as a board paper, with numbered sections and exhibits a CFO would sign.'},
+    {n:'11', s:'11-data-story', name:'Data story', tone:'balanced', d:'A newspaper-style explainer that follows one piece of news through six charts.'},
+    {n:'12', s:'12-dark-observatory', name:'Dark observatory', tone:'extravagant', d:'A deep navy night sky of drifting sources, narrowed through Vivo to the one signal that matters.'},
+    {n:'13', s:'13-sketchbook', name:'Sketchbook', tone:'extravagant', d:'An ink sketchbook that draws itself as you scroll, with Vivo\'s blue ring as the only colour.'},
+    {n:'14', s:'14-swiss-grid', name:'Swiss grid', tone:'balanced', d:'A Swiss poster layout with ink bands, giant section numbers and a colour for each of the five answers.'},
+    {n:'15', s:'15-3d-orb', name:'3D orb', tone:'extravagant', d:'Vivo as a living 3D ring of strands, with thousands of dots that react as you scroll.'},
+    {n:'16', s:'16-product-tour', name:'Product tour', tone:'conservative', d:'A step-by-step tour with clean product screens from Fennowick Pumps and a pricing table.'},
+    {n:'17', s:'17-straight-to-the-point', name:'Straight to the point', tone:'conservative', d:'A one-page pitch a leadership team can read in under a minute, with pricing in plain sight.'},
+    {n:'18', s:'18-enterprise-trust', name:'Enterprise trust', tone:'conservative', d:'Built for boards: what changed, who decided and why, plus portfolio pricing by business.'},
+    {n:'19', s:'19-ambition-magnet', name:'Ambition magnet', tone:'extravagant', d:'Vivo holds the Ambition and pulls in relevant news, while noise slides off. You can drag the headlines.'},
+    {n:'20', s:'20-award-showpiece', name:'Award showpiece', tone:'extravagant', d:'A dark stage where thousands of dots morph as you scroll, following one red dot to a decision.'}
+  ];
+  var PICKS = [
+    {s:'09-keynote', label:'Top pick', why:'One clear message per screen, Vivo as the orb on every beat, and a strong keynote feel that still reads as a serious product.'},
+    {s:'01-hero-first', label:'Runner-up', why:'The agreed hero line, calm and trustworthy, and it walks a buyer through one decision from start to finish.'},
+    {s:'15-3d-orb', label:'Third', why:'The most striking Vivo, a living 3D ring, with the agreed hero line and plain section headlines.'}
+  ];
+  function links(s, primary){
+    return '<div class="links"><a'+(primary?' class="primary"':'')+' href="/v3/'+s">Home</a><a href="/v3/'+s+'/about">About</a><a href="/v3/'+s+'/pricing">Pricing</a></div>';
+  }
+  function find(s){ for (var i=0;i<V.length;i++) if (V[i].s===s) return V[i]; }
+  var picks = document.getElementById('picks');
+  PICKS.forEach(function(p, i){
+    var v = find(p.s);
+    var el = document.createElement('article');
+    el.className = 'pick' + (i===0?' lead':'');
+    el.innerHTML = '<a class="shot" href="/v3/'+v.s"><img src="/v3/_index/thumbs/'+v.s+'.jpg" alt="Home page of version '+v.n+', '+v.name+'" width="720" height="450"></a>'
+      + '<div class="body"><div class="rank mono">' + (i===0 ? '<span class="badge">Our pick for nailed it</span>' : '') + '<span>'+p.label+' · '+v.n+'</span></div>'
+      + '<h3>'+v.name+'</h3><p>'+p.why+'</p>'
+      + '<div class="meta mono"><span class="tone '+v.tone+'">'+v.tone+'</span></div>'
+      + links(v.s, i===0) + '</div>';
+    picks.appendChild(el);
+  });
+  var grid = document.getElementById('grid');
+  V.forEach(function(v){
+    var pick = PICKS.map(function(p){return p.s;}).indexOf(v.s);
+    var el = document.createElement('article');
+    el.className = 'card'; el.dataset.tone = v.tone;
+    el.innerHTML = '<a class="shot" href="/v3/'+v.s"><img src="/v3/_index/thumbs/'+v.s+'.jpg" alt="Home page of version '+v.n+', '+v.name+'" loading="lazy" width="720" height="450"></a>'
+      + '<div class="body"><div class="top"><span class="num mono">'+v.n+'</span><span class="tone mono '+v.tone+'">'+v.tone+'</span></div>'
+      + '<h3>'+v.name + (pick===0?' <span class="star">Top pick</span>':'') + '</h3>'
+      + '<p>'+v.d+'</p>'
+      + links(v.s, false) + '</div>';
+    grid.appendChild(el);
+  });
+  var buttons = document.querySelectorAll('.filters button');
+  buttons.forEach(function(b){
+    var t = b.dataset.tone;
+    if (t!=='all') b.querySelector('.n').textContent = V.filter(function(v){return v.tone===t;}).length;
+    b.addEventListener('click', function(){
+      buttons.forEach(function(x){x.setAttribute('aria-pressed', x===b ? 'true':'false');});
+      grid.querySelectorAll('.card').forEach(function(c){ c.hidden = !(t==='all' || c.dataset.tone===t); });
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strapivo · The Fennowick case, a short documentary</title>
+<meta name="description" content="A rival changed the rules on Monday. By Thursday, Fennowick had decided. A short case in five chapters about an illustrative pump maker, and the product that got it there.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/v3/03-case-study-first/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function(){var d=document.documentElement;d.className+=' js';
+var s=/[?&]static=1/.test(location.search)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+if(s)d.className+=' static';})();
+</script>
+<link rel="stylesheet" href="/v3/03-case-study-first/assets/site.css">
+<style>
+/* ---------- opening: the first frame of the film ---------- */
+.open{position:relative;background:#07090C;color:#fff;overflow:hidden}
+.open .lbar{position:relative;z-index:4;background:#000}
+.open .frame{position:relative;min-height:max(660px,calc(100svh - 72px - 92px));max-height:900px;display:flex;align-items:flex-end;background:radial-gradient(120% 90% at 70% 40%,#121A24 0%,#07090C 70%)}
+.open canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.open .frame > .wrap{position:relative;z-index:2;width:100%}
+.open-copy{max-width:660px;padding:64px 0 60px}
+.open .kick{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:26px}
+.open .kick b{color:#07090C;background:#fff;font-weight:500;padding:5px 9px 4px;border-radius:3px}
+.open h1{color:#fff;font-size:clamp(38px,4.3vw,64px);letter-spacing:-.04em;line-height:1.02}
+.open h1 em{font-style:normal;color:var(--az2)}
+.open .lede{margin-top:26px;font-size:clamp(17px,1.45vw,20px);color:rgba(255,255,255,.72);max-width:48ch;line-height:1.5}
+.open .acts{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.open .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.open .btn.ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.thumb-row{margin-top:38px;display:flex;align-items:center;gap:18px}
+.thumb{position:relative;flex:none;width:200px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.18);cursor:default}
+.thumb .film{position:absolute;inset:0;background:radial-gradient(circle at 30% 40%,rgba(63,160,250,.3),transparent 55%),radial-gradient(rgba(255,255,255,.3) 1px,transparent 1.3px) 0 0/9px 9px}
+.thumb .vivo{position:absolute;right:-26px;bottom:-30px;width:110px;height:110px;opacity:.9}
+.thumb .play{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.thumb .play::after{content:"";margin-left:4px;border-left:14px solid var(--az);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.thumb .soon{position:absolute;left:9px;top:8px;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:rgba(255,255,255,.75);text-transform:uppercase}
+.thumb-row .t1{font-weight:500;font-size:16px;color:#fff}
+.thumb-row .t2{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-top:4px}
+.open .mark{position:absolute;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);pointer-events:none;white-space:nowrap}
+.open .cap-end{bottom:22px;right:var(--pad);opacity:0;transition:opacity .8s}
+.open.landed .cap-end{opacity:1}
+.open .cap-end b{color:#FF8A70;font-weight:500}
+.sig{position:absolute;z-index:3;left:0;top:0;opacity:0;transition:opacity .8s .1s;pointer-events:none}
+.open.landed .sig{opacity:1}
+.sig .pulse{position:absolute;left:-17px;top:-17px;width:34px;height:34px;border-radius:50%;border:1.5px solid #EB5A40;animation:pulse 2.4s ease-out infinite}
+.static .sig .pulse{animation:none;opacity:.6}
+@keyframes pulse{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.sig .card{position:absolute;left:26px;top:-28px;width:290px;background:#fff;border-radius:6px;padding:12px 14px 13px;box-shadow:0 20px 50px -20px rgba(0,0,0,.8);border-left:3px solid var(--red)}
+.sig .card .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.sig .card .h{font-size:15px;font-weight:500;color:var(--ink);line-height:1.3;margin-top:5px}
+.sig.flip .card{left:auto;right:26px}
+@media (max-width:860px){
+  .open .frame{min-height:0;max-height:none;align-items:flex-start}
+  .open-copy{padding:40px 0 420px}
+  .thumb{width:150px}
+  .thumb-row{margin-top:30px}
+  .sig .card{width:220px;top:-24px}
+  .sig .card .h{font-size:14px}
+  .open .cap-end{bottom:18px;left:var(--pad);right:var(--pad);white-space:normal;line-height:1.6}
+  .open .lbar .hide-sm{display:none}
+}
+
+/* ---------- trusted by ---------- */
+.trusted{padding:44px 0 60px;background:var(--paper)}
+.trusted .eyebrow{margin-bottom:24px}
+.tgrid{display:grid;grid-template-columns:140px 1fr;gap:44px;align-items:center}
+.tgrid .lego{width:140px;opacity:.85}
+.trows{display:grid;grid-template-columns:repeat(8,1fr);gap:26px 30px;align-items:center}
+.trows .c{height:38px;display:flex;align-items:center;justify-content:center}
+.trows img{max-height:38px;max-width:100%;object-fit:contain;opacity:.62;filter:grayscale(1)}
+@media (max-width:860px){
+  .trusted{padding:30px 0 44px}
+  .tgrid{grid-template-columns:1fr;gap:20px}
+  .tgrid .lego{width:84px}
+  .trows{grid-template-columns:repeat(4,1fr);gap:16px 16px}
+  .trows .c{height:28px}.trows img{max-height:28px}
+}
+
+/* ---------- the film ---------- */
+.film{position:relative;background:#07090C}
+.chap{position:relative}
+/* chapter title card */
+.card-t{position:relative;color:#fff;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
+.card-t .lbar{border-bottom:1px solid rgba(255,255,255,.08)}
+.card-t .body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:end;padding-top:clamp(70px,9vw,130px);padding-bottom:clamp(70px,9vw,120px)}
+.card-t .num{font-size:clamp(150px,21vw,330px);line-height:.78;font-weight:500;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(169,214,255,.5);font-feature-settings:"tnum"}
+.card-t .when{font-family:var(--mono);font-size:clamp(20px,2.1vw,30px);color:var(--az2);letter-spacing:-.01em;display:flex;align-items:center;gap:14px}
+.card-t .when::before{content:"";width:11px;height:11px;border-radius:50%;background:#EB5A40;flex:none}
+.card-t .date{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-top:10px}
+.card-t h2{color:#fff;font-size:clamp(36px,4.6vw,68px);letter-spacing:-.035em;line-height:1.02;margin-top:clamp(26px,3vw,40px);max-width:17ch}
+.card-t p{margin-top:22px;font-size:clamp(17px,1.4vw,20px);color:rgba(255,255,255,.7);max-width:52ch;line-height:1.55}
+@media (max-width:860px){
+  .card-t .body{grid-template-columns:1fr;gap:18px;padding-top:56px;padding-bottom:64px}
+  .card-t .num{font-size:120px;-webkit-text-stroke-width:1.2px}
+}
+/* the footage stage */
+.stage{background:#11171F;padding:clamp(60px,7vw,100px) 0 clamp(60px,7vw,96px);position:relative}
+.cam{display:flex;justify-content:space-between;gap:16px;max-width:1180px;margin:0 auto 22px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);white-space:nowrap}
+.cam b{color:#fff;font-weight:500}
+.cam .rec{display:inline-flex;gap:8px;align-items:center}
+.cam .rec::before{content:"";width:7px;height:7px;border-radius:50%;background:#EB5A40}
+.shot{position:relative;max-width:1180px;margin:0 auto}
+.shot .vf{position:absolute;inset:-16px;pointer-events:none;z-index:1;--c:rgba(255,255,255,.4);
+  background:
+    linear-gradient(var(--c),var(--c)) 0 0/26px 1.5px no-repeat,linear-gradient(var(--c),var(--c)) 0 0/1.5px 26px no-repeat,
+    linear-gradient(var(--c),var(--c)) 100% 0/26px 1.5px no-repeat,linear-gradient(var(--c),var(--c)) 100% 0/1.5px 26px no-repeat,
+    linear-gradient(var(--c),var(--c)) 0 100%/26px 1.5px no-repeat,linear-gradient(var(--c),var(--c)) 0 100%/1.5px 26px no-repeat,
+    linear-gradient(var(--c),var(--c)) 100% 100%/26px 1.5px no-repeat,linear-gradient(var(--c),var(--c)) 100% 100%/1.5px 26px no-repeat}
+.shot .l3{left:-18px;bottom:-30px;z-index:5}
+.shot .l3 .who{font-size:16px;padding:10px 16px 9px}
+.shot .l3 .what{font-size:11px;padding:7px 16px}
+.stage .sub{margin-top:64px}
+@media (max-width:760px){.shot .vf{inset:-9px}.shot .l3{left:-6px;bottom:-34px}.stage .sub{margin-top:58px;font-size:16px}.cam{font-size:10px}.cam .hide-sm{display:none}}
+
+/* the app screen around the footage */
+.app{display:grid;grid-template-columns:212px minmax(0,1fr);background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.06);position:relative}
+.app-side{background:#F4F7FA;border-right:1px solid var(--n100);padding:16px 12px 18px;display:flex;flex-direction:column;gap:4px}
+.app-side .dots{display:flex;gap:6px;padding:2px 6px 16px}
+.app-side .dots i{width:10px;height:10px;border-radius:50%;background:var(--n200)}
+.app-side .co{display:flex;gap:10px;align-items:center;padding:6px 8px 16px;font-size:14px;font-weight:500;color:var(--ink)}
+.app-side .co span:first-child{display:grid;place-items:center;width:28px;height:28px;border-radius:7px;background:var(--navy);color:#fff;font-size:13px;flex:none}
+.app-side .co small{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--n500);font-weight:400}
+.app-side .it{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:7px;font-size:14px;color:var(--n600)}
+.app-side .it i{width:7px;height:7px;border-radius:2px;background:var(--n300);flex:none}
+.app-side .it.on{background:#fff;color:var(--ink);font-weight:500;box-shadow:0 0 0 1px rgba(20,27,36,.08)}
+.app-side .it.on i{background:var(--az)}
+.app-side .it em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:10.5px;color:#fff;background:var(--az);border-radius:9px;padding:1px 6px}
+.app-side .vv{margin-top:auto;display:flex;gap:10px;align-items:center;padding:14px 8px 0;border-top:1px solid var(--n200);font-size:13px;color:var(--navy);line-height:1.3}
+.app-side .vv .vivo{width:30px;height:30px;flex:none}
+.app-side .vv small{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--n500)}
+.app-top{display:flex;align-items:center;gap:14px;padding:14px 24px;border-bottom:1px solid var(--n100)}
+.app-top .crumbs{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--n500);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-top .crumbs b{color:var(--ink);font-weight:500}
+.app-top .sp{flex:1}
+.app-top .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--n600);background:var(--n100);padding:5px 9px;border-radius:4px;white-space:nowrap}
+.app-top .who{display:flex}
+.app-top .who i{width:24px;height:24px;border-radius:50%;background:var(--n200);box-shadow:0 0 0 2px #fff;margin-left:-6px}
+.app-top .who i:nth-child(2){background:var(--sky2)}.app-top .who i:nth-child(3){background:var(--n300)}
+.app-main{padding:clamp(20px,2.6vw,34px);min-width:0}
+.app-main .h{font-size:clamp(20px,1.9vw,26px);font-weight:500;letter-spacing:-.02em;color:var(--ink);line-height:1.2}
+.app-main .hk{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--n500);margin-bottom:8px}
+@media (max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.app-side{display:none}.app-top{padding:12px 16px}.app-top .who{display:none}}
+
+/* ch1 news stream */
+.wire{position:relative;padding:8px 0}
+.wire .win{padding:0}
+.wire-body{position:relative;height:430px;overflow:hidden}
+.wire-body::before,.wire-body::after{content:"";position:absolute;left:0;right:0;height:70px;z-index:2;pointer-events:none}
+.wire-body::before{top:0;background:linear-gradient(#fff,rgba(255,255,255,0))}
+.wire-body::after{bottom:0;background:linear-gradient(rgba(255,255,255,0),#fff)}
+.wire-list{list-style:none;margin:0;padding:0 22px;animation:wire 40s linear infinite}
+.static .wire-list{animation:none;transform:translateY(-140px)}
+@keyframes wire{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.wire-list li{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--n100);font-size:15px;color:var(--n400)}
+.wire-list li .tm{font-family:var(--mono);font-size:11.5px;color:var(--n400)}
+.wire-list li .src{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--n300)}
+.wire-hit{position:absolute;z-index:3;left:-18px;right:-18px;top:50%;transform:translateY(-50%);background:#fff;border-radius:10px;padding:20px 22px 20px 24px;box-shadow:0 0 0 1px rgba(20,27,36,.1),0 30px 60px -26px rgba(20,40,70,.45);border-left:4px solid var(--red)}
+.wire-hit .k{display:flex;gap:12px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.wire-hit .k i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block}
+.wire-hit .h{font-size:clamp(19px,1.9vw,25px);font-weight:500;line-height:1.22;color:var(--ink);margin-top:8px;letter-spacing:-.015em}
+.wire-hit .s{font-size:14.5px;color:var(--n600);margin-top:8px}
+.wire-cap{margin-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--n500);text-align:right}
+@media (max-width:600px){.wire-body{height:360px}.wire-hit{left:-8px;right:-8px;padding:16px 16px 16px 18px}.wire-list li{grid-template-columns:48px 1fr;font-size:14px}.wire-list li .src{display:none}}
+
+/* ch2 radar */
+.radar{position:relative;max-width:620px;margin-left:auto}
+.radar svg{display:block;width:100%;height:auto;overflow:visible}
+.radar .core{position:absolute;left:50%;top:50%;width:43%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center}
+.radar .core .vivo{position:absolute;inset:0}
+.radar .amb{position:relative;text-align:center;width:60%}
+.radar .amb .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--az);text-transform:uppercase}
+.radar .amb .q{font-size:clamp(12px,1.15vw,16px);line-height:1.28;font-weight:500;color:var(--ink);margin-top:6px;letter-spacing:-.01em}
+.radar .amb .co{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--n500);text-transform:uppercase;margin-top:8px}
+.radar .rcard{position:absolute;left:-4%;top:2%;width:44%;background:#fff;border-radius:8px;padding:11px 13px 12px;box-shadow:0 0 0 1px rgba(20,27,36,.1),0 18px 40px -22px rgba(20,40,70,.35);border-left:3px solid var(--red)}
+.radar .rcard .k{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.radar .rcard .h{font-size:14px;font-weight:500;line-height:1.3;color:var(--ink);margin-top:4px}
+.radar .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;fill:var(--n500);text-transform:uppercase}
+.radar .rim-note{position:absolute;right:0;top:0;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--n500);text-align:right;line-height:1.6}
+@media (max-width:600px){.radar .amb{width:66%}.radar .amb .k,.radar .amb .co{display:none}.radar .amb .q{font-size:11.5px}.radar .rim-note{display:none}}
+.radar .rim-note i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--az4);vertical-align:-1px;margin-right:6px}
+.link-line{stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.4s .5s ease}
+.in .link-line,.static .link-line{stroke-dashoffset:0}
+.crit{margin-top:34px;max-width:620px;margin-left:auto}
+.crit .eyebrow{margin-bottom:12px}
+.crit ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.crit li{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center;padding:13px 16px;border-radius:8px;background:var(--paper);font-size:15.5px;color:var(--n500);transition:background .6s 1.2s,color .6s 1.2s}
+.crit li .no{font-family:var(--mono);font-size:12px;color:var(--n400)}
+.crit li .v{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--n400);white-space:nowrap}
+.crit li.hit{background:var(--sky);color:var(--ink);font-weight:500}
+.crit li.hit .v{color:var(--az)}
+.crit li.hit .no{color:var(--az)}
+.js:not(.static) .crit:not(.in) li.hit{background:var(--paper);color:var(--n500);font-weight:400}
+.js:not(.static) .crit:not(.in) li.hit .v{color:var(--n400)}
+@media (max-width:600px){.radar{margin-top:92px}.radar .rcard{width:88%;left:0;top:-92px}.radar .rcard .h{font-size:12.5px}.crit li{grid-template-columns:20px 1fr;font-size:14.5px}.crit li .v{grid-column:2}}
+
+/* ch3 inbox */
+.inbox .tabs{display:flex;gap:4px;padding:12px 16px 0;border-bottom:1px solid var(--n100);overflow-x:auto;scrollbar-width:none}
+.inbox .tab{display:flex;gap:7px;align-items:center;padding:9px 11px 11px;font-size:14px;color:var(--n500);white-space:nowrap;position:relative}
+.inbox .tab.on{color:var(--ink);font-weight:500}
+.inbox .tab.on::after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:2px;background:var(--az);border-radius:2px}
+.inbox .cnt{display:inline-grid;font-family:var(--mono);font-size:11px;min-width:20px;height:18px;padding:0 5px;border-radius:9px;background:var(--n100);color:var(--n600);place-items:center}
+.inbox .cnt i{font-style:normal;grid-area:1/1;opacity:0;transition:opacity .3s}
+.inbox .rows{padding:18px 18px 20px;display:grid;gap:12px}
+.inbox .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:center}
+.inbox .item{border-radius:9px;padding:12px 15px 13px;background:#fff;box-shadow:0 0 0 1px rgba(20,27,36,.12);border-left:3px solid var(--n300);transition:border-color .5s,box-shadow .5s,transform .5s}
+.inbox .st{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--n500);display:grid}
+.inbox .st span{grid-area:1/1;transition:opacity .35s}
+.inbox .st .b{opacity:0}
+.inbox .it{font-size:15px;font-weight:500;color:var(--ink);margin-top:4px;line-height:1.3}
+.inbox .is{font-size:13px;color:var(--n500);margin-top:2px}
+.inbox .out{display:flex;gap:12px;align-items:flex-start;opacity:0;transform:translateX(-10px);transition:opacity .6s,transform .6s}
+.inbox .out svg{flex:none;margin-top:2px}
+.inbox .o1{font-size:14.5px;font-weight:500;color:var(--ink);line-height:1.35}
+.inbox .o2{font-size:13px;color:var(--n500);margin-top:2px}
+.inbox .row.filt .item{background:repeating-linear-gradient(90deg,transparent 0 6px,transparent 6px 12px);box-shadow:none;border:1.5px dashed var(--n300);border-left-width:1.5px}
+.inbox .row.filt .noise{height:22px;margin-top:6px;background:radial-gradient(var(--n300) 1.2px,transparent 1.5px) 0 0/13px 9px}
+.inbox .row.filt .out{opacity:1;transform:none}
+/* state changes */
+.inbox.s1 .r1 .item{border-left-color:var(--az);box-shadow:0 0 0 1px rgba(0,111,209,.35),0 14px 30px -18px rgba(0,111,209,.5)}
+.inbox.s1 .r1 .st .a,.inbox.s2 .r2 .st .a,.inbox.s3 .r3 .st .a{opacity:0}
+.inbox.s1 .r1 .st .b,.inbox.s2 .r2 .st .b,.inbox.s3 .r3 .st .b{opacity:1}
+.inbox.s1 .r1 .st{color:var(--az)}
+.inbox.s1 .r1 .out,.inbox.s2 .r2 .out,.inbox.s3 .r3 .out{opacity:1;transform:none}
+.inbox.s2 .r2 .item{border-left-color:var(--ink)}
+.inbox.s2 .r2 .st{color:var(--ink)}
+.inbox.s3 .r3 .item{border-left-color:var(--n500)}
+.inbox .c-new .k0{opacity:1}
+.inbox.s1 .c-new .k0{opacity:0}.inbox.s1 .c-new .k1{opacity:1}
+.inbox.s2 .c-new .k1{opacity:0}.inbox.s2 .c-new .k2{opacity:1}
+.inbox.s3 .c-new .k2{opacity:0}.inbox.s3 .c-new .k3{opacity:1}
+.inbox .c1 .k0,.inbox .c2 .k0,.inbox .c3 .k0{opacity:1}
+.inbox.s1 .c1 .k0,.inbox.s2 .c2 .k0,.inbox.s3 .c3 .k0{opacity:0}
+.inbox.s1 .c1 .k1,.inbox.s2 .c2 .k1,.inbox.s3 .c3 .k1{opacity:1}
+.inbox.s1 .c1{background:var(--sky2);color:var(--az)}
+.inbox-foot{display:flex;justify-content:space-between;gap:16px;padding:13px 18px;border-top:1px solid var(--n100);background:#FBFCFD;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--n500)}
+.inbox-foot b{color:var(--az);font-weight:500}
+.inbox-foot .nx{opacity:0;transition:opacity .6s}
+.inbox.done .inbox-foot .nx{opacity:1}
+.rules{margin-top:26px;display:grid;gap:10px;max-width:46ch}
+.rules div{display:grid;grid-template-columns:96px 1fr;gap:12px;font-size:15.5px;color:var(--n700);align-items:baseline}
+.rules span{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink);font-weight:500}
+.rules div:first-child span{color:var(--az)}
+@media (max-width:600px){.inbox .tabs{padding:10px 8px 0;gap:0;flex-wrap:wrap}.inbox .tab{padding:8px 7px 10px;font-size:12.5px;gap:5px}.inbox .row{grid-template-columns:1fr;gap:8px}.inbox .out{padding-left:6px}.inbox .rows{padding:14px 12px 16px}.inbox-foot{flex-direction:column;gap:4px}}
+
+/* ch4 session */
+.sess .body{padding:22px 24px 26px}
+.sess .agenda .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--n500)}
+.sess .agenda .h{font-size:19px;font-weight:500;color:var(--ink);line-height:1.3;margin-top:6px;letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:5px;background:var(--n100);color:var(--n600)}
+.chip.az{background:var(--sky2);color:var(--az)}
+.propose{display:flex;gap:14px;align-items:flex-start;margin-top:20px;padding:15px 16px;border-radius:9px;background:var(--paper)}
+.propose .vivo{width:34px;height:34px;flex:none}
+.propose .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--az)}
+.propose p{font-size:15px;color:var(--navy);margin-top:3px;line-height:1.45}
+.stance-q{margin-top:24px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--n500)}
+.stances{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-size:clamp(20px,2vw,28px);letter-spacing:-.02em;line-height:1.25}
+.stances span{color:var(--n300);position:relative;transition:color .35s}
+.stances span::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;border-radius:2px;background:var(--az);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.sess.s1 .stances span:nth-child(1),.sess.s2 .stances span:nth-child(3),.sess.s3 .stances span:nth-child(4),.sess.s4 .stances span:nth-child(5){color:var(--n600)}
+.sess.s5 .stances span{color:var(--n300)}
+.sess.s5 .stances span.pick{color:var(--az)}
+.sess.s5 .stances span.pick::after{transform:scaleX(1)}
+.record{margin-top:24px;padding-top:22px;border-top:2px solid var(--ink);opacity:0;transform:scale(1.04);transform-origin:left top;transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.sess.s6 .record{opacity:1;transform:none}
+.record .num{font-family:var(--mono);font-weight:500;font-size:clamp(30px,3.6vw,50px);color:var(--az);letter-spacing:-.01em;line-height:1}
+.record .meta{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--n600);margin-top:10px}
+.record .meta b{color:var(--ink);font-weight:500}
+.record p{font-size:16px;color:var(--ink);margin-top:10px;line-height:1.45;max-width:46ch}
+@media (max-width:600px){.sess .body{padding:18px 16px 22px}.stances{gap:4px 16px}}
+
+/* ch5 memory */
+.mem{display:grid;gap:16px;max-width:640px;margin-left:auto}
+.ask{align-self:end;justify-self:end;max-width:86%;background:var(--ink);color:#fff;border-radius:14px 14px 4px 14px;padding:16px 20px;font-size:clamp(16px,1.5vw,19px);line-height:1.4;font-weight:500;letter-spacing:-.01em}
+.ask .k{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--az2);margin-bottom:6px;font-weight:400}
+.ans .body{padding:20px 22px 22px}
+.ans .lead{display:flex;gap:12px;align-items:center;font-size:15px;color:var(--navy)}
+.ans .lead .vivo{width:30px;height:30px;flex:none}
+.ans .num{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--az);font-weight:500;margin-top:16px}
+.ans dl{margin:12px 0 0;display:grid;grid-template-columns:118px 1fr;gap:0}
+.ans dt,.ans dd{padding:11px 0;border-top:1px solid var(--n100);margin:0;font-size:15px;line-height:1.45}
+.ans dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--n500);padding-top:14px}
+.ans dd{color:var(--ink)}
+.ans dd .src{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--az);background:var(--sky);padding:2px 6px;border-radius:4px;margin-left:6px;vertical-align:1px}
+.ans .typing{display:flex;gap:5px;padding:6px 0}
+.ans .typing i{width:6px;height:6px;border-radius:50%;background:var(--n300);animation:blink 1s infinite}
+.ans .typing i:nth-child(2){animation-delay:.15s}.ans .typing i:nth-child(3){animation-delay:.3s}
+@keyframes blink{50%{background:var(--az4)}}
+.mem .ans .full{display:none}
+.mem.s1 .ans .full{display:block;animation:fadein .6s}
+.mem.s1 .ans .typing{display:none}
+.mem .ans{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.mem.s0 .ans,.mem.s1 .ans,.static .mem .ans{opacity:1;transform:none}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.span-6{display:flex;align-items:center;gap:14px;margin-top:30px;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--n500);max-width:46ch}
+.span-6 .ln{flex:1;height:4px;background:radial-gradient(circle,var(--az4) 1.4px,transparent 1.6px) 0 0/10px 4px repeat-x}
+.span-6 b{color:var(--ink);font-weight:500}
+@media (max-width:600px){.ans dl{grid-template-columns:1fr}.ans dt{padding-bottom:0;border-top:1px solid var(--n100)}.ans dd{border-top:0;padding-top:4px}.ask{max-width:100%}}
+
+
+/* player bar */
+.player{position:sticky;bottom:0;z-index:40;background:var(--ink);color:#fff}
+.player .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.player .pl{display:flex;gap:10px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.6);white-space:nowrap}
+.player .pl i{width:0;height:0;border-left:9px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.player .now{font-size:14px;font-weight:500;white-space:nowrap;min-width:190px}
+.player .now span{font-family:var(--mono);color:var(--az2);margin-right:8px;font-weight:400}
+.player .track{flex:1;display:flex;gap:4px;align-items:center}
+.player .track a{flex:1;height:22px;display:flex;align-items:center;cursor:pointer}
+.player .track a span{display:block;width:100%;height:4px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden}
+.player .track a span b{display:block;height:100%;width:0;background:var(--az4)}
+.player .tcode{font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.75);white-space:nowrap}
+.static .player .track a span b{width:100%}
+.static .player{position:relative}
+@media (max-width:760px){.player .pl{display:none}.player .now{min-width:0;font-size:13px}.player .wrap{gap:12px;height:54px}.player .tcode{font-size:11px}}
+
+
+/* ---------- footage overrides ---------- */
+.wire{padding:0}
+.wire .win{box-shadow:0 40px 90px -30px rgba(0,0,0,.75);border-radius:10px}
+.wire-body{height:500px}
+.wire-hit{left:50%;right:auto;width:min(700px,90%);transform:translate(-50%,-50%);padding:24px 26px 24px 28px}
+.wire-hit .h{font-size:clamp(20px,2.1vw,30px)}
+.wire-hit .s{font-size:15.5px}
+@media (max-width:600px){.wire-body{height:400px}.wire-hit{width:94%;padding:16px 16px 16px 18px}}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,4vw,60px);align-items:center}
+.rgrid .radar{margin:0;max-width:560px}
+.rgrid .crit{margin:22px 0 0;max-width:none}
+.rgrid .sig2{border-left:3px solid var(--red);padding:2px 0 2px 16px}
+.rgrid .sig2 .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+.rgrid .sig2 .t{font-size:clamp(18px,1.6vw,22px);font-weight:500;color:var(--ink);line-height:1.25;margin-top:6px;letter-spacing:-.015em}
+.rgrid .sig2 .s{font-size:14.5px;color:var(--n600);margin-top:6px}
+@media (max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}.rgrid .radar{max-width:520px}}
+.inbox .app-main{padding:0}
+.inbox .tabs{padding:14px 20px 0}
+.inbox .rows{padding:22px 24px 24px;gap:14px}
+.inbox .item{padding:14px 17px 15px}
+.inbox .it{font-size:16px}
+.inbox-foot{padding:14px 24px}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.4vw,48px)}
+.sess .app-main .propose{margin-top:22px}
+.sess .stance-q{margin-top:0}
+.sess .stances{font-size:clamp(22px,2.3vw,32px)}
+.sess .record{margin-top:26px}
+@media (max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr);gap:26px}}
+.mem{max-width:820px;margin:0 auto}
+.mem .ans{border-radius:10px;box-shadow:0 0 0 1px rgba(20,27,36,.1),0 20px 40px -28px rgba(20,40,70,.35);overflow:hidden}
+.mem .ans .body{padding:22px 24px 24px}
+
+/* ---------- what you just watched ---------- */
+.take{padding:clamp(90px,11vw,150px) 0 clamp(70px,9vw,120px)}
+.take h2{font-size:clamp(34px,4.2vw,60px);letter-spacing:-.035em;max-width:21ch}
+.take .lede{margin-top:24px;font-size:clamp(17px,1.45vw,20px);color:var(--n700);max-width:58ch}
+.years{margin-top:clamp(48px,6vw,80px);display:grid;gap:30px}
+.yr .lab{display:flex;justify-content:space-between;gap:14px;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--n500);margin-bottom:12px}
+.yr .lab b{color:var(--ink);font-weight:500}
+.yr .lab.az b{color:var(--az)}
+.wk{display:grid;grid-template-columns:repeat(52,1fr);gap:4px;align-items:center}
+.wk i{display:block;aspect-ratio:1;border-radius:50%;background:var(--n200);transition:background .3s}
+.wk.annual i:last-child{background:var(--ink);transform:scale(1.5)}
+.wk.weekly i{background:var(--az4)}
+.wk.weekly i.me{background:var(--red);box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--red);transform:scale(1.15)}
+.js:not(.static) .wk.weekly:not(.in) i{background:var(--n200)}
+.wk.weekly.in i{transition-delay:calc(var(--k) * 18ms)}
+.yr .ann{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:14px;color:var(--n600)}
+.yr .ann b{font-weight:500;color:var(--red)}
+@media (max-width:600px){.wk{grid-template-columns:repeat(26,1fr);gap:4px 3px}.yr .ann{flex-direction:column;gap:2px}}
+/* contact sheet of the five chapters */
+.sheet{margin-top:clamp(60px,8vw,100px);background:#07090C;border-radius:8px;padding:16px 16px 14px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.sheet a{display:flex;flex-direction:column;text-decoration:none;color:#fff;background:#151C25;border-radius:4px;padding:16px 16px 18px;min-height:168px;position:relative;transition:background .2s}
+.sheet a:hover{background:#1D2733}
+.sheet .n{font-size:44px;line-height:1;font-weight:500;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(169,214,255,.6)}
+.sheet .t{font-size:15.5px;font-weight:500;line-height:1.3;margin-top:auto;padding-top:16px}
+.sheet .w{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--az2);margin-top:8px}
+.sheet-foot{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);padding:6px 2px 0}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sheet a{min-height:130px}.sheet a:last-of-type{grid-column:1/-1}}
+
+/* ---------- you stay in charge ---------- */
+.trust{background:#07090C;color:#fff;padding:clamp(90px,11vw,150px) 0}
+.trust .eyebrow{color:rgba(255,255,255,.55);margin-bottom:22px}
+.trust .eyebrow b{color:var(--az2)}
+.trust-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(40px,6vw,96px);align-items:center}
+.trust h2{color:#fff;font-size:clamp(34px,4.2vw,60px);letter-spacing:-.035em;max-width:16ch}
+.trust p{margin-top:22px;font-size:clamp(17px,1.4vw,19px);color:rgba(255,255,255,.72);max-width:46ch}
+.stamps{display:flex;flex-wrap:wrap;gap:16px 14px;justify-content:flex-start}
+.stamp{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#fff;border:2px solid rgba(255,255,255,.85);border-radius:6px;padding:11px 15px 10px;transform:rotate(var(--r));position:relative}
+.stamp::before{content:"";position:absolute;inset:3px;border:1px solid rgba(255,255,255,.3);border-radius:3px}
+.stamp.az{color:var(--az2);border-color:var(--az2)}
+.js:not(.static) .stamps .stamp{opacity:0;transform:rotate(var(--r)) scale(1.35)}
+.js:not(.static) .stamps.in .stamp{opacity:1;transform:rotate(var(--r)) scale(1);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--k) * 160ms)}
+.host{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+.host span{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.8);padding:8px 12px;border-radius:5px;background:rgba(255,255,255,.08)}
+@media (max-width:860px){.trust-grid{grid-template-columns:1fr}}
+
+/* ---------- about and pricing ---------- */
+.next{padding:clamp(80px,10vw,130px) 0}
+.next-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ncard{display:flex;flex-direction:column;border-radius:14px;padding:clamp(28px,3.4vw,44px);text-decoration:none;background:var(--white);box-shadow:0 0 0 1px rgba(20,27,36,.1);transition:transform .25s,box-shadow .25s;min-height:340px}
+.ncard:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(20,27,36,.14),0 26px 50px -30px rgba(20,40,70,.4)}
+.ncard.blue{background:var(--sky)}
+.ncard .eyebrow{margin-bottom:18px}
+.ncard h3{font-size:clamp(24px,2.4vw,34px);letter-spacing:-.025em;line-height:1.12;max-width:18ch}
+.ncard p{margin-top:14px;color:var(--n600);font-size:16px;max-width:42ch}
+.ncard .foot{margin-top:auto;padding-top:28px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.ncard .foot .go,.ncard .foot > span:last-child{white-space:nowrap}
+.faces{display:flex}
+.faces img{width:62px;height:62px;border-radius:50%;object-fit:cover;object-position:50% 15%;background:#fff;box-shadow:0 0 0 3px var(--white);margin-right:-10px}
+.ncard .vivo{width:72px;height:72px}
+@media (max-width:860px){.next-grid{grid-template-columns:1fr}.ncard{min-height:0}}
+
+/* ---------- end card ---------- */
+.endcard{color:#fff}
+.endcard .closer{padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(80px,10vw,140px)}
+.endcard .closer h2{color:#fff;max-width:17ch}
+.endcard .closer p{color:rgba(255,255,255,.7)}
+.endcard .kick{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--az2);margin-bottom:22px}
+.endcard .credits{margin-top:44px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);line-height:2}
+.endcard .credits b{color:rgba(255,255,255,.85);font-weight:500}
+
+/* ---------- page additions ---------- */
+.rgrid .radar .core{width:50%}
+.rgrid .radar .amb{width:76%}
+.rgrid .radar .amb .q{font-size:clamp(12px,1.05vw,15px)}
+@media (max-width:600px){.rgrid .radar .amb .q{font-size:11px}}
+.disclaim{background:#07090C;color:#fff;text-align:center;padding:clamp(80px,10vw,140px) 0}
+.disclaim .k{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.disclaim p.t{margin:22px auto 0;font-size:clamp(24px,2.6vw,38px);line-height:1.3;letter-spacing:-.02em;font-weight:500;max-width:28ch;color:#fff}
+.disclaim p.t span{color:var(--az2)}
+.disclaim .cast{margin:40px auto 0;display:flex;justify-content:center;flex-wrap:wrap;gap:12px 40px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.disclaim .cast b{display:block;margin-top:6px;color:#fff;font-weight:500;font-size:12.5px}
+.card-t .slug{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:18px}
+.card-t .slug b{color:#fff;font-weight:500}
+.card-t .num{display:block}
+.trusted{border-bottom:1px solid var(--n200)}
+.wire-app .app-main{padding:0}
+.static .player{display:none}
+.player{border-top:1px solid rgba(255,255,255,.08)}
+.endcard{background:#07090C;position:relative;overflow:hidden}
+.endcard canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.endcard .wrap{position:relative;z-index:2}
+.endcard .closer .note{color:rgba(255,255,255,.5)}
+.endcard .closer .note a{color:rgba(255,255,255,.8)}
+.take .eyebrow{margin-bottom:22px}
+.shot .l3.r{left:auto;right:-18px;align-items:flex-end}
+@media (max-width:760px){.shot .l3.r{right:-6px}}
+.crit-cap{margin-top:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--n500)}
+.rules-bar{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;max-width:1180px;margin:58px auto 0;font-size:15px;color:rgba(255,255,255,.72)}
+.rules-bar span{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#fff;font-weight:500;margin-right:8px}
+.rules-bar div:first-child span{color:var(--az2)}
+.rules-bar + .sub{margin-top:26px}
+@media (max-width:760px){.rules-bar{justify-content:flex-start;flex-direction:column;gap:8px;margin-top:62px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#ch1">Skip to the case</a>
+
+<header class="site-head dark">
+  <div class="wrap">
+    <a class="brand" href="/v3/03-case-study-first" aria-label="Strapivo home"><img src="/v3/03-case-study-first/assets/brand/wordmark-only-ink.svg" alt="Strapivo"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.55" fill="none" stroke="#0082E6" stroke-width="2.9"/></svg></a>
+    <nav aria-label="Main">
+      <a href="#ch1" class="hide-sm" aria-current="page">The case</a>
+      <a href="/v3/03-case-study-first/about">About</a>
+      <a href="/v3/03-case-study-first/pricing">Pricing</a>
+      <a href="/v3" class="idx hide-sm">All versions</a>
+      <a class="btn" href="mailto:hello@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- Opening frame: thousands of sources, one of them matters -->
+<section class="open" id="open" aria-labelledby="h-open">
+  <div class="lbar wrap" aria-hidden="true"><span class="rec">Rec · <b>The Fennowick case</b></span><span class="hide-sm">A short documentary in five chapters</span><span><span class="hide-sm">Mon 8 June · </span><b id="tc">07:40</b></span></div>
+  <div class="frame" id="frame">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="sig" id="sig" aria-hidden="true">
+      <span class="pulse"></span>
+      <div class="card"><div class="k">Mon 07:40 · Industry news</div><div class="h">Rival offers free remote monitoring with every service contract</div></div>
+    </div>
+    <div class="mark cap-end" aria-hidden="true">Thousands of sources. <b>One of them</b> matters to Fennowick.</div>
+    <div class="wrap">
+      <div class="open-copy" id="openCopy">
+        <p class="kick"><b>A Strapivo case</b><span class="note-ill">Fennowick Pumps is an illustrative company</span></p>
+        <h1 id="h-open">A rival changed the rules on Monday. <em>By Thursday, Fennowick had decided.</em></h1>
+        <p class="lede">Five short chapters on how Strapivo reads the news against your strategy, and how your team turns it into a decision it can still explain a year later.</p>
+        <div class="acts">
+          <a class="btn" href="#ch1">Watch the case</a>
+          <a class="btn ghost" href="/v3/03-case-study-first/pricing">See pricing</a>
+        </div>
+        <div class="thumb-row">
+          <div class="thumb" role="img" aria-label="Explainer video, coming soon">
+            <div class="film"></div>
+            <div class="vivo" data-vivo></div>
+            <span class="soon">Explainer</span>
+            <span class="play"></span>
+          </div>
+          <div>
+            <div class="t1">Prefer the two-minute version?</div>
+            <div class="t2">Explainer coming soon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="lbar wrap" aria-hidden="true"><span>Chapter 00 · <b>Cold open</b></span><span>Scroll to start the case ↓</span></div>
+</section>
+
+<!-- Trusted by -->
+<section class="trusted" aria-label="Trusted by">
+  <div class="wrap">
+    <p class="eyebrow">Trusted by</p>
+    <div class="tgrid">
+      <img class="lego" src="/v3/03-case-study-first/assets/logos/lego.png" alt="LEGO">
+      <div class="trows">
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-01.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-02.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-03.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-04.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-05.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-06.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-07.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-08.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-09.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-10.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-11.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-12.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-13.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-14.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-15.png" alt=""></div>
+        <div class="c"><img src="/v3/03-case-study-first/assets/logos/logo-16.png" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="film" id="film">
+
+<!-- Disclaimer card -->
+<section class="disclaim" aria-label="About this case">
+  <p class="k rv">Before we start</p>
+  <p class="t rv d1">Fennowick Pumps is a made-up company. <span>Everything you see it do in Strapivo is real.</span></p>
+  <div class="cast rv d2" aria-label="Cast">
+    <div>The company<b>Fennowick Pumps</b></div>
+    <div>Its Ambition<b>Half of profit from service by 2030</b></div>
+    <div>Sparring Partner<b>Vivo</b></div>
+  </div>
+</section>
+
+<!-- 01 -->
+<section class="chap" id="ch1" data-ch="1" aria-labelledby="h1c">
+  <div class="card-t">
+    <div class="lbar wrap" aria-hidden="true"><span>Chapter <b>01</b> of 05</span><span class="hide-sm">Fennowick Pumps · illustrative</span><span>The news</span></div>
+    <div class="wrap body">
+      <div class="rv"><span class="num" aria-hidden="true">01</span></div>
+      <div class="rv d1">
+        <div class="when">Monday 07:40</div>
+        <div class="date">8 June 2026 · Aarhus, Denmark</div>
+        <h2 id="h1c">A competitor starts giving away what Fennowick charges for.</h2>
+        <p>Fennowick makes industrial pumps, and more and more of its money comes from the service contracts that keep them running. On Monday morning, a rival announces free remote monitoring with every service contract.</p>
+      </div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="wrap">
+      <div class="cam" aria-hidden="true"><span class="rec">Footage · <b>Market news</b></span><span class="hide-sm">Thousands of sources, one morning</span><span>07:40:12</span></div>
+      <div class="shot rv">
+        <span class="vf" aria-hidden="true"></span>
+        <div class="app wire-app">
+          <aside class="app-side" aria-hidden="true">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="co"><span>F</span><span>Fennowick<small>Illustrative</small></span></div>
+            <div class="it on"><i></i>Market news</div>
+            <div class="it"><i></i>Radar</div>
+            <div class="it"><i></i>Inbox</div>
+            <div class="it"><i></i>Sessions</div>
+            <div class="it"><i></i>Decisions</div>
+            <div class="vv"><span class="vivo" data-vivo></span><span>Vivo<small>Reading</small></span></div>
+          </aside>
+          <div>
+            <div class="app-top"><span class="crumbs">Fennowick Pumps / <b>Market news</b></span><span class="sp"></span><span class="tag">Monday 8 June</span></div>
+            <div class="app-main">
+              <div class="wire">
+                <div class="wire-body">
+                  <ul class="wire-list" aria-hidden="true">
+                    <li><span class="tm">06:55</span><span>Local football club signs a new sponsor</span><span class="src">Sport</span></li>
+                    <li><span class="tm">07:02</span><span>Steel price rises 9% in a quarter</span><span class="src">Markets</span></li>
+                    <li><span class="tm">07:10</span><span>Ten tips for a tidy garden</span><span class="src">Lifestyle</span></li>
+                    <li><span class="tm">07:18</span><span>Pump maker opens a Texas plant</span><span class="src">Industry</span></li>
+                    <li><span class="tm">07:26</span><span>Shipping rates ease on northern routes</span><span class="src">Logistics</span></li>
+                    <li><span class="tm">07:33</span><span>Water reuse rules push utilities to replace older pumps</span><span class="src">Policy</span></li>
+                    <li><span class="tm">07:40</span><span>Rival offers free remote monitoring with every service contract</span><span class="src">Industry</span></li>
+                    <li><span class="tm">07:47</span><span>New café chain opens in Aarhus</span><span class="src">Local</span></li>
+                    <li><span class="tm">07:55</span><span>Food plant upgrades its cleaning lines</span><span class="src">Industry</span></li>
+                    <li><span class="tm">08:03</span><span>Interest rates unchanged this month</span><span class="src">Markets</span></li>
+                    <li><span class="tm">06:55</span><span>Local football club signs a new sponsor</span><span class="src">Sport</span></li>
+                    <li><span class="tm">07:02</span><span>Steel price rises 9% in a quarter</span><span class="src">Markets</span></li>
+                    <li><span class="tm">07:10</span><span>Ten tips for a tidy garden</span><span class="src">Lifestyle</span></li>
+                    <li><span class="tm">07:18</span><span>Pump maker opens a Texas plant</span><span class="src">Industry</span></li>
+                    <li><span class="tm">07:26</span><span>Shipping rates ease on northern routes</span><span class="src">Logistics</span></li>
+                    <li><span class="tm">07:33</span><span>Water reuse rules push utilities to replace older pumps</span><span class="src">Policy</span></li>
+                    <li><span class="tm">07:40</span><span>Rival offers free remote monitoring with every service contract</span><span class="src">Industry</span></li>
+                    <li><span class="tm">07:47</span><span>New café chain opens in Aarhus</span><span class="src">Local</span></li>
+                    <li><span class="tm">07:55</span><span>Food plant upgrades its cleaning lines</span><span class="src">Industry</span></li>
+                    <li><span class="tm">08:03</span><span>Interest rates unchanged this month</span><span class="src">Markets</span></li>
+                  </ul>
+                  <div class="wire-hit">
+                    <div class="k"><i></i>Monday 07:40 · Industry news</div>
+                    <div class="h">Rival pump maker offers free remote monitoring with every service contract</div>
+                    <div class="s">Their customers now get it for nothing. Fennowick charges for it.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="l3"><span class="who">A rival pump maker</span><span class="what">Monday, 07:40</span></div>
+      </div>
+      <p class="sub rv"><span>It's one story among thousands that morning.</span><br><span>Without help, it waits for next year's strategy review.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="chap" id="ch2" data-ch="2" aria-labelledby="h2c">
+  <div class="card-t">
+    <div class="lbar wrap" aria-hidden="true"><span>Chapter <b>02</b> of 05</span><span class="hide-sm">Fennowick Pumps · illustrative</span><span>The check</span></div>
+    <div class="wrap body">
+      <div class="rv"><span class="num" aria-hidden="true">02</span></div>
+      <div class="rv d1">
+        <div class="when">Monday 07:41</div>
+        <div class="date">One minute later</div>
+        <h2 id="h2c">Vivo spots it, because it knows what Fennowick is aiming for.</h2>
+        <p>Vivo is the Sparring Partner inside Strapivo. It holds Fennowick's Ambition: by 2030, earn half of our profit from service contracts. A rival giving service away hits that head on, so Vivo puts the story on the Radar and links it to the Success Criterion it puts at risk.</p>
+      </div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="wrap">
+      <div class="cam" aria-hidden="true"><span class="rec">Footage · <b>The Radar</b></span><span class="hide-sm">Vivo holds the Ambition</span><span>07:41:03</span></div>
+      <div class="shot rv">
+        <span class="vf" aria-hidden="true"></span>
+        <div class="app">
+          <aside class="app-side" aria-hidden="true">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="co"><span>F</span><span>Fennowick<small>Illustrative</small></span></div>
+            <div class="it"><i></i>Market news</div>
+            <div class="it on"><i></i>Radar</div>
+            <div class="it"><i></i>Inbox <em>3</em></div>
+            <div class="it"><i></i>Sessions</div>
+            <div class="it"><i></i>Decisions</div>
+            <div class="vv"><span class="vivo" data-vivo></span><span>Vivo<small>Checking</small></span></div>
+          </aside>
+          <div>
+            <div class="app-top"><span class="crumbs">Fennowick Pumps / <b>Radar</b></span><span class="sp"></span><span class="tag">Ambition in focus</span><span class="who" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="app-main">
+              <div class="rgrid">
+                <div class="radar" aria-label="The Radar, with Vivo holding Fennowick's Ambition at the centre and the new signal on the rim">
+                  <svg viewBox="0 0 640 640" aria-hidden="true">
+                    <circle cx="320" cy="320" r="296" fill="#fff"/>
+                    <circle cx="320" cy="320" r="296" fill="none" stroke="#3FA0FA" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+                    <circle cx="320" cy="320" r="236" fill="none" stroke="#E1E5EA" stroke-width="1"/>
+                    <circle cx="320" cy="320" r="176" fill="none" stroke="#E1E5EA" stroke-width="1"/>
+                    <line x1="320" y1="24" x2="320" y2="616" stroke="#E1E5EA" stroke-dasharray="3 5"/>
+                    <line x1="24" y1="320" x2="616" y2="320" stroke="#E1E5EA" stroke-dasharray="3 5"/>
+                    <text class="lbl" x="60" y="626">Threats</text>
+                    <text class="lbl" x="580" y="626" text-anchor="end">Opportunities</text>
+                    <circle cx="196" cy="452" r="5" fill="#141B24"/>
+                    <circle cx="150" cy="388" r="4" fill="#141B24" opacity=".55"/>
+                    <circle cx="470" cy="210" r="5" fill="#141B24"/>
+                    <circle cx="500" cy="420" r="4" fill="#141B24" opacity=".55"/>
+                    <circle cx="430" cy="500" r="4.5" fill="#141B24" opacity=".8"/>
+                    <circle cx="236" cy="150" r="4" fill="#141B24" opacity=".55"/>
+                    <circle cx="530" cy="111" r="6" fill="#fff" stroke="#3FA0FA" stroke-width="2"/>
+                    <circle cx="611" cy="372" r="6" fill="#fff" stroke="#3FA0FA" stroke-width="2"/>
+                    <circle cx="222" cy="598" r="6" fill="#fff" stroke="#3FA0FA" stroke-width="2"/>
+                    <line class="link-line" x1="60" y1="224" x2="212" y2="280" stroke="#D2452F" stroke-width="1.5" stroke-dasharray="4 5"/>
+                    <circle cx="47" cy="219" r="16" fill="#D2452F" opacity=".12"/>
+                    <circle cx="47" cy="219" r="7.5" fill="#D2452F"/>
+                  </svg>
+                  <div class="core">
+                    <div class="vivo" data-vivo data-weight="2.2"></div>
+                    <div class="amb">
+                      <div class="k">Ambition</div>
+                      <div class="q">By 2030, earn half of our profit from service contracts.</div>
+                      <div class="co">Held by Vivo</div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div class="sig2">
+                    <div class="k">New · strong signal</div>
+                    <div class="t">Rival offers free remote monitoring with every service contract</div>
+                    <div class="s">Touches the Ambition directly. Waiting in the inbox for your team.</div>
+                  </div>
+                  <div class="crit rv d1">
+                    <ol>
+                      <li class="hit"><span class="no">01</span><span>Grow service contracts by 15% a year</span><span class="v">At risk</span></li>
+                      <li><span class="no">02</span><span>Keep gross margin on new pumps above 32%</span><span class="v">No link</span></li>
+                      <li><span class="no">03</span><span>Win two water utilities outside Denmark</span><span class="v">No link</span></li>
+                    </ol>
+                    <p class="crit-cap">Checked against the Success Criteria in focus</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="l3"><span class="who">Vivo</span><span class="what">Sparring Partner · holds the Ambition</span></div>
+      </div>
+      <p class="sub rv"><span>Vivo doesn't decide anything here.</span><br><span>It just makes sure the right story reaches the right people.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="chap" id="ch3" data-ch="3" aria-labelledby="h3c">
+  <div class="card-t">
+    <div class="lbar wrap" aria-hidden="true"><span>Chapter <b>03</b> of 05</span><span class="hide-sm">Fennowick Pumps · illustrative</span><span>The inbox</span></div>
+    <div class="wrap body">
+      <div class="rv"><span class="num" aria-hidden="true">03</span></div>
+      <div class="rv d1">
+        <div class="when">Tuesday 09:15</div>
+        <div class="date">9 June 2026 · the strategy lead's desk</div>
+        <h2 id="h3c">Nothing gets on the agenda until someone on the team says so.</h2>
+        <p>New signals wait in the inbox until your team sorts them. Vivo has already screened out the noise. On Tuesday, Fennowick's strategy lead marks this one Relevant and links it to a Success Criterion, so it goes to Thursday's session.</p>
+      </div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="wrap">
+      <div class="cam" aria-hidden="true"><span class="rec">Footage · <b>The inbox</b></span><span class="hide-sm">Sorted by people, not by Vivo</span><span>09:15:40</span></div>
+      <div class="shot rv">
+        <span class="vf" aria-hidden="true"></span>
+        <div class="app inbox" data-play="700,1800,2700">
+          <aside class="app-side" aria-hidden="true">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="co"><span>F</span><span>Fennowick<small>Illustrative</small></span></div>
+            <div class="it"><i></i>Market news</div>
+            <div class="it"><i></i>Radar</div>
+            <div class="it on"><i></i>Inbox</div>
+            <div class="it"><i></i>Sessions</div>
+            <div class="it"><i></i>Decisions</div>
+            <div class="vv"><span class="vivo" data-vivo></span><span>Vivo<small>Noise screened out</small></span></div>
+          </aside>
+          <div>
+            <div class="app-top"><span class="crumbs">Fennowick Pumps / Radar / <b>Inbox</b></span><span class="sp"></span><span class="tag">Tue 9 June</span><span class="who" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="app-main">
+              <div class="tabs" aria-hidden="true">
+                <span class="tab on">New <span class="cnt c-new"><i class="k0">3</i><i class="k1">2</i><i class="k2">1</i><i class="k3">0</i></span></span>
+                <span class="tab">Relevant <span class="cnt c1"><i class="k0">0</i><i class="k1">1</i></span></span>
+                <span class="tab">Watching <span class="cnt c2"><i class="k0">0</i><i class="k1">1</i></span></span>
+                <span class="tab">Dismissed <span class="cnt c3"><i class="k0">0</i><i class="k1">1</i></span></span>
+                <span class="tab">Filtered</span>
+              </div>
+              <div class="rows">
+                <div class="row r1">
+                  <div class="item"><div class="st"><span class="a">New</span><span class="b">Relevant</span></div><div class="it">Rival offers free remote monitoring</div><div class="is">with every service contract</div></div>
+                  <div class="out"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="#006FD1" stroke-width="1.8"/><circle cx="10" cy="10" r="3.4" fill="#006FD1"/></svg><div><div class="o1">Linked to: Grow service contracts by 15% a year</div><div class="o2">Goes to Thursday's session</div></div></div>
+                </div>
+                <div class="row r2">
+                  <div class="item"><div class="st"><span class="a">New</span><span class="b">Watching</span></div><div class="it">Steel price rises 9% in a quarter</div><div class="is">might squeeze pump margins</div></div>
+                  <div class="out"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="14" rx="2.5" fill="none" stroke="#141B24" stroke-width="1.6"/><line x1="2.5" y1="8" x2="17.5" y2="8" stroke="#141B24" stroke-width="1.6"/></svg><div><div class="o1">Back on 12 January</div><div class="o2">Then it returns to New</div></div></div>
+                </div>
+                <div class="row r3">
+                  <div class="item"><div class="st"><span class="a">New</span><span class="b">Dismissed</span></div><div class="it">Pump maker opens a Texas plant</div><div class="is">outside our markets</div></div>
+                  <div class="out"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="#495158" stroke-width="1.6"/><path d="M7 7l6 6M13 7l-6 6" stroke="#495158" stroke-width="1.6" stroke-linecap="round"/></svg><div><div class="o1">Reason: not our market</div><div class="o2">Can be brought back any time</div></div></div>
+                </div>
+                <div class="row filt">
+                  <div class="item"><div class="st"><span class="a">Filtered</span></div><div class="noise"></div></div>
+                  <div class="out"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="5" cy="7" r="1.6" fill="#999FA6"/><circle cx="11" cy="5" r="1.6" fill="#999FA6"/><circle cx="15" cy="10" r="1.6" fill="#999FA6"/><circle cx="8" cy="13" r="1.6" fill="#999FA6"/><circle cx="13" cy="15.5" r="1.6" fill="#999FA6"/></svg><div><div class="o1">Noise, screened out by Vivo</div><div class="o2">Before anyone spends time on it</div></div></div>
+                </div>
+              </div>
+              <div class="inbox-foot"><span>Sorted by the team</span><span class="nx">Next session: <b>Thursday 10:00</b></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="l3"><span class="who">The strategy lead</span><span class="what">Sorts the inbox · Tuesday</span></div>
+      </div>
+      <div class="rules-bar rv" aria-label="How the inbox works">
+        <div><span>Relevant</span>goes to the next session</div>
+        <div><span>Watching</span>comes back on its date</div>
+        <div><span>Dismissed</span>can be brought back</div>
+      </div>
+      <p class="sub rv"><span>Ten minutes on a Tuesday, and Thursday's agenda writes itself.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="chap" id="ch4" data-ch="4" aria-labelledby="h4c">
+  <div class="card-t">
+    <div class="lbar wrap" aria-hidden="true"><span>Chapter <b>04</b> of 05</span><span class="hide-sm">Fennowick Pumps · illustrative</span><span>The session</span></div>
+    <div class="wrap body">
+      <div class="rv"><span class="num" aria-hidden="true">04</span></div>
+      <div class="rv d1">
+        <div class="when">Thursday 10:00</div>
+        <div class="date">11 June 2026 · weekly session, one hour</div>
+        <h2 id="h4c">In one hour on Thursday, the team decides to adapt.</h2>
+        <p>Each item on the agenda gets one of five answers: Hold, Adapt, Pivot, Take advantage or Not yet. Vivo suggests one. The team makes the call. Fennowick keeps its growth target and changes the offer, and the decision gets its own number.</p>
+      </div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="wrap">
+      <div class="cam" aria-hidden="true"><span class="rec">Footage · <b>Weekly session</b></span><span class="hide-sm">The leadership team, in the room</span><span>10:42:18</span></div>
+      <div class="shot rv">
+        <span class="vf" aria-hidden="true"></span>
+        <div class="app sess" data-play="500,900,1300,1700,2200,2900">
+          <aside class="app-side" aria-hidden="true">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="co"><span>F</span><span>Fennowick<small>Illustrative</small></span></div>
+            <div class="it"><i></i>Market news</div>
+            <div class="it"><i></i>Radar</div>
+            <div class="it"><i></i>Inbox</div>
+            <div class="it on"><i></i>Sessions</div>
+            <div class="it"><i></i>Decisions</div>
+            <div class="vv"><span class="vivo" data-vivo></span><span>Vivo<small>In the session</small></span></div>
+          </aside>
+          <div>
+            <div class="app-top"><span class="crumbs">Fennowick Pumps / Sessions / <b>Thursday 10:00</b></span><span class="sp"></span><span class="tag">Item 1 of 3</span><span class="who" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="app-main">
+              <div class="sgrid">
+                <div>
+                  <div class="agenda">
+                    <div class="hk">On the agenda</div>
+                    <div class="h">Rival offers free remote monitoring with every service contract</div>
+                    <div class="chips"><span class="chip az">Relevant</span><span class="chip">Grow service contracts by 15% a year</span><span class="chip">Source linked</span></div>
+                  </div>
+                  <div class="propose">
+                    <div class="vivo" data-vivo></div>
+                    <div><div class="k">Vivo suggests</div><p>Adapt. Keep the 15% target and change the offer, so customers have no reason to switch.</p></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="stance-q">The team's answer</div>
+                  <div class="stances"><span>Hold</span><span class="pick">Adapt</span><span>Pivot</span><span>Take advantage</span><span>Not yet</span></div>
+                  <div class="record">
+                    <div class="num">SDS-2026-014</div>
+                    <div class="meta"><b>Adapt</b> · Confirmed · Thursday 11 June 2026</div>
+                    <p>Bundle remote monitoring into every service contract. Keep the 15% growth target.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="l3"><span class="who">The leadership team</span><span class="what">Thursday, 10:00 · one hour</span></div>
+      </div>
+      <p class="sub rv"><span>Not a workshop. Not a slide deck.</span><br><span>A short meeting that ends in a decision with a number on it.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="chap" id="ch5" data-ch="5" aria-labelledby="h5c">
+  <div class="card-t">
+    <div class="lbar wrap" aria-hidden="true"><span>Chapter <b>05</b> of 05</span><span class="hide-sm">Fennowick Pumps · illustrative</span><span>The question</span></div>
+    <div class="wrap body">
+      <div class="rv"><span class="num" aria-hidden="true">05</span></div>
+      <div class="rv d1">
+        <div class="when">Six months later</div>
+        <div class="date">Thursday 10 December 2026 · board meeting</div>
+        <h2 id="h5c">A new board member asks why. Nobody has to remember.</h2>
+        <p>Why does every service contract include remote monitoring now? They ask Vivo and get the decision, the date, who made it, the news that started it and the reasoning. It's all in your approved strategy, not in someone's head or an old slide.</p>
+      </div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="wrap">
+      <div class="cam" aria-hidden="true"><span class="rec">Footage · <b>Decisions</b></span><span class="hide-sm">June to December</span><span>16:05:51</span></div>
+      <div class="shot rv">
+        <span class="vf" aria-hidden="true"></span>
+        <div class="app">
+          <aside class="app-side" aria-hidden="true">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="co"><span>F</span><span>Fennowick<small>Illustrative</small></span></div>
+            <div class="it"><i></i>Market news</div>
+            <div class="it"><i></i>Radar</div>
+            <div class="it"><i></i>Inbox</div>
+            <div class="it"><i></i>Sessions</div>
+            <div class="it on"><i></i>Decisions</div>
+            <div class="vv"><span class="vivo" data-vivo></span><span>Vivo<small>Answering</small></span></div>
+          </aside>
+          <div>
+            <div class="app-top"><span class="crumbs">Fennowick Pumps / <b>Ask Vivo</b></span><span class="sp"></span><span class="tag">Thu 10 December</span></div>
+            <div class="app-main">
+              <div class="mem" data-play="900,2100">
+                <div class="ask"><span class="k">Ask Vivo</span>Why does every service contract include remote monitoring now?</div>
+                <div class="win ans">
+                  <div class="body">
+                    <div class="lead"><span class="vivo" data-vivo></span><span>Vivo, from your record of decisions</span></div>
+                    <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <div class="full">
+                      <div class="num">SDS-2026-014 · ADAPT</div>
+                      <dl>
+                        <dt>Decided</dt><dd>Thursday 11 June 2026, by the leadership team</dd>
+                        <dt>Why</dt><dd>A rival started giving remote monitoring away for free. We kept our target to grow service contracts by 15% a year and changed the offer instead.</dd>
+                        <dt>Signal</dt><dd>Rival offers free remote monitoring with every service contract <span class="src">Source linked</span></dd>
+                        <dt>Linked to</dt><dd>Grow service contracts by 15% a year</dd>
+                      </dl>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="l3 r"><span class="who">A new board member</span><span class="what">Six months later</span></div>
+      </div>
+      <p class="sub rv"><span>The people in the room can change.</span><br><span>The reason for the decision doesn't get lost.</span></p>
+    </div>
+  </div>
+</section>
+
+<nav class="player" aria-label="Chapters of the case">
+  <div class="wrap">
+    <span class="pl"><i></i>The Fennowick case</span>
+    <span class="now" id="pNow"><span>01</span>The news</span>
+    <div class="track" id="pTrack">
+      <a href="#ch1" aria-label="Chapter 1, the news"><span><b></b></span></a>
+      <a href="#ch2" aria-label="Chapter 2, the check"><span><b></b></span></a>
+      <a href="#ch3" aria-label="Chapter 3, the inbox"><span><b></b></span></a>
+      <a href="#ch4" aria-label="Chapter 4, the session"><span><b></b></span></a>
+      <a href="#ch5" aria-label="Chapter 5, the question"><span><b></b></span></a>
+    </div>
+    <span class="tcode" id="pTc">00:00 / 05:00</span>
+  </div>
+</nav>
+</div>
+
+<!-- What you just watched -->
+<section class="take" aria-labelledby="h-take">
+  <div class="wrap">
+    <p class="eyebrow rv"><b>What you just watched</b> · and why it matters to you</p>
+    <h2 id="h-take" class="rv">An annual review hears this news a year late. A weekly session hears it that week.</h2>
+    <p class="lede rv d1">Fennowick is made up. The routine is real: Strapivo checks the news against your approved strategy, your team decides every week, and every decision keeps its reason.</p>
+    <div class="years">
+      <div class="yr rv">
+        <div class="lab"><b>Strategy once a year</b><span>One review</span></div>
+        <div class="wk annual" id="wkA"></div>
+        <div class="ann"><span>The rival's move sits in a folder until the review.</span><span>Discussed in week 52.</span></div>
+      </div>
+      <div class="yr rv d1">
+        <div class="lab az"><b>Strategy every Thursday, with Strapivo</b><span>Every week</span></div>
+        <div class="wk weekly rv" id="wkW"></div>
+        <div class="ann"><span>The rival's move reaches the team the same week.</span><span><b>SDS-2026-014</b>, decided in week 24.</span></div>
+      </div>
+    </div>
+    <nav class="sheet rv" aria-label="The case in five chapters">
+      <a href="#ch1"><span class="n">01</span><span class="t">A rival gives away what Fennowick sells</span><span class="w">Monday 07:40</span></a>
+      <a href="#ch2"><span class="n">02</span><span class="t">Vivo checks it against the Ambition</span><span class="w">Monday 07:41</span></a>
+      <a href="#ch3"><span class="n">03</span><span class="t">The team sorts it in the inbox</span><span class="w">Tuesday 09:15</span></a>
+      <a href="#ch4"><span class="n">04</span><span class="t">The session chooses Adapt</span><span class="w">Thursday 10:00</span></a>
+      <a href="#ch5"><span class="n">05</span><span class="t">The reason is on record</span><span class="w">Six months later</span></a>
+      <div class="sheet-foot"><span>Contact sheet · The Fennowick case</span><span>Illustrative company</span></div>
+    </nav>
+  </div>
+</section>
+
+<!-- You stay in charge -->
+<section class="trust" aria-labelledby="h-trust">
+  <div class="wrap trust-grid">
+    <div class="rv">
+      <p class="eyebrow"><b>Who makes the call</b></p>
+      <h2 id="h-trust">Nothing becomes a decision until your team confirms it.</h2>
+      <p>Vivo suggests. Every suggestion traces back to your approved strategy, with its source attached. You can choose EU-only hosting, or a USA option.</p>
+    </div>
+    <div>
+      <div class="stamps rv" aria-label="What every decision carries">
+        <span class="stamp" style="--r:-3deg;--k:0">Source linked</span>
+        <span class="stamp" style="--r:2deg;--k:1">Dated</span>
+        <span class="stamp az" style="--r:-1.5deg;--k:2">Traced to your approved strategy</span>
+        <span class="stamp" style="--r:2.5deg;--k:3">Confirmed by your team</span>
+        <span class="stamp az" style="--r:-2deg;--k:4">On the record</span>
+      </div>
+      <div class="host"><span>Hosting: EU-only, if you choose</span><span>or a USA option</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- About and pricing -->
+<section class="next" aria-label="Who we are and pricing">
+  <div class="wrap next-grid">
+    <a class="ncard rv" href="/v3/03-case-study-first/about">
+      <p class="eyebrow"><b>The people behind it</b></p>
+      <h3>We've spent 20+ years in strategy rooms. This is what we built.</h3>
+      <p>Strategy consulting from SMEs to large enterprise, now turned into a weekly routine your team runs itself.</p>
+      <div class="foot">
+        <div class="faces"><img src="/v3/03-case-study-first/assets/team/paris-B.png" alt="Paris Thomas"><img src="/v3/03-case-study-first/assets/team/mathias-B.png" alt="Mathias Maisberger"><img src="/v3/03-case-study-first/assets/team/michael-B.png" alt="Michael N. Wilkens"></div>
+        <span class="more">Meet the team →</span>
+      </div>
+    </a>
+    <a class="ncard blue rv d1" href="/v3/03-case-study-first/pricing">
+      <p class="eyebrow"><b>Pricing</b></p>
+      <h3>Plans start at €5,000 a year, and Vivo comes with every one.</h3>
+      <p>Core maps your business. Pro runs the weekly routine you just watched. Enterprise covers groups with several businesses.</p>
+      <div class="foot">
+        <div class="vivo" data-vivo></div>
+        <span class="more">See pricing →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- End card -->
+<section class="endcard" id="start" aria-labelledby="h-start">
+  <canvas id="endfield" aria-hidden="true"></canvas>
+  <div class="lbar wrap" aria-hidden="true"><span class="rec">End of the case</span><span>05:00 / 05:00</span></div>
+  <div class="wrap">
+    <div class="closer">
+      <p class="kick rv">Your turn</p>
+      <h2 id="h-start" class="rv">Want to see this with your own strategy?</h2>
+      <p class="rv d1">Bring your strategy and one decision coming up. We'll show you what your Thursday would look like. There's no checkout. It starts with a conversation.</p>
+      <div class="ringcta rv d2">
+        <div class="vivo" data-vivo data-weight="1.6"></div>
+        <a class="btn big" href="mailto:hello@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+      </div>
+      <div class="credits">
+        <div>A Strapivo case</div>
+        <div>Featuring <b>Fennowick Pumps</b>, an illustrative company</div>
+        <div><b>Vivo</b> as the Sparring Partner</div>
+        <div>And <b>your leadership team</b>, every Thursday</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot dark">
+  <div class="wrap">
+    <a class="brand" href="/v3/03-case-study-first" aria-label="Strapivo home"><img src="/v3/03-case-study-first/assets/brand/wordmark-only-ink.svg" alt="Strapivo"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.55" fill="none" stroke="#0082E6" stroke-width="2.9"/></svg></a>
+    <nav aria-label="Footer"><a href="/v3/03-case-study-first">The case</a><a href="/v3/03-case-study-first/about">About</a><a href="/v3/03-case-study-first/pricing">Pricing</a><a href="/v3">All versions</a></nav>
+    <span class="note-ill">Fennowick Pumps is an illustrative company.</span>
+  </div>
+</footer>
+
+<script src="/v3/03-case-study-first/assets/site.js"></script>
+<script>
+/* weeks */
+(function(){
+  function fill(id, me){
+    var el = document.getElementById(id), s = '';
+    for (var i = 1; i <= 52; i++) s += '<i style="--k:' + i + '"' + (i === me ? ' class="me"' : '') + '></i>';
+    el.innerHTML = s;
+  }
+  fill('wkA', 0); fill('wkW', 24);
+})();
+
+/* player bar: chapter progress and a running timecode */
+(function(){
+  if (document.documentElement.classList.contains('static')) return;
+  var chs = [].slice.call(document.querySelectorAll('.chap[data-ch]'));
+  var bars = [].slice.call(document.querySelectorAll('#pTrack b'));
+  var now = document.getElementById('pNow'), tc = document.getElementById('pTc');
+  var names = ['The news', 'The check', 'The inbox', 'The session', 'The question'];
+  var TOTAL = 300, last = -1;
+  function fmt(s){ s = Math.round(s); return ('0' + Math.floor(s / 60)).slice(-2) + ':' + ('0' + (s % 60)).slice(-2); }
+  function upd(){
+    var mid = window.innerHeight * 0.55, cur = 0, prog = 0;
+    for (var i = 0; i < chs.length; i++){
+      var r = chs[i].getBoundingClientRect();
+      var p = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+      bars[i].style.width = (p * 100) + '%';
+      if (r.top < mid) cur = i;
+      prog += p;
+    }
+    if (cur !== last){ now.innerHTML = '<span>0' + (cur + 1) + '</span>' + names[cur]; last = cur; }
+    tc.textContent = fmt(prog / chs.length * TOTAL) + ' / ' + fmt(TOTAL);
+  }
+  var q = false;
+  window.addEventListener('scroll', function(){ if (!q){ q = true; requestAnimationFrame(function(){ q = false; upd(); }); } }, { passive: true });
+  window.addEventListener('resize', upd);
+  upd();
+})();
+
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+
+/* opening frame: thousands of dots, one signal turns red */
+(function(){
+  var open = document.getElementById('open'), frame = document.getElementById('frame'), canvas = document.getElementById('field');
+  var copy = document.getElementById('openCopy'), sig = document.getElementById('sig'), tcEl = document.getElementById('tc');
+  if (!canvas || !canvas.getContext) { open.classList.add('landed'); return; }
+  var ctx = canvas.getContext('2d');
+  var STATIC = document.documentElement.classList.contains('static');
+  var rnd = mulberry32(2026014);
+  var N = 4200, hx = new Float32Array(N), hy = new Float32Array(N), hr = new Float32Array(N), hd = new Float32Array(N), cand = new Uint8Array(N);
+  var k = 0;
+  while (k < N){ var x = rnd(), y = rnd(); var d = 0.62 + 0.38 * Math.sin(x * 8.3 + 0.9) * Math.cos(y * 6.1 - 0.4); if (rnd() < d){ hx[k] = x; hy[k] = y; hr[k] = 0.8 + rnd() * 0.75; hd[k] = rnd(); k++; } }
+  var W, H, dpr, F, T, wide, inF = new Uint8Array(N), C = [], pick = -1;
+  var DOT = [196,210,226], AZ = [63,160,250], PALE = [169,214,255], RED = [235,90,64];
+  function cl(v,a,b){return v<a?a:v>b?b:v;}
+  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function mix(a,b,t){return [lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)];}
+  function rgba(c,a){return 'rgba('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+','+a.toFixed(3)+')';}
+  function layout(){
+    W = canvas.clientWidth; H = canvas.clientHeight; dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    wide = W > 860;
+    var fr = frame.getBoundingClientRect(), cr = copy.getBoundingClientRect();
+    if (wide){ var x0 = cr.right - fr.left + 40; F = { x: x0, y: 50, w: W - x0 - Math.max(20, W * 0.04), h: H - 110 }; }
+    else { var y0 = cr.bottom - fr.top - 400; F = { x: 14, y: y0, w: W - 28, h: 340 }; }
+    T = { x: F.x + F.w * (wide ? 0.3 : 0.2), y: F.y + F.h * (wide ? 0.42 : 0.4) };
+    C = []; pick = -1; var best = 1e9;
+    var rr = mulberry32(14);
+    for (var i = 0; i < N; i++){
+      var px = hx[i] * W, py = hy[i] * H;
+      inF[i] = (px > F.x && px < F.x + F.w && py > F.y && py < F.y + F.h) ? 1 : 0;
+      cand[i] = 0;
+      if (inF[i] && rr() < 0.022){ cand[i] = 1; C.push(i); var dd = Math.hypot(px - T.x, py - T.y); if (dd < best){ best = dd; pick = i; } }
+    }
+    sig.style.transform = 'translate(' + T.x + 'px,' + T.y + 'px)';
+    sig.classList.toggle('flip', wide ? false : T.x > W * 0.55);
+  }
+  var BK = 40, bk = new Uint8Array(N);
+  function draw(t){
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var used = [];
+    for (var i = 0; i < N; i++){
+      if (cand[i]) { bk[i] = 255; continue; }
+      var ap = cl((t - hd[i] * 900) / 500, 0, 1);
+      var fd = cl((t - 1300 - hd[i] * 700) / 900, 0, 1);
+      var a = ap * lerp(0.6, 0.32, ease(fd)) * (inF[i] ? 1 : (wide ? 0.2 : 0.16));
+      var b = Math.round(a * BK); bk[i] = b; used[b] = 1;
+    }
+    ctx.fillStyle = rgba(DOT, 1);
+    for (var q = 1; q <= BK; q++){
+      if (!used[q]) continue;
+      ctx.globalAlpha = q / BK; ctx.beginPath();
+      for (var m = 0; m < N; m++){ if (bk[m] !== q) continue; var px = hx[m] * W, py = hy[m] * H, r = hr[m]; ctx.moveTo(px + r, py); ctx.arc(px, py, r, 0, 6.2832); }
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    var u = ease(cl((t - 2000) / 1100, 0, 1)), v = ease(cl((t - 3300) / 1200, 0, 1));
+    for (var j = 0; j < C.length; j++){
+      var id = C[j]; if (id === pick) continue;
+      var ap2 = cl((t - hd[id] * 900) / 500, 0, 1);
+      var col = mix(mix(DOT, AZ, u), PALE, v), al = ap2 * lerp(lerp(0.55, 1, u), 0.7, v), r2 = lerp(lerp(hr[id], 2.4, u), 1.9, v);
+      ctx.fillStyle = rgba(col, al); ctx.beginPath(); ctx.arc(hx[id] * W, hy[id] * H, r2, 0, 6.2832); ctx.fill();
+    }
+    if (pick >= 0){
+      var p0x = hx[pick] * W, p0y = hy[pick] * H;
+      var mx = lerp(p0x, T.x, v), my = lerp(p0y, T.y, v);
+      var col2 = mix(mix(DOT, AZ, u), RED, v), r3 = lerp(lerp(hr[pick], 2.4, u), 6.5, v);
+      ctx.fillStyle = rgba(col2, cl((t - hd[pick] * 900) / 500, 0, 1)); ctx.beginPath(); ctx.arc(mx, my, r3, 0, 6.2832); ctx.fill();
+    }
+  }
+  var start = 0, END = 4700;
+  function tick(now){
+    if (!start) start = now;
+    var t = now - start; draw(t);
+    var mins = Math.min(40, Math.floor(t / END * 40));
+    tcEl.textContent = '07:' + ('0' + mins).slice(-2);
+    if (t > 4300) open.classList.add('landed');
+    if (t < END) requestAnimationFrame(tick);
+  }
+  function run(){ layout(); if (STATIC) { draw(END); open.classList.add('landed'); } else { start = 0; requestAnimationFrame(tick); } }
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ layout(); draw(END); open.classList.add('landed'); }, 120); });
+  run();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if (STATIC || open.classList.contains('landed')) { layout(); draw(END); } });
+})();
+
+/* end card: the same field, quiet, with the one red dot left over */
+(function(){
+  var c = document.getElementById('endfield');
+  if (!c || !c.getContext) return;
+  var ctx = c.getContext('2d'), rnd = mulberry32(14);
+  function draw(){
+    var W = c.clientWidth, H = c.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    rnd = mulberry32(14);
+    ctx.fillStyle = 'rgb(196,210,226)';
+    for (var i = 0; i < 2600; i++){
+      var x = rnd() * W, y = rnd() * H, r = 0.7 + rnd() * 0.7;
+      var edge = Math.min(1, Math.hypot((x - W / 2) / (W / 2), (y - H / 2) / (H / 2)));
+      ctx.globalAlpha = 0.05 + 0.32 * edge * edge;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+    }
+    ctx.globalAlpha = 1; ctx.fillStyle = '#EB5A40';
+    ctx.beginPath(); ctx.arc(W * 0.86, H * 0.22, 5, 0, 6.2832); ctx.fill();
+  }
+  draw();
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(draw, 150); });
+})();
+
+</script>
+</body>
+</html>

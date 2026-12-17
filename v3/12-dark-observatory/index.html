@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strapivo · Your strategy. Last updated: just now.</title>
+  <meta name="description" content="Strapivo watches thousands of sources against your strategy every week. Your leadership team decides what to change, and every decision and its reason is kept.">
+  <link rel="icon" href="/v3/12-dark-observatory/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/v3/12-dark-observatory/assets/orb.css">
+  <link rel="stylesheet" href="/v3/12-dark-observatory/assets/observatory.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="sky-ambient" aria-hidden="true"></canvas>
+
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand-mark" href="/v3/12-dark-observatory" aria-label="Strapivo home">
+        <span>Strapivo</span>
+        <svg class="brand-orb strapivo-orb" viewBox="0 0 100 100" width="24" height="24" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-orb-fb" x1="14" y1="12" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#A9D6FF"/>
+              <stop offset="34%" stop-color="#3FA0FA"/>
+              <stop offset="70%" stop-color="#0082E6"/>
+              <stop offset="100%" stop-color="#004288"/>
+            </linearGradient>
+          </defs>
+          <circle class="orb-fallback" cx="50" cy="50" r="36" fill="none" stroke="url(#nav-orb-fb)" stroke-width="6"/>
+          <g data-ov-waves></g>
+        </svg>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/v3/12-dark-observatory" class="is-active" aria-current="page">Product</a>
+        <a href="/v3/12-dark-observatory/pricing">Pricing</a>
+        <a href="/v3/12-dark-observatory/about">About</a>
+        <a href="/v3" class="nav-index-link">All versions</a>
+        <a class="btn btn-primary nav-cta" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BEAT 1: FULL-VIEWPORT NIGHT SKY OBSERVATORY HERO -->
+    <section class="hero-observatory" aria-labelledby="hero-title">
+      <div class="hero-canvas-layer" aria-hidden="true">
+        <svg class="hero-static-sky" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="static-mw" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#004288" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#3FA0FA" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#004288" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M-80 820 L1520 60" stroke="url(#static-mw)" stroke-width="260"/>
+          <g fill="#DCE8F8" fill-opacity="0.45">
+            <circle cx="140" cy="120" r="1.2"/><circle cx="290" cy="210" r="1.1"/><circle cx="460" cy="95" r="1.4"/>
+            <circle cx="620" cy="180" r="1.1"/><circle cx="790" cy="110" r="1.5"/><circle cx="940" cy="160" r="1.3"/>
+            <circle cx="1090" cy="90" r="1.2"/><circle cx="1260" cy="190" r="1.6"/><circle cx="1350" cy="280" r="1.2"/>
+            <circle cx="840" cy="310" r="1.3"/><circle cx="980" cy="420" r="1.4"/><circle cx="1180" cy="380" r="1.5"/>
+            <circle cx="1290" cy="510" r="1.2"/><circle cx="710" cy="520" r="1.1"/><circle cx="520" cy="610" r="1.3"/>
+          </g>
+        </svg>
+        <canvas id="hero-sky"></canvas>
+      </div>
+
+      <div class="wrap hero-stage">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pip"></span><span class="idx">01 / 09</span> Strapivo Dynamic Strategy</p>
+          <h1 id="hero-title">Your strategy.<br>Last updated:<br><span class="accent-az">just now.</span></h1>
+          <p class="lede">Strapivo watches thousands of sources against your strategy every week. Your leadership team sees what shifted and decides what to change.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+            <a class="btn btn-ghost btn-lg" href="/v3/12-dark-observatory/pricing">See pricing</a>
+          </div>
+
+          <button type="button" class="explainer-thumb" id="open-explainer" aria-label="Watch how it works. Explainer coming soon.">
+            <span class="explainer-frame" aria-hidden="true">
+              <svg class="thumb-dots" viewBox="0 0 96 56">
+                <circle cx="14" cy="14" r="1" fill="#C2D4E6" fill-opacity="0.55"/>
+                <circle cx="28" cy="38" r="1.1" fill="#C2D4E6" fill-opacity="0.48"/>
+                <circle cx="18" cy="46" r="1" fill="#C2D4E6" fill-opacity="0.4"/>
+                <circle cx="78" cy="14" r="1.2" fill="#3FA0FA" fill-opacity="0.85"/>
+                <circle cx="82" cy="40" r="1.1" fill="#C2D4E6" fill-opacity="0.45"/>
+                <line x1="69" y1="19" x2="54" y2="28" stroke="#3FA0FA" stroke-opacity="0.7" stroke-width="0.9"/>
+                <circle cx="69" cy="19" r="2.5" fill="#D2452F"/>
+                <circle cx="48" cy="28" r="19" fill="none" stroke="#3FA0FA" stroke-opacity="0.4" stroke-dasharray="2 3"/>
+              </svg>
+              <span class="play-disc">
+                <svg width="10" height="12" viewBox="0 0 12 14" fill="none">
+                  <path d="M1.5 1.4L11 7L1.5 12.6V1.4Z" fill="#FFFFFF"/>
+                </svg>
+              </span>
+            </span>
+            <span class="explainer-meta">
+              <span class="ex-title">Watch how it works</span>
+              <span class="ex-sub">Explainer coming soon</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="hero-aperture" aria-label="Monumental Vivo observatory lens holding the Ambition, with one red signal linked by a thin Azure light beam">
+          <div class="aperture-glow"></div>
+          <svg class="aperture-reticle" viewBox="0 0 600 600" aria-hidden="true">
+            <defs>
+              <radialGradient id="red-signal-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#D2452F" stop-opacity="0.88"/>
+                <stop offset="48%" stop-color="#D2452F" stop-opacity="0.24"/>
+                <stop offset="100%" stop-color="#D2452F" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="signal-beam" x1="518" y1="88" x2="438" y2="168" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A9D6FF" stop-opacity="0.96"/>
+                <stop offset="55%" stop-color="#3FA0FA" stop-opacity="0.86"/>
+                <stop offset="100%" stop-color="#0082E6" stop-opacity="0.45"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Precision observatory declination arcs and degree ticks -->
+            <circle cx="300" cy="300" r="284" fill="none" stroke="#A9D6FF" stroke-opacity="0.14" stroke-dasharray="2 9"/>
+            <circle cx="300" cy="300" r="252" fill="none" stroke="#3FA0FA" stroke-opacity="0.18"/>
+            <line x1="300" y1="4" x2="300" y2="24" stroke="#A9D6FF" stroke-opacity="0.42"/>
+            <line x1="300" y1="576" x2="300" y2="596" stroke="#A9D6FF" stroke-opacity="0.42"/>
+            <line x1="4" y1="300" x2="24" y2="300" stroke="#A9D6FF" stroke-opacity="0.42"/>
+            <line x1="576" y1="300" x2="596" y2="300" stroke="#A9D6FF" stroke-opacity="0.42"/>
+            <line x1="94" y1="94" x2="108" y2="108" stroke="#A9D6FF" stroke-opacity="0.22"/>
+            <line x1="492" y1="492" x2="506" y2="506" stroke="#A9D6FF" stroke-opacity="0.22"/>
+            <line x1="94" y1="506" x2="108" y2="492" stroke="#A9D6FF" stroke-opacity="0.22"/>
+
+            <!-- Thin luminous Azure light line from the single red dot just outside the lens straight into Vivo's rim -->
+            <line x1="518" y1="88" x2="438" y2="168" stroke="url(#signal-beam)" stroke-width="1.6"/>
+            <circle cx="438" cy="168" r="3.6" fill="#A9D6FF"/>
+
+            <!-- The single red dot #D2452F sitting just outside the Vivo lens -->
+            <circle class="red-star-pulse" cx="518" cy="88" r="34" fill="url(#red-signal-glow)"/>
+            <circle class="red-star-pulse" cx="518" cy="88" r="14" fill="none" stroke="#D2452F" stroke-opacity="0.65" stroke-width="1"/>
+            <circle cx="518" cy="88" r="5.6" fill="#D2452F"/>
+          </svg>
+
+          <div class="aperture-vivo">
+            <svg class="strapivo-orb" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <linearGradient id="hero-orb-fb" x1="14" y1="12" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#A9D6FF"/>
+                  <stop offset="34%" stop-color="#3FA0FA"/>
+                  <stop offset="70%" stop-color="#0082E6"/>
+                  <stop offset="100%" stop-color="#004288"/>
+                </linearGradient>
+              </defs>
+              <circle class="orb-fallback" cx="50" cy="50" r="37" fill="none" stroke="url(#hero-orb-fb)" stroke-width="4.2"/>
+              <g data-ov-waves></g>
+            </svg>
+            <div class="aperture-core-label">
+              <span class="tag">Vivo · Ambition</span>
+              <span class="ambition-quote">"By 2030, earn half of our profit from service contracts."</span>
+              <span class="co">Fennowick Pumps · Illustrative</span>
+            </div>
+          </div>
+
+          <div class="red-beacon">
+            <span>1 signal · Primary source</span>
+          </div>
+
+          <div class="aperture-caption">
+            <span>Thousands of sources</span>
+            <span>One matters tonight</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="trusted-strip">
+        <div class="wrap">
+          <p class="trusted-label">Trusted by</p>
+          <div class="trusted-grid">
+            <img src="/v3/12-dark-observatory/assets/logos/lego.png" alt="LEGO" class="logo-lego">
+            <img src="/v3/12-dark-observatory/assets/logos/nespresso.png" alt="Nespresso">
+            <img src="/v3/12-dark-observatory/assets/logos/ubc.png" alt="University of British Columbia">
+            <img src="/v3/12-dark-observatory/assets/logos/stc.png" alt="stc">
+            <img src="/v3/12-dark-observatory/assets/logos/strategyzer.png" alt="Strategyzer">
+            <img src="/v3/12-dark-observatory/assets/logos/imd.png" alt="IMD">
+            <img src="/v3/12-dark-observatory/assets/logos/survitec.png" alt="Survitec">
+            <img src="/v3/12-dark-observatory/assets/logos/sanovo.png" alt="Sanovo Technology Group">
+            <img src="/v3/12-dark-observatory/assets/logos/laurastar.png" alt="Laurastar">
+            <img src="/v3/12-dark-observatory/assets/logos/lorenz.png" alt="Lorenz">
+            <img src="/v3/12-dark-observatory/assets/logos/onecare.png" alt="OneCare Group" class="logo-tall">
+            <img src="/v3/12-dark-observatory/assets/logos/alumeco.png" alt="Alumeco">
+            <img src="/v3/12-dark-observatory/assets/logos/qleanair.png" alt="QleanAir">
+            <img src="/v3/12-dark-observatory/assets/logos/bsm.png" alt="BSM">
+            <img src="/v3/12-dark-observatory/assets/logos/ramseyer.png" alt="Ramseyer">
+            <img src="/v3/12-dark-observatory/assets/logos/copenhagen-changery.png" alt="Copenhagen Changery" class="logo-tall">
+            <img src="/v3/12-dark-observatory/assets/logos/nordic-powergroup.png" alt="Nordic Powergroup" class="logo-tall">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 2: THE PROBLEM -->
+    <section class="obs-section" aria-labelledby="beat2-title">
+      <div class="wrap split" data-reveal>
+        <div class="split-text">
+          <p class="eyebrow"><span class="pip red"></span><span class="idx">02 / 09</span> The problem</p>
+          <h2 id="beat2-title">There are 52 Thursdays in a year. Annual strategy only uses one.</h2>
+          <p class="lede">Annual planning is too slow for live markets. Spot a shift in week 9, and a yearly review waits until week 52 to react. A weekly rhythm puts it on the table that same Thursday.</p>
+          <p class="detail-note">Small weekly course corrections cost a fraction of one late turn at the end of the year.</p>
+        </div>
+
+        <div class="obs-plate weeks-plate" aria-label="Comparison of annual review waiting 43 weeks versus a weekly one-hour session acting in 1 week">
+          <div>
+            <div class="week-track-head">
+              <span class="label">Annual review</span>
+              <span class="tag">Shift appears in week 9</span>
+            </div>
+            <div class="week-bars" aria-hidden="true">
+              <span class="week-bar"></span><span class="week-bar"></span><span class="week-bar"></span><span class="week-bar"></span>
+              <span class="week-bar"></span><span class="week-bar"></span><span class="week-bar"></span><span class="week-bar"></span>
+              <span class="week-bar is-event"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-wait"></span><span class="week-bar is-wait"></span>
+              <span class="week-bar is-annual-end"></span>
+            </div>
+            <div class="week-caption">
+              <span class="red-text">43 weeks waiting for the review</span>
+              <span>Week 52 offsite</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="week-track-head">
+              <span class="label">Weekly Strapivo session</span>
+              <span class="tag is-az">One hour every Thursday</span>
+            </div>
+            <div class="week-bars" aria-hidden="true">
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-event"></span>
+              <span class="week-bar is-weekly is-active"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+              <span class="week-bar is-weekly"></span><span class="week-bar is-weekly"></span>
+            </div>
+            <div class="week-caption">
+              <span class="az-text">1 week to Thursday's agenda</span>
+              <strong>52 chances to adjust course</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CINEMATIC MOMENT 1 · BEAT 3: SKY NARROWS TO AMBITION -->
+    <section class="obs-section narrow-section" id="ambition-beat" aria-labelledby="beat3-title">
+      <div class="wrap" data-reveal>
+        <div class="narrow-header">
+          <div class="section-head">
+            <p class="eyebrow"><span class="pip"></span><span class="idx">03 / 09</span> Market intelligence</p>
+            <h2 id="beat3-title">Your Ambition decides which news matters.</h2>
+            <p class="lede">Vivo, your Sparring Partner, holds your Ambition inside the lens and checks thousands of sources against it. Everything off target fades out; only signals that touch your goals stay lit.</p>
+          </div>
+          <div class="narrow-status">
+            <span>Sky narrowed</span>
+            <span class="dim">Fennowick Pumps · Illustrative</span>
+          </div>
+        </div>
+
+        <div class="narrow-panorama" aria-label="Observatory sky narrowing around Fennowick Pumps Ambition to three relevant signals">
+          <canvas id="narrow-sky" aria-hidden="true"></canvas>
+
+          <div class="narrow-lens-col">
+            <div class="narrow-ring-wrap">
+              <svg class="strapivo-orb" viewBox="0 0 100 100" aria-hidden="true">
+                <defs>
+                  <linearGradient id="lens-orb-fb" x1="14" y1="12" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#A9D6FF"/>
+                    <stop offset="34%" stop-color="#3FA0FA"/>
+                    <stop offset="70%" stop-color="#0082E6"/>
+                    <stop offset="100%" stop-color="#004288"/>
+                  </linearGradient>
+                </defs>
+                <circle class="orb-fallback" cx="50" cy="50" r="37" fill="none" stroke="url(#lens-orb-fb)" stroke-width="4.2"/>
+                <g data-ov-waves></g>
+              </svg>
+              <div class="lens-ambition-copy">
+                <span class="ey">Ambition</span>
+                <blockquote>"By 2030, earn half of our profit from service contracts."</blockquote>
+                <span class="co">Fennowick Pumps · Illustrative</span>
+              </div>
+            </div>
+
+            <div class="narrow-legend" aria-hidden="true">
+              <span><i style="background: rgba(200,218,238,0.32)"></i>Faded noise</span>
+              <span><i style="background: #3FA0FA"></i>Touches your goals</span>
+              <span><i style="background: #D2452F"></i>Urgent threat</span>
+            </div>
+          </div>
+
+          <div class="narrow-signals-col">
+            <div class="cluster-card is-threat">
+              <div class="c-tag"><span class="c-dot"></span>Urgent signal · Primary source</div>
+              <div class="c-title">Rival pump maker offers free remote monitoring with every contract</div>
+              <div class="c-sub">Touches: Grow service contracts by 15% a year</div>
+            </div>
+
+            <div class="cluster-card">
+              <div class="c-tag"><span class="c-dot"></span>Regulation · Strong match</div>
+              <div class="c-title">EU water reuse rules push utilities to replace older pumps by 2029</div>
+              <div class="c-sub">Touches: Win two water utilities outside Denmark</div>
+            </div>
+
+            <div class="cluster-card">
+              <div class="c-tag"><span class="c-dot"></span>Input cost · Watch closely</div>
+              <div class="c-title">Steel price rises 9% in a quarter</div>
+              <div class="c-sub">Touches: Keep gross margin on new pumps above 32%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 4: THE INBOX -->
+    <section class="obs-section" aria-labelledby="beat4-title">
+      <div class="wrap" data-reveal>
+        <div class="section-head" style="max-width: 740px;">
+          <p class="eyebrow"><span class="pip"></span><span class="idx">04 / 09</span> The inbox</p>
+          <h2 id="beat4-title">New signals wait in the inbox until your team sorts them.</h2>
+          <p class="lede">Vivo screens out noise before you see a thing. Everything else sits in the inbox until someone on your team marks it Relevant, Watching, or Dismissed.</p>
+        </div>
+
+        <div class="inbox-deck" data-step="sorted">
+          <div class="inbox-stage-bar">
+            <div class="inbox-tabs" role="tablist" aria-label="Inbox sorting stages">
+              <button type="button" class="inbox-tab" role="tab" aria-selected="false" data-step="arrive">01 Arrive</button>
+              <button type="button" class="inbox-tab" role="tab" aria-selected="false" data-step="screen">02 Vivo screens</button>
+              <button type="button" class="inbox-tab is-active" role="tab" aria-selected="true" data-step="sorted">03 Team sorts</button>
+            </div>
+            <span class="inbox-demo-tag">Fennowick Pumps · Illustrative inbox</span>
+          </div>
+
+          <div class="inbox-grid">
+            <div class="obs-plate inbox-incoming" style="padding: 22px;">
+              <div class="inbox-col-title">New feed · Screened by Vivo</div>
+              <div class="raw-sig is-red"><span class="dot"></span><span>Rival offers free remote monitoring with every contract</span></div>
+              <div class="raw-sig"><span class="dot"></span><span>Steel price rises 9% in a quarter</span></div>
+              <div class="raw-sig"><span class="dot"></span><span>Pump maker opens a Texas plant</span></div>
+              <div class="raw-sig is-noise"><span class="dot"></span><span>Local football club signs a sponsor</span></div>
+              <div class="raw-sig is-noise"><span class="dot"></span><span>Ten tips for a tidy garden</span></div>
+            </div>
+
+            <div class="inbox-sorted-rows">
+              <div class="sorted-row is-relevant">
+                <div>
+                  <div class="sorted-state">Relevant</div>
+                  <div class="sorted-title">Rival offers free remote monitoring</div>
+                  <div class="sorted-sub">Directly pressures service renewal pricing</div>
+                </div>
+                <div class="sorted-arrow" aria-hidden="true">&rarr;</div>
+                <div>
+                  <div class="sorted-action-title">Linked to: Grow service contracts by 15% a year</div>
+                  <div class="sorted-action-sub">Goes straight to your next weekly session</div>
+                </div>
+              </div>
+
+              <div class="sorted-row is-watching">
+                <div>
+                  <div class="sorted-state">Watching</div>
+                  <div class="sorted-title">Steel price rises 9% in a quarter</div>
+                  <div class="sorted-sub">Could tighten gross margin on new pumps</div>
+                </div>
+                <div class="sorted-arrow" aria-hidden="true">&rarr;</div>
+                <div>
+                  <div class="sorted-action-title">Revisit date set for 12 Jan</div>
+                  <div class="sorted-action-sub">Returns to New automatically on that date</div>
+                </div>
+              </div>
+
+              <div class="sorted-row is-dismissed">
+                <div>
+                  <div class="sorted-state">Dismissed</div>
+                  <div class="sorted-title">Pump maker opens a Texas plant</div>
+                  <div class="sorted-sub">Outside Fennowick's Northern European focus</div>
+                </div>
+                <div class="sorted-arrow" aria-hidden="true">&rarr;</div>
+                <div>
+                  <div class="sorted-action-title">Reason recorded: Not our market</div>
+                  <div class="sorted-action-sub">Can be brought back any time if plans change</div>
+                </div>
+              </div>
+
+              <div class="sorted-row is-filtered">
+                <div>
+                  <div class="sorted-state">Filtered</div>
+                  <div class="sorted-title">Unrelated press and chatter</div>
+                  <div class="sorted-sub">Screened out first by Vivo</div>
+                </div>
+                <div class="sorted-arrow" aria-hidden="true">&rarr;</div>
+                <div>
+                  <div class="sorted-action-title">Cleared before your team opens the inbox</div>
+                  <div class="sorted-action-sub">Keeps triage fast and focused</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CINEMATIC MOMENT 2 · BEAT 5: FULL-WIDTH DECISION CONSOLE -->
+    <section class="obs-section decision-cinema" aria-labelledby="beat5-title">
+      <div class="wrap" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow"><span class="pip"></span><span class="idx">05 / 09</span> The decision</p>
+          <h2 id="beat5-title">Every question ends in one of five answers.</h2>
+          <p class="lede">In one hour a week, your leadership team weighs the evidence and makes a call. When the room confirms it, the decision gets its own permanent number.</p>
+        </div>
+
+        <div class="stance-constellation" data-stances>
+          <div class="decision-q">Thursday agenda · Should we bundle remote monitoring too?</div>
+
+          <div class="stance-row" role="group" aria-label="The five Strapivo decision stances">
+            <button type="button" class="stance-btn" data-stance="Hold" aria-pressed="false">Hold</button>
+            <button type="button" class="stance-btn is-chosen" data-stance="Adapt" aria-pressed="true">Adapt</button>
+            <button type="button" class="stance-btn" data-stance="Pivot" aria-pressed="false">Pivot</button>
+            <button type="button" class="stance-btn" data-stance="Take advantage" aria-pressed="false">Take advantage</button>
+            <button type="button" class="stance-btn" data-stance="Not yet" aria-pressed="false">Not yet</button>
+          </div>
+
+          <p class="stance-note" data-stance-note>Adapt: Keep your ambition and target, then adjust how you deliver it. Confirmed for Fennowick as SDS-2026-014.</p>
+
+          <div class="decision-beam" aria-hidden="true"></div>
+
+          <div class="obs-plate sds-monument">
+            <div class="sds-code">SDS-2026-014</div>
+            <div class="sds-meta">Adapt · Confirmed by leadership team · Fennowick Pumps</div>
+            <p class="sds-body">Keep the 15% service target. Bundle remote monitoring into every new service contract from Q1.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 6: ENTERPRISE MEMORY -->
+    <section class="obs-section" aria-labelledby="beat6-title">
+      <div class="wrap split" data-reveal>
+        <div class="split-text">
+          <p class="eyebrow"><span class="pip"></span><span class="idx">06 / 09</span> Enterprise memory</p>
+          <h2 id="beat6-title">Six months later, the reason is still there.</h2>
+          <p class="lede">Ask Vivo why you made a call and you get the confirmed decision, the date, and the reasoning behind it. Your strategy never resets when people change roles or forget an old deck.</p>
+        </div>
+
+        <div class="memory-stage">
+          <div class="memory-vivo">
+            <svg class="strapivo-orb" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <linearGradient id="mem-orb-fb" x1="14" y1="12" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#A9D6FF"/>
+                  <stop offset="34%" stop-color="#3FA0FA"/>
+                  <stop offset="70%" stop-color="#0082E6"/>
+                  <stop offset="100%" stop-color="#004288"/>
+                </linearGradient>
+              </defs>
+              <circle class="orb-fallback" cx="50" cy="50" r="37" fill="none" stroke="url(#mem-orb-fb)" stroke-width="4.5"/>
+              <g data-ov-waves></g>
+            </svg>
+            <div class="memory-prompt">
+              Why did we bundle remote monitoring?
+              <span>Ask Vivo</span>
+            </div>
+          </div>
+
+          <div class="obs-plate memory-card">
+            <div class="m-ref">SDS-2026-014 · ADAPT · 5 MARCH 2026</div>
+            <p class="m-why"><strong>Why:</strong> A rival started including remote monitoring at no extra charge. The leadership team kept the 15% service contract target and updated the offer from Q1 instead.</p>
+            <div class="m-foot">Confirmed by leadership team · Primary source linked · In your approved strategy</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 7: YOU STAY IN CHARGE -->
+    <section class="obs-section" aria-labelledby="beat7-title">
+      <div class="wrap split flip" data-reveal>
+        <div class="split-text">
+          <p class="eyebrow"><span class="pip"></span><span class="idx">07 / 09</span> You stay in charge</p>
+          <h2 id="beat7-title">Vivo proposes. Your team decides.</h2>
+          <p class="lede">Nothing updates your approved strategy without human confirmation. Every proposal links straight back to its source and your approved strategy.</p>
+          <div class="hosting-note">
+            <span>Hosting choice: pick EU-only hosting, or a USA option.</span>
+          </div>
+        </div>
+
+        <div class="stamps-field" aria-label="Five governance guarantees">
+          <span class="trust-stamp tilt-a">Source linked</span>
+          <span class="trust-stamp tilt-b">Dated</span>
+          <span class="trust-stamp tilt-c">Traced to your strategy</span>
+          <span class="trust-stamp tilt-d">Confirmed by your team</span>
+          <span class="trust-stamp tilt-e">On the record</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 8: ABOUT & PRICING TEASERS -->
+    <section class="obs-section" aria-labelledby="beat8-title">
+      <div class="wrap" data-reveal>
+        <h2 id="beat8-title" class="skip-link">Explore team and pricing</h2>
+        <div class="portal-grid">
+          <a class="obs-plate portal-card" href="/v3/12-dark-observatory/about">
+            <div>
+              <p class="eyebrow"><span class="idx">08 / 09</span> Who we are</p>
+              <h3>20+ years of strategy consulting. Now built to run every week.</h3>
+              <p class="p-desc">From SMEs to large enterprises, we have worked alongside leadership teams on their hardest calls.</p>
+              <div class="portal-avatars" aria-hidden="true">
+                <span class="avatar-ring"><img src="/v3/12-dark-observatory/assets/team/paris-B.png" alt=""></span>
+                <span class="avatar-ring"><img src="/v3/12-dark-observatory/assets/team/mathias-B.png" alt=""></span>
+                <span class="avatar-ring"><img src="/v3/12-dark-observatory/assets/team/michael-B.png" alt=""></span>
+                <span class="avatar-ring"><img src="/v3/12-dark-observatory/assets/team/paul-B.png" alt=""></span>
+              </div>
+            </div>
+            <span class="portal-link">Meet the team &rarr;</span>
+          </a>
+
+          <a class="obs-plate portal-card is-az" href="/v3/12-dark-observatory/pricing">
+            <div>
+              <p class="eyebrow"><span class="idx">08 / 09</span> Pricing</p>
+              <h3>Plans start at €5,000 a year. Vivo is in every plan.</h3>
+              <p class="p-desc">Core for teams of five mapping their business. Pro for weekly Dynamic Strategy. Enterprise for multi-business groups.</p>
+            </div>
+            <span class="portal-link">See pricing &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 9: GRAND OBSERVATORY CLOSING DOME -->
+    <section class="closing-dome" aria-labelledby="beat9-title">
+      <div class="dome-horizon" aria-hidden="true"></div>
+      <div class="wrap" data-reveal>
+        <p class="eyebrow"><span class="pip"></span><span class="idx">09 / 09</span> Start</p>
+        <h2 id="beat9-title">What should your team decide next Thursday?</h2>
+        <p class="lede">Bring your current strategy and one live decision on your mind. There is no checkout. It starts with a conversation.</p>
+
+        <div class="closing-ring-cta">
+          <svg class="strapivo-orb" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <linearGradient id="close-orb-fb" x1="14" y1="12" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A9D6FF"/>
+                <stop offset="34%" stop-color="#3FA0FA"/>
+                <stop offset="70%" stop-color="#0082E6"/>
+                <stop offset="100%" stop-color="#004288"/>
+              </linearGradient>
+            </defs>
+            <circle class="orb-fallback" cx="50" cy="50" r="39" fill="none" stroke="url(#close-orb-fb)" stroke-width="3.6"/>
+            <g data-ov-waves></g>
+          </svg>
+          <a class="btn btn-primary btn-lg" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Strapivo · Dynamic Strategy</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/v3/12-dark-observatory">Product</a>
+        <a href="/v3/12-dark-observatory/pricing">Pricing</a>
+        <a href="/v3/12-dark-observatory/about">About</a>
+        <a href="/v3">All versions</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="obs-modal" id="explainer-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="obs-modal-card">
+      <p class="eyebrow"><span class="pip"></span> Video preview</p>
+      <h3 id="modal-title">Explainer coming soon.</h3>
+      <p>We are recording a short walkthrough with Vivo right now. If you would like to see Strapivo running on your own strategy sooner, let us talk.</p>
+      <div class="obs-modal-actions">
+        <a class="btn btn-primary" href="mailto:strategy@strapivo.com?subject=Live%20Strapivo%20walkthrough">Start a conversation</a>
+        <button type="button" class="btn btn-ghost" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/v3/12-dark-observatory/assets/orb.js"></script>
+  <script src="/v3/12-dark-observatory/assets/observatory.js"></script>
+</body>
+</html>

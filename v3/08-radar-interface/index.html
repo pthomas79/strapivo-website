@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strapivo · Your strategy, live on the radar</title>
+  <meta name="description" content="Strapivo checks thousands of sources against your approved strategy every week. Sort live signals on the radar and see how your leadership team decides.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/v3/08-radar-interface/assets/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/v3/08-radar-interface/assets/orb.css">
+  <link rel="stylesheet" href="/v3/08-radar-interface/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-mark" href="/v3/08-radar-interface" aria-label="Strapivo home">
+        <img src="/v3/08-radar-interface/assets/logos/strategy-primary-azure.svg" alt="Strapivo" width="102" height="21">
+        <span class="brand-tag">Radar 08</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/v3/08-radar-interface" aria-current="page">Radar</a>
+        <a href="/v3/08-radar-interface/about">About</a>
+        <a href="/v3/08-radar-interface/pricing">Pricing</a>
+        <a class="nav-index nav-hide-sm" href="/v3">All versions</a>
+        <a class="btn" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- BEAT 1: INTERACTIVE RADAR HERO -->
+    <section class="hero-radar" aria-labelledby="hero-title">
+      <div class="wrap wrap-hero">
+        <div class="hero-top">
+          <div class="hero-copy">
+            <p class="eyebrow"><b>01</b> / 09 · Interactive radar · Fennowick Pumps (illustrative)</p>
+            <h1 id="hero-title">Your strategy, <span class="accent">live on the radar.</span></h1>
+            <p class="hero-lede">Strapivo checks thousands of sources against your approved strategy every week. Sort any signal on the rim to unlock the story.</p>
+          </div>
+          <div class="hero-right">
+            <button type="button" class="explainer-thumb" id="explainer-trigger" aria-haspopup="dialog">
+              <span class="explainer-poster" aria-hidden="true">
+                <svg class="poster-dots" viewBox="0 0 128 70">
+                  <circle cx="64" cy="35" r="28" fill="none" stroke="#141B24" stroke-opacity=".16" stroke-dasharray="2 3"/>
+                  <circle cx="64" cy="35" r="17" fill="none" stroke="#006FD1" stroke-opacity=".28" stroke-dasharray="2 3"/>
+                  <circle cx="20" cy="14" r="1.4" fill="#141B24" fill-opacity=".42"/>
+                  <circle cx="34" cy="52" r="1.4" fill="#141B24" fill-opacity=".35"/>
+                  <circle cx="98" cy="16" r="2.2" fill="#D2452F"/>
+                  <circle cx="108" cy="48" r="1.4" fill="#141B24" fill-opacity=".42"/>
+                  <circle cx="26" cy="36" r="1.4" fill="#006FD1" fill-opacity=".6"/>
+                  <circle cx="88" cy="54" r="1.4" fill="#141B24" fill-opacity=".35"/>
+                  <circle cx="114" cy="28" r="1.4" fill="#141B24" fill-opacity=".3"/>
+                </svg>
+                <span class="play-badge">
+                  <svg width="11" height="13" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path d="M1 1.5l10 5.5-10 5.5V1.5z"/></svg>
+                </span>
+              </span>
+              <span class="explainer-meta">
+                <strong>Watch how it works</strong>
+                <span>Explainer coming soon</span>
+              </span>
+            </button>
+            <button type="button" class="btn btn-ghost" data-action="unlock-all" data-jump="1">Show me the full story</button>
+          </div>
+        </div>
+
+        <!-- THE INTERACTIVE RADAR INSTRUMENT -->
+        <div class="radar-deck" id="radar-stage">
+          <div class="deck-chrome">
+            <div class="deck-id">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>Fennowick Pumps · Weekly Radar · Illustrative demo</span>
+            </div>
+            <div class="deck-controls">
+              <button type="button" class="deck-link-btn" data-action="unlock-all" data-jump="0">Unlock all chapters</button>
+              <button type="button" class="deck-link-btn" id="btn-reset-radar">Reset radar</button>
+            </div>
+          </div>
+
+          <div class="deck-body">
+            <!-- Left: Concept-39 Dot-Ring Radar with Vivo Holding the Ambition -->
+            <div class="radar-arena">
+              <div class="radar-square">
+                <canvas id="radar-canvas" aria-label="Interactive dot-field radar showing thousands of market sources around Fennowick Pumps' Ambition"></canvas>
+
+                <!-- Vivo (animated Strapivo ring logo) holding the Ambition at dead centre -->
+                <div class="radar-core">
+                  <svg class="radar-core-orb" viewBox="0 0 100 100" aria-hidden="true">
+                    <g data-ov-waves></g>
+                  </svg>
+                  <div class="radar-ambition-plate">
+                    <span class="core-kicker">Vivo · Ambition</span>
+                    <p class="core-text">By 2030, earn half of our profit from service contracts.</p>
+                    <span class="core-sub">Fennowick Pumps</span>
+                  </div>
+                </div>
+
+                <!-- Interactive accessible blip buttons -->
+                <div class="radar-blips" id="radar-blips"></div>
+              </div>
+
+              <div class="radar-legend" aria-hidden="true">
+                <div class="legend-items">
+                  <span class="legend-item"><span class="legend-swatch" style="background:#D2452F"></span>Primary threat</span>
+                  <span class="legend-item"><span class="legend-swatch" style="background:#006FD1"></span>Relevant</span>
+                  <span class="legend-item"><span class="legend-swatch" style="background:#141B24"></span>Unsorted rim</span>
+                </div>
+                <span>Click a signal to sort</span>
+              </div>
+            </div>
+
+            <!-- Right: Mini Inbox -->
+            <aside class="mini-inbox" aria-label="Fennowick Pumps signal inbox">
+              <div class="inbox-header">
+                <div class="inbox-title-row">
+                  <h2>Signal Inbox</h2>
+                  <span class="inbox-sub">Vivo screened out noise first</span>
+                </div>
+                <div class="inbox-tabs" role="tablist" aria-label="Inbox tabs">
+                  <button type="button" class="inbox-tab" role="tab" data-tab="new" aria-selected="true">New <span class="tab-count">4</span></button>
+                  <button type="button" class="inbox-tab" role="tab" data-tab="relevant" aria-selected="false">Relevant <span class="tab-count">0</span></button>
+                  <button type="button" class="inbox-tab" role="tab" data-tab="watching" aria-selected="false">Watching <span class="tab-count">0</span></button>
+                  <button type="button" class="inbox-tab" role="tab" data-tab="dismissed" aria-selected="false">Dismissed <span class="tab-count">0</span></button>
+                  <button type="button" class="inbox-tab" role="tab" data-tab="filtered" aria-selected="false">Filtered</button>
+                </div>
+              </div>
+
+              <!-- Static HTML fallback inside inbox-body when JS is off -->
+              <div class="inbox-body" id="inbox-body">
+                <div class="triage-card is-danger">
+                  <div class="triage-meta">
+                    <span class="sev-danger">Threat</span>
+                    <span>Primary source · Competitor announcement</span>
+                  </div>
+                  <h3>Rival pump maker offers free remote monitoring with every contract</h3>
+                  <p class="triage-why">Directly challenges Fennowick Service pricing and renewal margin across Northern Europe.</p>
+                  <div class="triage-criterion">
+                    <span>Suggested Success Criterion</span>
+                    Grow service contracts by 15% a year
+                  </div>
+                </div>
+                <ul class="signal-list">
+                  <li class="signal-row">
+                    <div class="signal-row-main">
+                      <span class="row-dot azure"></span>
+                      <div>
+                        <strong>EU water reuse rules push utilities to replace older pumps by 2029</strong>
+                        <p>Linked to: Win two water utilities outside Denmark</p>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="signal-row">
+                    <div class="signal-row-main">
+                      <span class="row-dot"></span>
+                      <div>
+                        <strong>Steel price rises 9% in a quarter</strong>
+                        <p>Linked to: Keep gross margin on new pumps above 32%</p>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="signal-row">
+                    <div class="signal-row-main">
+                      <span class="row-dot muted"></span>
+                      <div>
+                        <strong>Pump maker opens a Texas plant</strong>
+                        <p>Outside Northern Europe · Dismissed can be brought back</p>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+
+          <div class="deck-footer">
+            <div class="progress-steps" aria-label="Interactive story progress">
+              <a class="p-step is-done" id="p-step-1" href="#problem"><span class="p-num">1</span>Sort a signal</a>
+              <a class="p-step" id="p-step-2" href="#decision"><span class="p-num">2</span>Pick a stance</a>
+              <a class="p-step" id="p-step-3" href="#memory"><span class="p-num">3</span>Record SDS-2026-014</a>
+            </div>
+            <div class="deck-status" id="deck-status-text" aria-live="polite">
+              <strong>Step 1:</strong> Click any signal on the shaded rim and sort it.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUSTED BY (V7 LOGOS) -->
+    <section class="trusted-band" aria-label="Trusted by">
+      <div class="wrap">
+        <p class="trusted-label">Trusted by</p>
+        <div class="logo-grid">
+          <div class="logo-cell"><img class="logo-lego" src="/v3/08-radar-interface/assets/logos/lego.png" alt="LEGO" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-004.png" alt="Nespresso" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-006.png" alt="The University of British Columbia" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-008.png" alt="stc" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-010.png" alt="Strategyzer" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-012.png" alt="IMD" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-014.png" alt="Survitec" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-016.png" alt="Sanovo Technology Group" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-018.png" alt="Laurastar" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-020.png" alt="Lorenz" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-022.png" alt="OneCare Group" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-024.png" alt="Alumeco" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-026.png" alt="QleanAir" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-028.png" alt="BSM" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-030.png" alt="Ramseyer" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-032.png" alt="Copenhagen Changery" loading="lazy"></div>
+          <div class="logo-cell"><img src="/v3/08-radar-interface/assets/logos/logo-034.png" alt="Nordic Powergroup" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 2: THE PROBLEM -->
+    <section class="story-band" id="problem" data-unlock="1" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="unlock-bar">
+          <span class="unlock-msg"><span class="lock-dot" aria-hidden="true"></span>Locked · Sort 1 signal on the radar above to unlock this chapter</span>
+          <span class="unlock-btns">
+            <a class="deck-link-btn" href="#radar-stage">Go to radar</a>
+            <button type="button" class="deck-link-btn" data-action="unlock-all" data-jump="0">Show me the full story</button>
+          </span>
+        </div>
+        <div class="two-col">
+          <div class="col-copy">
+            <p class="eyebrow"><b>02</b> / 09 · Why annual plans go stale</p>
+            <h2 id="problem-title">Markets shift in week 9. Annual plans answer in week 52.</h2>
+            <p class="body-copy">A year gives your leadership team 52 Thursdays. Most companies spend only one of them looking at their strategy. When a competitor changes its offer in March, waiting until December costs you the year.</p>
+          </div>
+          <div class="cadence-card" aria-label="Comparison of annual strategy review waiting 43 weeks versus weekly session acting the same week">
+            <div class="cadence-block">
+              <div class="cadence-head">
+                <span class="label">Annual review</span>
+                <span class="stat">Waits 43 weeks</span>
+              </div>
+              <div class="weeks-bar" aria-hidden="true">
+                <span class="w-tick"></span><span class="w-tick"></span><span class="w-tick"></span><span class="w-tick"></span><span class="w-tick"></span><span class="w-tick"></span><span class="w-tick"></span><span class="w-tick"></span>
+                <span class="w-tick w-shift"></span>
+                <span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span>
+                <span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span>
+                <span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span>
+                <span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span><span class="w-tick w-wait"></span>
+                <span class="w-tick w-wait"></span><span class="w-tick w-wait"></span>
+                <span class="w-tick w-end"></span>
+              </div>
+              <p class="cadence-caption">Change spotted in week 9 sits outside the plan until the year-end offsite.</p>
+            </div>
+            <div class="cadence-block">
+              <div class="cadence-head">
+                <span class="label">Weekly Dynamic Strategy session</span>
+                <span class="stat is-az">On Thursday's agenda</span>
+              </div>
+              <div class="weeks-bar" aria-hidden="true">
+                <span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span>
+                <span class="w-tick w-weekly w-hit"></span>
+                <span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span>
+                <span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span>
+                <span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span>
+                <span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span>
+                <span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span><span class="w-tick w-weekly"></span>
+              </div>
+              <p class="cadence-caption">Small weekly corrections keep your team ahead instead of reacting months late.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 3: MARKET INTELLIGENCE & AMBITION -->
+    <section class="story-band band-white" id="intelligence" data-unlock="1" aria-labelledby="intel-title">
+      <div class="wrap">
+        <div class="col-copy" style="max-width:740px">
+          <p class="eyebrow"><b>03</b> / 09 · Market intelligence · Fennowick Pumps (illustrative)</p>
+          <h2 id="intel-title">Your Ambition decides which news gets through.</h2>
+          <p class="body-copy">Vivo, your Sparring Partner, holds your approved Ambition and checks thousands of sources against your focus criteria. Instead of generic sector alerts, you only see shifts that affect what your business said must succeed.</p>
+        </div>
+        <div class="criteria-grid">
+          <article class="criterion-card">
+            <div>
+              <span class="c-idx">Success Criterion 01</span>
+              <h3>Grow service contracts by 15% a year</h3>
+            </div>
+            <div class="criterion-signal">
+              <strong>Matched signal · Primary threat</strong>
+              Rival pump maker offers free remote monitoring with every contract.
+            </div>
+          </article>
+          <article class="criterion-card">
+            <div>
+              <span class="c-idx">Success Criterion 02</span>
+              <h3>Keep gross margin on new pumps above 32%</h3>
+            </div>
+            <div class="criterion-signal">
+              <strong>Matched signal · Margin watch</strong>
+              Steel price rises 9% in a quarter.
+            </div>
+          </article>
+          <article class="criterion-card">
+            <div>
+              <span class="c-idx">Success Criterion 03</span>
+              <h3>Win two water utilities outside Denmark</h3>
+            </div>
+            <div class="criterion-signal">
+              <strong>Matched signal · Primary opportunity</strong>
+              EU water reuse rules push utilities to replace older pumps by 2029.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 4: THE INBOX -->
+    <section class="story-band" id="inbox" data-unlock="1" aria-labelledby="inbox-title">
+      <div class="wrap">
+        <div class="two-col">
+          <div class="col-copy">
+            <p class="eyebrow"><b>04</b> / 09 · The inbox</p>
+            <h2 id="inbox-title">New signals wait in the inbox until your team sorts them.</h2>
+            <p class="body-copy">Vivo screens out noise before your team opens the inbox. Every signal that makes it to the rim waits for a person to decide where it goes next. Nothing lands on your leadership agenda uninvited.</p>
+          </div>
+          <div class="inbox-states-grid">
+            <article class="state-card st-relevant">
+              <span class="st-kicker">Relevant</span>
+              <h3>Joins your next session</h3>
+              <p>Linked directly to at least one Success Criterion so the room sees why it matters.</p>
+              <div class="state-live-tag" id="live-rel-note">Example: Rival remote monitoring</div>
+            </article>
+            <article class="state-card st-watching">
+              <span class="st-kicker">Watching</span>
+              <h3>Comes back on its date</h3>
+              <p>Carry a revisit date like 12 Jan. On that day, the signal returns to New automatically.</p>
+              <div class="state-live-tag" id="live-wat-note">Example: Steel price rises 9%</div>
+            </article>
+            <article class="state-card st-dismissed">
+              <span class="st-kicker">Dismissed</span>
+              <h3>Can be brought back</h3>
+              <p>Add an optional reason like "not our market" and restore it any time facts change.</p>
+              <div class="state-live-tag" id="live-dis-note">Example: Texas pump plant</div>
+            </article>
+            <article class="state-card st-filtered">
+              <span class="st-kicker">Filtered</span>
+              <h3>Screened out by Vivo first</h3>
+              <p>Unrelated market noise is filtered out before your team spends a minute reading it.</p>
+              <div class="state-live-tag">No noise reaches your agenda</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 5: THE DECISION (FIVE STANCES + SDS-2026-014) -->
+    <section class="story-band band-white" id="decision" data-unlock="2" aria-labelledby="decision-title">
+      <div class="wrap">
+        <div class="unlock-bar">
+          <span class="unlock-msg"><span class="lock-dot" aria-hidden="true"></span>Locked · Sort 2 signals on the radar to unlock the decision room</span>
+          <span class="unlock-btns">
+            <a class="deck-link-btn" href="#radar-stage">Go to radar</a>
+            <button type="button" class="deck-link-btn" data-action="unlock-all" data-jump="0">Show me the full story</button>
+          </span>
+        </div>
+        <div class="two-col flip">
+          <div class="col-copy">
+            <p class="eyebrow"><b>05</b> / 09 · The weekly decision</p>
+            <h2 id="decision-title">Every question ends in one of five clear answers.</h2>
+            <p class="body-copy">In one hour a week, your leadership team reviews what moved on the radar and picks a stance. Once confirmed, the call gets a permanent decision number. Try the five stances to see how each one works.</p>
+          </div>
+          <div class="decision-room">
+            <p class="room-prompt">Fennowick Pumps · Thursday session · Illustrative</p>
+            <p class="room-question">A rival now bundles free remote monitoring with every contract. How do we respond?</p>
+            <div class="stances-row" role="group" aria-label="Five strategic stances">
+              <button type="button" class="stance-btn" data-stance="Hold" aria-pressed="false">Hold</button>
+              <button type="button" class="stance-btn is-active" data-stance="Adapt" aria-pressed="true">Adapt</button>
+              <button type="button" class="stance-btn" data-stance="Pivot" aria-pressed="false">Pivot</button>
+              <button type="button" class="stance-btn" data-stance="Take advantage" aria-pressed="false">Take advantage</button>
+              <button type="button" class="stance-btn" data-stance="Not yet" aria-pressed="false">Not yet</button>
+            </div>
+            <div class="decision-slip" aria-live="polite">
+              <div class="slip-header">
+                <span id="slip-badge">SDS-2026-014 · ADAPT · CONFIRMED</span>
+                <span>Fennowick Pumps</span>
+              </div>
+              <p class="slip-body" id="slip-body">Keep the 15% target. Bundle remote monitoring into every new service contract from Q1.</p>
+              <p class="slip-foot" id="slip-foot">Confirmed by Fennowick leadership team · Linked to: Grow service contracts by 15% a year · Primary source attached</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 6: ENTERPRISE MEMORY -->
+    <section class="story-band" id="memory" data-unlock="3" aria-labelledby="memory-title">
+      <div class="wrap">
+        <div class="unlock-bar">
+          <span class="unlock-msg"><span class="lock-dot" aria-hidden="true"></span>Locked · Sort 3 signals on the radar to unlock enterprise memory and SDS-2026-014</span>
+          <span class="unlock-btns">
+            <a class="deck-link-btn" href="#radar-stage">Go to radar</a>
+            <button type="button" class="deck-link-btn" data-action="unlock-all" data-jump="0">Show me the full story</button>
+          </span>
+        </div>
+        <div class="two-col">
+          <div class="col-copy">
+            <p class="eyebrow"><b>06</b> / 09 · Enterprise memory</p>
+            <h2 id="memory-title">Six months later, nobody has to guess why you made that call.</h2>
+            <p class="body-copy">Ask Vivo why Fennowick changed its service offer. You get the exact decision number, the date, the primary source that triggered it, and the reason your leadership team agreed on.</p>
+          </div>
+          <div class="memory-stage">
+            <div class="memory-orb-wrap">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>
+              <div class="memory-q">
+                Why did we bundle remote monitoring?
+                <span>Ask Vivo</span>
+              </div>
+            </div>
+            <div class="memory-answer">
+              <div class="m-ref">SDS-2026-014 · ADAPT</div>
+              <p class="m-text">A rival pump maker started offering free remote monitoring with every contract. Your team kept the 15% annual service growth goal and decided to bundle remote monitoring into every new service contract from Q1.</p>
+              <div class="m-meta">Confirmed by leadership team · Primary source linked · Stored in your approved strategy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 7: CONTROL AND TRUST -->
+    <section class="story-band band-white" id="control" data-unlock="3" aria-labelledby="control-title">
+      <div class="wrap">
+        <div class="two-col flip">
+          <div class="col-copy">
+            <p class="eyebrow"><b>07</b> / 09 · You stay in charge</p>
+            <h2 id="control-title">Vivo proposes. Your team decides.</h2>
+            <p class="body-copy">Vivo never rewrites your approved strategy on its own. Every signal and proposal links back to a dated source, waits for human confirmation, and stays on the record. Customers can choose EU-only hosting, or a USA option.</p>
+          </div>
+          <div>
+            <div class="stamps-wrap" aria-label="Governance guarantees">
+              <span class="stamp s-tilt-1">Source linked</span>
+              <span class="stamp s-tilt-2">Dated</span>
+              <span class="stamp s-tilt-3">Traced to your strategy</span>
+              <span class="stamp s-tilt-4">Confirmed by your team</span>
+              <span class="stamp s-tilt-5">On the record</span>
+            </div>
+            <p class="hosting-note">Data residency choice: run Strapivo on EU-only hosting, or choose our USA option.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 8: ABOUT & PRICING POINTERS -->
+    <section class="story-band" id="more" data-unlock="3" aria-label="Who we are and pricing">
+      <div class="wrap">
+        <div class="teaser-grid">
+          <a class="teaser-card" href="/v3/08-radar-interface/about">
+            <div>
+              <p class="eyebrow"><b>08</b> / 09 · Who we are</p>
+              <h3>20+ years of strategy consulting. Now it runs every week.</h3>
+              <p>Built by founders and advisors who have worked with SMEs and large enterprises across boardrooms and business schools.</p>
+              <div class="teaser-avatars" aria-hidden="true">
+                <img src="/v3/08-radar-interface/assets/team/paris-B.png" alt="">
+                <img src="/v3/08-radar-interface/assets/team/mathias-B.png" alt="">
+                <img src="/v3/08-radar-interface/assets/team/michael-B.png" alt="">
+                <img src="/v3/08-radar-interface/assets/team/paul-B.png" alt="">
+              </div>
+            </div>
+            <span class="teaser-cta">Meet the team -></span>
+          </a>
+          <a class="teaser-card is-azure" href="/v3/08-radar-interface/pricing">
+            <div>
+              <p class="eyebrow"><b>08</b> / 09 · Pricing</p>
+              <h3>Plans from €5,000 a year. Vivo is in every plan.</h3>
+              <p>Start with Core to map your business, move to Pro for weekly Dynamic Strategy and the Radar, or scale across a group with Enterprise.</p>
+            </div>
+            <span class="teaser-cta">See pricing -></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 9: CLOSE -->
+    <section class="close-band" id="start" aria-labelledby="close-title">
+      <div class="wrap">
+        <p class="eyebrow"><b>09</b> / 09 · Start</p>
+        <h2 id="close-title">What should your team decide next Thursday?</h2>
+        <p class="close-sub">Bring your approved strategy and one live decision you need to make. There is no checkout. It starts with a conversation.</p>
+        <div class="close-ring-stage">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>
+          <a class="btn" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+        </div>
+      </div>
+    </section>
+    <!-- PINNED MINI-RADAR COMPANION ON SCROLL (docked in right gutter on desktop, collapsed pill on narrower screens, hidden on phone) -->
+    <aside class="pinned-radar" id="pinned-radar" aria-label="Pinned radar tracker" hidden>
+      <div class="pinned-radar-head">
+        <span class="pinned-dot" aria-hidden="true"></span>
+        <span id="pinned-chapter">01 / 09 · Radar</span>
+      </div>
+      <div class="pinned-radar-viz">
+        <canvas id="mini-radar-canvas" width="136" height="136" aria-hidden="true"></canvas>
+      </div>
+      <div class="pinned-radar-meta">
+        <span id="pinned-count">0 of 4 sorted</span>
+        <div class="pinned-radar-actions">
+          <a href="#radar-stage" class="deck-link-btn">Radar ↑</a>
+          <button type="button" class="deck-link-btn" data-action="unlock-all" data-jump="0" id="pinned-unlock-btn">Unlock</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Strapivo · Dynamic Strategy</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/v3/08-radar-interface">Radar</a>
+        <a href="/v3/08-radar-interface/about">About</a>
+        <a href="/v3/08-radar-interface/pricing">Pricing</a>
+        <a href="/v3">All versions</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Explainer coming soon modal -->
+  <div class="modal-backdrop" id="explainer-modal" role="dialog" aria-modal="true" aria-labelledby="explainer-modal-title" hidden>
+    <div class="modal-card">
+      <p class="eyebrow"><b>Explainer</b> · Coming soon</p>
+      <h3 id="explainer-modal-title">Our walkthrough film is in production.</h3>
+      <p>Until the short film goes live, you can sort Fennowick Pumps' signals right on the radar above, or book a live conversation with our team using your own strategy.</p>
+      <div class="modal-actions">
+        <a class="btn" href="mailto:strategy@strapivo.com?subject=Live%20Strapivo%20walkthrough">Start a conversation</a>
+        <button type="button" class="btn btn-ghost" data-close-modal>Back to the radar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/v3/08-radar-interface/assets/orb.js"></script>
+  <script src="/v3/08-radar-interface/assets/radar.js"></script>
+</body>
+</html>

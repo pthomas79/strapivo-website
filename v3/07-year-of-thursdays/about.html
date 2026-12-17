@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Strapivo. 20+ years of strategy consulting</title>
+<meta name="description" content="The people behind Strapivo: 20+ years of strategy consulting, from small firms to large enterprises.">
+<link rel="icon" href="/v3/07-year-of-thursdays/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/v3/07-year-of-thursdays/assets/base.css">
+<link rel="stylesheet" href="/v3/07-year-of-thursdays/assets/vivo.css">
+<link rel="stylesheet" href="/v3/07-year-of-thursdays/assets/pages.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/v3/07-year-of-thursdays" aria-label="Strapivo home"><img src="/v3/07-year-of-thursdays/assets/wordmark.svg" alt="Strapivo" width="99" height="25"></a>
+  <nav aria-label="Main">
+    <a href="/v3/07-year-of-thursdays/pricing">Pricing</a>
+    <a href="/v3/07-year-of-thursdays/about" aria-current="page">About</a>
+    <a class="signin" href="https://strapivo.app">Sign in</a>
+    <a class="btn" href="mailto:strategy@strapivo.com">Start a conversation</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="ahero">
+  <div>
+    <h1>20+ years of strategy consulting. Now on your side every Thursday.</h1>
+    <p class="lede">We&rsquo;ve helped companies with their strategy for two decades, from small firms to large enterprises. The sessions were good. Then everyone went back to work, and the world moved on.</p>
+  </div>
+  <figure><canvas id="years" role="img" aria-label="Twenty rows of 52 dots, one dot for each Thursday in 20 years, and one blue row for the year ahead"></canvas>
+  <figcaption><span>Each dot is one Thursday. This is 20 years of them.</span><span class="az">The blue row could be your next year.</span></figcaption></figure>
+</section>
+
+<section class="why">
+  <h2>We built the thing we always wanted to leave behind.</h2>
+  <div><p>When consultants go home, the thinking usually goes with them. You keep the slides. Six months later, nobody remembers why you chose what you chose.</p><p>Strapivo stays. Your Ambition, your decisions and your reasons are all in one place. And while you run the business, Vivo keeps checking them against what&rsquo;s going on outside.</p></div>
+</section>
+
+<section class="people">
+  <h2>The three of us started it.</h2>
+  <ul>
+    <li><img src="/v3/07-year-of-thursdays/assets/team/paris.png" alt="Paris Thomas" width="600" height="600"><h3>Paris Thomas</h3><p class="role">CEO and founder</p><p>Paris has been on the faculty at London Business School and IMD, and spent thirteen years as Executive Advisor to Strategyzer. He also contributed to the book Value Proposition Design, and he&rsquo;s a serial entrepreneur.</p></li>
+    <li><img src="/v3/07-year-of-thursdays/assets/team/mathias.png" alt="Mathias Maisberger" width="600" height="600"><h3>Mathias Maisberger</h3><p class="role">CTO and co-founder</p><p>Mathias built Strategyzer, the strategic innovation toolkit. Before that came SAP solutions architecture, and a habit of building products fast.</p></li>
+    <li><img src="/v3/07-year-of-thursdays/assets/team/michael.png" alt="Michael N. Wilkens" width="600" height="600"><h3>Michael N. Wilkens</h3><p class="role">CCO and co-founder</p><p>Michael has spent 20 years advising and chairing boards, for companies like Bayer, Lego and Microsoft. The Resilience lens in Strapivo is Michael&rsquo;s work.</p></li>
+  </ul>
+  <div class="advice">
+    <h2>And we have good advice.</h2>
+    <ul>
+    <li><img src="/v3/07-year-of-thursdays/assets/team/paul.png" alt="Paul Cubbon" width="600" height="600"><h3>Paul Cubbon</h3><p class="role">Advisor</p><p>Paul teaches innovation strategy at the UBC Sauder School of Business, and has been teaching strategy to MBA students and executives for decades.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="close">
+  <h2>Come and argue with us about your strategy.</h2>
+  <p class="lede">Bring a real question. We&rsquo;ll bring twenty years of them.</p>
+  <div class="ringbox"><div data-vivo="24"></div><a class="btn" href="mailto:strategy@strapivo.com">Start a conversation</a></div>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="/v3/07-year-of-thursdays/assets/wordmark.svg" alt="Strapivo" width="84" height="21">
+  
+  <nav aria-label="Footer"><a href="/v3/07-year-of-thursdays">Home</a><a href="/v3/07-year-of-thursdays/pricing">Pricing</a><a href="/v3/07-year-of-thursdays/about">About</a><a href="https://strapivo.app">Sign in</a><a href="/v3">All versions</a></nav>
+</footer>
+<script src="/v3/07-year-of-thursdays/assets/vivo.js"></script>
+<script>
+(function(){
+  var cv=document.getElementById('years');
+  function draw(){
+    var w=cv.clientWidth,p=w/52,h=Math.round(p*22.6),d=Math.min(devicePixelRatio||1,2),c=cv.getContext('2d'),x,y,s=7;
+    cv.style.height=h+'px';cv.width=w*d;cv.height=h*d;c.scale(d,d);
+    function r(){s=(s*16807)%2147483647;return s/2147483647}
+    for(y=0;y<21;y++)for(x=0;x<52;x++){
+      var next=y===20;c.fillStyle=next?'#006FD1':'#0A0A0A';c.globalAlpha=next?1:.45+.5*y/20;
+      c.beginPath();c.arc((x+.5)*p,(y+.5)*p+(next?p*1.1:0),p*(next?.3:.15+.11*r()),0,6.2832);c.fill();
+    }
+  }
+  draw();addEventListener('resize',draw);
+})();
+</script>
+</body>
+</html>

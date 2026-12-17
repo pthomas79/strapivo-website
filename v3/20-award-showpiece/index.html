@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en-GB" class="nojs">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strapivo · Strategy that moves when your market does</title>
+<meta name="description" content="Strapivo reads thousands of sources against your strategy every week. When something matters, your leadership team sees it, talks it through and decides.">
+<link rel="icon" href="/v3/20-award-showpiece/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/v3/20-award-showpiece/assets/site.css">
+<script>(function(d){var s=/[?&]static=1/.test(location.search)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);d.className=d.className.replace('nojs',s?'still':'fx')})(document.documentElement)</script>
+<style>
+/* ---------- the story: one dark ink stage ---------- */
+.story{position:relative;background:var(--night);color:#fff}
+.steps{list-style:none;margin:0;padding:0}
+.story .eyebrow{color:#8A949E}
+.story .eyebrow i{background:#3A4450}
+.story .eyebrow b{color:var(--v2)}
+.cap h1{font-size:clamp(44px,6.1vw,118px);letter-spacing:-0.055em;line-height:.9;font-weight:500}
+.cap h1 .glow{background:linear-gradient(100deg,var(--v1) 0%,var(--v2) 40%,var(--v3) 75%,#4F8FD6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cap h2{font-size:clamp(34px,5.1vw,94px);letter-spacing:-0.052em;line-height:.96;font-weight:500}
+.cap p.body{font-size:clamp(16px,1.2vw,19px);color:#B7C0C9;line-height:1.5}
+.cap .note{margin-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6B7580}
+.cap .lede{margin-top:28px;color:#C3CBD3;max-width:31em}
+.cap .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.story .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1px #3A4450}
+.story .btn.ghost:hover{box-shadow:inset 0 0 0 1px #fff;background:rgba(255,255,255,.06)}
+.frame{margin:0}
+.frame img,.frame canvas{width:100%;height:auto;display:block}
+
+/* explainer thumbnail */
+.explainer{display:flex;align-items:center;gap:16px;margin-top:30px;color:inherit;width:max-content;max-width:100%;cursor:pointer;background:none;border:0;padding:0;font:inherit;text-align:left}
+.explainer .thumb{position:relative;width:132px;height:80px;border-radius:6px;overflow:hidden;background:#0E141B;box-shadow:0 0 0 1px #2A333D,0 18px 40px -20px rgba(63,160,250,.55);flex:none}
+.explainer .thumb svg{position:absolute;inset:0;width:100%;height:100%}
+.explainer .play{position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:var(--ui);display:grid;place-items:center;transition:transform .35s var(--ease)}
+.explainer .play::after{content:"";border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.explainer:hover .play{transform:scale(1.12)}
+.explainer b{display:block;font-weight:500;font-size:15px;color:#fff}
+.explainer .mono{color:#7D8791;font-size:11px;display:block;margin-top:4px}
+
+/* trusted by, white on ink */
+.trusted{padding:0 var(--pad)}
+.trusted .mono{color:#6B7580;font-size:11px;margin-bottom:18px}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track{display:flex;align-items:center;gap:clamp(36px,4vw,64px);width:max-content;animation:mq 60s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee img{height:var(--h,26px);width:auto;opacity:.62;filter:brightness(0) invert(1);transition:opacity .3s}
+.marquee img:hover{opacity:1}
+@keyframes mq{to{transform:translateX(-50%)}}
+.still .marquee .track,.nojs .marquee .track{animation:none;flex-wrap:wrap;width:auto;row-gap:22px}
+.still .marquee,.nojs .marquee{-webkit-mask-image:none;mask-image:none}
+.still .marquee .dup,.nojs .marquee .dup{display:none}
+@media (prefers-reduced-motion:reduce){.marquee .track{animation:none;flex-wrap:wrap;width:auto;row-gap:22px}.marquee .dup{display:none}.marquee{-webkit-mask-image:none;mask-image:none}}
+
+/* ---------- static layout (no JS, reduced motion, ?static=1): every stage drawn, stacked ---------- */
+.nojs .stage,.still .stage,.nojs .rail,.still .rail,.nojs .cursor,.still .cursor,.nojs .cue,.still .cue{display:none}
+.nojs .step,.still .step{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(56px,6vw,96px) var(--pad) clamp(48px,5vw,80px);border-top:1px solid #161D25;max-width:1440px;margin:0 auto}
+.nojs .step .cap,.still .step .cap{display:contents}
+.nojs .step .t,.still .step .t{order:1;width:100%;max-width:1100px;position:relative}
+.nojs .step h2,.still .step h2{max-width:13em;margin-left:auto;margin-right:auto}
+.nojs .step .frame,.still .step .frame{order:2;width:100%;max-width:1240px;margin:clamp(24px,3vw,44px) 0}
+.nojs .step .b,.still .step .b{order:3;max-width:640px}
+.nojs .step-hero,.still .step-hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:center;text-align:left;padding-top:calc(var(--head) + clamp(48px,6vw,96px));border-top:0}
+.nojs .step-hero .cap,.still .step-hero .cap{display:block}
+.nojs .step-hero .frame,.still .step-hero .frame{margin:0;max-width:none}
+.nojs .hero-trust,.still .hero-trust{grid-column:1/-1;padding-top:24px;order:3}
+.nojs .step-hero .cap h1,.still .step-hero .cap h1{font-size:clamp(44px,5.4vw,96px)}
+.nojs .step .eyebrow,.still .step .eyebrow{justify-content:center}
+.nojs .step-hero .eyebrow,.still .step-hero .eyebrow{justify-content:flex-start}
+.nojs .step h2,.still .step h2{margin-top:4px}
+@media (max-width:900px){
+  .nojs .step-hero,.still .step-hero{grid-template-columns:1fr}
+  .nojs .step-hero .frame,.still .step-hero .frame{order:-1}
+}
+
+/* ---------- motion mode: pinned stage, one title card per stage ---------- */
+.fx .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;z-index:0}
+.fx .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fx .steps{margin-top:-100vh;margin-top:-100svh;position:relative;z-index:1;pointer-events:none}
+.fx .step{height:118vh;height:118svh}
+.fx .step-hero{height:100vh;height:100svh;position:relative}
+.fx .step:last-child{height:128vh;height:128svh}
+.fx .frame{display:none}
+.fx .stage .cap{position:absolute;inset:0;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .55s var(--ease),visibility 0s linear .55s;z-index:2}
+.fx .stage .cap.on{opacity:1;visibility:visible;transition:opacity .55s var(--ease)}
+.fx .stage .cap .t{position:absolute;left:var(--pad);right:var(--pad);top:calc(var(--head) + 3vh);text-align:center}
+.fx .stage .cap .t .eyebrow{justify-content:center;margin-bottom:14px}
+.fx .stage .cap h2{max-width:15em;margin:0 auto;transform:translateY(46px);opacity:0;transition:transform 1s var(--ease),opacity .8s var(--ease)}
+.fx .stage .cap.on h2{transform:none;opacity:1}
+.fx .stage .cap .b{position:absolute;left:50%;bottom:4.4vh;transform:translate(-50%,20px);width:min(660px,calc(100% - 2 * var(--pad)));text-align:center;opacity:0;transition:transform 1s var(--ease) .12s,opacity .8s var(--ease) .12s}
+.fx .stage .cap.on .b{transform:translate(-50%,0);opacity:1}
+/* hero title card: left aligned, huge */
+.fx .stage .cap.hero .t{top:auto;bottom:clamp(128px,17vh,190px);right:auto;width:min(1180px,74vw);text-align:left}
+.fx .stage .cap.hero .lede{max-width:34em}
+.fx .stage .cap.hero .t::before{content:"";position:absolute;z-index:-1;left:-30vw;right:-20vw;top:-30vh;bottom:-30vh;background:radial-gradient(closest-side at 36% 55%,rgba(5,8,12,.94) 40%,rgba(5,8,12,0));pointer-events:none}
+.fx .stage .cap.hero .t .eyebrow{justify-content:flex-start}
+.fx .stage .cap.hero h1{transform:none;opacity:1}
+.fx .stage .cap.hero .hit{pointer-events:auto;display:inline-block}
+.fx .hero-trust{position:absolute;left:0;right:0;bottom:26px;pointer-events:auto;z-index:3}
+.cue{display:flex;align-items:center;gap:12px;margin-top:30px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7D8791}
+.cue .dot{width:8px;height:8px;border-radius:50%;background:var(--red-d);box-shadow:0 0 0 0 rgba(255,91,63,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px rgba(255,91,63,0)}100%{box-shadow:0 0 0 0 rgba(255,91,63,0)}}
+
+.cap[data-n]::before{content:attr(data-n);position:absolute;pointer-events:none;font-weight:500;letter-spacing:-.07em;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(169,214,255,.16);z-index:-1}
+.fx .stage .cap[data-n]::before{left:calc(var(--pad) - .06em);bottom:-.08em;font-size:clamp(220px,34vw,560px);opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
+.fx .stage .cap.on[data-n]::before{opacity:1;transform:none}
+.nojs .step .cap[data-n]::before,.still .step .cap[data-n]::before{display:none}
+.nojs .step .t::before,.still .step .t::before{content:attr(data-n);position:absolute;left:50%;top:-.12em;transform:translateX(-50%);font-weight:500;letter-spacing:-.07em;line-height:.8;font-size:clamp(160px,22vw,340px);color:transparent;-webkit-text-stroke:1px rgba(169,214,255,.13);z-index:-1;pointer-events:none}
+.nojs .step,.still .step{position:relative;z-index:0}
+@media (max-width:900px){.fx .stage .cap[data-n]::before{font-size:58vw;bottom:auto;top:calc(var(--head) + 4px);left:auto;right:var(--pad)}}
+
+/* HUD: stage counter and progress */
+.hud{position:absolute;left:var(--pad);bottom:4.4vh;z-index:3;display:flex;flex-direction:column;gap:10px;opacity:0;transition:opacity .5s;pointer-events:none}
+.hud.on{opacity:1}
+.hud .n{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:#6B7580}
+.hud .n b{font-weight:500;color:#fff;font-size:30px;letter-spacing:-.02em;margin-right:4px}
+.hud .l{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--v2)}
+.hudline{position:absolute;left:0;right:0;top:var(--head);height:2px;background:rgba(255,255,255,.06);z-index:3}
+.hudline i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--v1),var(--v2),var(--v3),var(--v4))}
+.hud.on~.hint{opacity:1}
+.hint{opacity:0;transition:opacity .5s;position:absolute;right:var(--pad);bottom:4.4vh;z-index:3;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#56616C;text-align:right;line-height:1.7}
+
+/* stage rail */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:12px;opacity:0;transition:opacity .4s;pointer-events:none}
+.rail.on{opacity:1;pointer-events:auto}
+.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#56616C}
+.rail a span{opacity:0;transform:translateX(6px);transition:all .3s var(--ease)}
+.rail:hover a span,.rail a.on span{opacity:1;transform:none}
+.rail a i{display:block;width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 1px #56616C;transition:all .3s}
+.rail a.on{color:#fff}
+.rail a.on i{background:var(--v2);box-shadow:0 0 12px var(--v2);transform:scale(1.25)}
+.rail .bar{position:absolute;right:3.5px;top:4px;bottom:4px;width:1px;background:#222A33;z-index:-1}
+
+/* cursor lens: push on move, gather on hold */
+.cursor{position:fixed;left:0;top:0;width:150px;height:150px;margin:-75px 0 0 -75px;pointer-events:none;z-index:30;opacity:0;transition:opacity .3s;will-change:transform}
+.cursor::before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(169,214,255,.4);transition:transform .45s var(--ease),box-shadow .3s}
+.cursor::after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:var(--v1)}
+.cursor.on{opacity:1}
+.cursor.down::before{transform:scale(.28);box-shadow:inset 0 0 0 2px var(--v2),0 0 40px 10px rgba(63,160,250,.35)}
+
+@media (max-width:900px){
+  .fx .step{height:110vh;height:110svh}
+  .fx .step-hero{height:100vh;height:100svh}
+  .fx .stage .cap .t{top:calc(var(--head) + 18px)}
+  .fx .stage .cap h2{font-size:clamp(28px,7.6vw,40px)}
+  .fx .stage .cap .b{bottom:22px}
+  .cap p.body{font-size:15px}
+  .fx .stage .cap .note{display:none}
+  .fx .stage .cap.hero .t{width:auto;right:var(--pad);bottom:132px}
+  .fx .stage .cap.hero .t::before{background:linear-gradient(180deg,rgba(5,8,12,0),rgba(5,8,12,.94) 30%);left:-30px;right:-30px;top:-6vh;bottom:-200px}
+  .fx .hero-trust{bottom:16px}
+  .hud,.hint,.rail,.cursor,.cue{display:none}
+  .explainer{margin-top:20px}
+  .cap .ctas{margin-top:22px}
+  .cap .lede{margin-top:18px;font-size:16px}
+}
+@media (max-width:900px) and (max-height:780px){
+  .fx .stage .cap.hero .explainer{display:none}
+}
+
+/* ---------- five answers ticker ---------- */
+.answers{position:relative;overflow:hidden;background:linear-gradient(100deg,var(--v4) 0%,var(--v3) 45%,var(--v2) 100%);color:#fff;padding:clamp(28px,3.4vw,52px) 0}
+.answers .row{display:flex;gap:.5em;width:max-content;font-size:clamp(64px,10.5vw,190px);font-weight:500;letter-spacing:-.055em;line-height:1;white-space:nowrap;animation:mq 38s linear infinite}
+.answers .row span{display:inline-flex;align-items:center;gap:.5em}
+.answers .row span::after{content:"";width:.16em;height:.16em;border-radius:50%;background:rgba(255,255,255,.5)}
+.answers .row .on{color:transparent;-webkit-text-stroke:2px #fff}
+.answers .lab{position:absolute;left:var(--pad);top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.still .answers .row,.nojs .answers .row{animation:none}
+@media (prefers-reduced-motion:reduce){.answers .row{animation:none}}
+
+/* ---------- 07 memory ---------- */
+.memory{background:var(--white);overflow:hidden}
+.mega{font-size:clamp(48px,8.4vw,156px);letter-spacing:-.058em;line-height:.9;font-weight:500;max-width:11em}
+.mega em{font-style:normal;color:var(--ui)}
+.memory .row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(28px,5vw,90px);align-items:start;margin-top:clamp(40px,5vw,80px)}
+.memory .row .lede{border-top:2px solid var(--ink);padding-top:20px}
+@media (max-width:900px){.memory .row{grid-template-columns:1fr}}
+.ask{position:relative;z-index:1;background:var(--night);color:#fff;border-radius:12px;padding:clamp(22px,3vw,36px);box-shadow:0 50px 90px -50px rgba(0,66,136,.7)}
+.ask .q{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.ask .vring{width:44px;height:44px;flex:none}
+.ask .qbtn{flex:1;min-width:220px;text-align:left;font:inherit;font-size:18px;font-weight:500;background:#121922;border:0;border-radius:8px;padding:16px 18px;box-shadow:0 0 0 1px #2A333D;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;color:#fff}
+.ask .qbtn:hover{box-shadow:0 0 0 1px var(--v2)}
+.ask .qbtn .mono{font-size:10px;color:var(--v2);white-space:nowrap}
+.ask .ans{margin-top:20px;border-radius:8px;padding:22px 22px 20px;background:#0E141B;box-shadow:0 0 0 1px #222A33;border-left:3px solid var(--v2)}
+.ask .ans .mono{color:var(--v2);font-size:11px}
+.ask .ans p{margin-top:10px;font-size:18px;line-height:1.5;color:#E6EBF0}
+.ask .ans .meta{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.ask .ans .meta span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#9AA3AD;padding:6px 9px;border-radius:3px;box-shadow:inset 0 0 0 1px #2E3843}
+.fx .ask:not(.go) .ans{opacity:0}
+.fx .ask .ans{transition:opacity .4s}
+.ask .typed::after{content:"";display:inline-block;width:2px;height:1em;background:var(--v2);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(2) infinite}
+.ask.done .typed::after{display:none}
+@keyframes blink{50%{opacity:0}}
+
+/* ---------- 08 trust ---------- */
+.trust{text-align:center}
+.trust .mega{margin:0 auto;max-width:9em}
+.trust .lede{margin:30px auto 60px;text-align:center}
+.stamps{display:flex;flex-wrap:wrap;gap:16px 18px;justify-content:center;max-width:820px;margin:0 auto}
+.stamp{font-family:var(--mono);font-size:clamp(12px,1.2vw,15px);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:14px 18px;border:2px solid var(--ink);border-radius:4px;position:relative;transform:rotate(var(--r,0deg))}
+.stamp::before{content:"";position:absolute;inset:3px;border:1px solid var(--ink);border-radius:2px;opacity:.35}
+.stamp.az{color:var(--ui);border-color:var(--ui)}
+.stamp.az::before{border-color:var(--ui)}
+.fx .stamp{opacity:0;transform:rotate(var(--r,0deg)) scale(1.6)}
+.fx .stamps.in .stamp{animation:stampIn .5s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:calc(var(--i) * .16s)}
+@keyframes stampIn{to{opacity:1;transform:rotate(var(--r,0deg)) scale(1)}}
+.host{display:flex;justify-content:center;gap:10px;margin-top:48px;flex-wrap:wrap}
+.host span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;border-radius:40px;background:var(--white);box-shadow:0 0 0 1px var(--n200);color:var(--n700)}
+.host span b{font-weight:500;color:var(--ui)}
+
+/* ---------- teasers ---------- */
+.teasers{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tcard{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:440px;padding:clamp(26px,3.2vw,48px);border-radius:12px;text-decoration:none;color:inherit;background:var(--white);box-shadow:0 0 0 1px var(--n200);overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
+.tcard:hover{transform:translateY(-6px);box-shadow:0 0 0 1px var(--n300),0 40px 70px -40px rgba(10,10,10,.3)}
+.tcard h3{font-size:clamp(28px,2.8vw,44px);letter-spacing:-.04em;line-height:1.02;max-width:12em}
+.tcard .mono{color:var(--n500);font-size:11px;margin-bottom:18px}
+.tcard.price{background:linear-gradient(150deg,var(--v4),#012A57 70%,var(--night));color:#fff;box-shadow:none}
+.tcard.price .mono{color:#8FB8E0}
+.tcard.price .big{font-size:clamp(64px,8vw,132px);letter-spacing:-.06em;line-height:.9;font-weight:500}
+.tcard.price .big small{font-size:.22em;letter-spacing:-.01em;color:#A9C6E3;font-weight:400;margin-left:8px}
+.tcard.price p{color:#CFE0F1;margin-top:14px;max-width:26em}
+.tcard.price .link{color:var(--v1)}
+.faces{display:flex;gap:6px;margin:28px 0}
+.faces img{width:25%;max-width:120px;aspect-ratio:1;object-fit:cover;object-position:top;filter:contrast(1.05)}
+.tcard .go{display:flex;justify-content:space-between;align-items:flex-end;margin-top:28px}
+.tcard .go .circle{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px currentColor;transition:all .4s var(--ease)}
+.tcard:hover .go .circle{background:var(--ui);box-shadow:none;color:#fff}
+@media (max-width:900px){.teasers{grid-template-columns:1fr}.tcard{min-height:340px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" id="head">
+  <a class="logo" href="/v3/20-award-showpiece" aria-label="Strapivo home"><img class="lg-ink" src="/v3/20-award-showpiece/assets/brand/strategy-primary-azure.svg" alt="Strapivo"><img class="lg-light" src="/v3/20-award-showpiece/assets/brand/strategy-primary-azure-light.svg" alt=""></a>
+  <nav aria-label="Main">
+    <a class="hide-s idx" href="/v3">All versions</a>
+    <a class="hide-s" href="#story">Product</a>
+    <a href="/v3/20-award-showpiece/pricing">Pricing</a>
+    <a href="/v3/20-award-showpiece/about">About</a>
+    <a class="btn hide-s" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation</a>
+  </nav>
+</header>
+
+<nav class="rail" id="rail" aria-label="Story stages">
+  <div class="bar"></div>
+  <a href="#s0"><span>Sources</span><i></i></a>
+  <a href="#s1"><span>Thursdays</span><i></i></a>
+  <a href="#s2"><span>Radar</span><i></i></a>
+  <a href="#s3"><span>Vivo</span><i></i></a>
+  <a href="#s4"><span>Inbox</span><i></i></a>
+  <a href="#s5"><span>Decision</span><i></i></a>
+</nav>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<main id="main">
+<section class="story" id="story" data-dark aria-label="How one signal becomes one decision">
+  <div class="stage" aria-hidden="true">
+    <canvas id="field"></canvas>
+    <div class="hudline"><i id="hudBar"></i></div>
+    <div class="hud" id="hud"><span class="n"><b id="hudN">01</b>/ 06</span><span class="l" id="hudL">Thousands of sources</span></div>
+    <p class="hint">Move to push the dots<br>Hold to gather them</p>
+  </div>
+  <ol class="steps">
+    <li class="step step-hero on" id="s0">
+      <div class="cap hero">
+        <div class="t"><div class="hit">
+          <p class="eyebrow"><b>Strapivo</b><i></i>Dynamic Strategy</p>
+          <h1>Strategy that <span class="glow">moves</span> when your market does.</h1>
+          <p class="lede">Strapivo reads thousands of sources against your strategy every week. When something matters, your leadership team sees it, talks it through and decides.</p>
+          <div class="ctas">
+            <a class="btn" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation <span class="arr">→</span></a>
+            <a class="btn ghost" href="/v3/20-award-showpiece/pricing">See pricing</a>
+          </div>
+          <button class="explainer" type="button" data-toast="The explainer is coming soon.">
+            <span class="thumb" aria-hidden="true">
+              <svg viewBox="0 0 132 80" id="thumbdots"></svg>
+              <span class="play"></span>
+            </span>
+            <span><b>Watch how it works</b><span class="mono">Explainer · coming soon</span></span>
+          </button>
+          <p class="cue"><span class="dot"></span>Scroll and follow the red dot</p>
+        </div></div>
+      </div>
+      <figure class="frame"><img src="/v3/20-award-showpiece/assets/frames/stage-0.png" alt="Thousands of small light dots on dark ink. Each one is a source. One red dot is the signal that matters." width="708" height="590"></figure>
+      <div class="hero-trust">
+        <div class="trusted">
+          <p class="mono">Trusted by</p>
+          <div class="marquee"><div class="track" id="logos">
+            <img src="/v3/20-award-showpiece/assets/logos/00-lego.png" alt="LEGO" style="--h:30px">
+            <img src="/v3/20-award-showpiece/assets/logos/01-nespresso.png" alt="Nespresso" style="--h:20px">
+            <img src="/v3/20-award-showpiece/assets/logos/02-ubc.png" alt="The University of British Columbia" style="--h:26px">
+            <img src="/v3/20-award-showpiece/assets/logos/03-stc.png" alt="stc" style="--h:30px">
+            <img src="/v3/20-award-showpiece/assets/logos/04-strategyzer.png" alt="Strategyzer" style="--h:20px">
+            <img src="/v3/20-award-showpiece/assets/logos/05-imd.png" alt="IMD" style="--h:28px">
+            <img src="/v3/20-award-showpiece/assets/logos/06-survitec.png" alt="Survitec" style="--h:26px">
+            <img src="/v3/20-award-showpiece/assets/logos/07-sanovo.png" alt="Sanovo Technology Group" style="--h:24px">
+            <img src="/v3/20-award-showpiece/assets/logos/08-laurastar.png" alt="Laurastar" style="--h:18px">
+            <img src="/v3/20-award-showpiece/assets/logos/09-lorenz.png" alt="Lorenz" style="--h:30px">
+            <img src="/v3/20-award-showpiece/assets/logos/10-onecare.png" alt="OneCare Group" style="--h:34px">
+            <img src="/v3/20-award-showpiece/assets/logos/11-alumeco.png" alt="Alumeco" style="--h:30px">
+            <img src="/v3/20-award-showpiece/assets/logos/12-qleanair.png" alt="QleanAir" style="--h:22px">
+            <img src="/v3/20-award-showpiece/assets/logos/13-bsm.png" alt="BSM" style="--h:26px">
+            <img src="/v3/20-award-showpiece/assets/logos/14-ramseyer.png" alt="Ramseyer" style="--h:20px">
+            <img src="/v3/20-award-showpiece/assets/logos/15-copenhagen-changery.png" alt="Copenhagen Changery" style="--h:30px">
+            <img src="/v3/20-award-showpiece/assets/logos/16-nordic-powergroup.png" alt="Nordic Powergroup" style="--h:30px">
+          </div></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="step" id="s1">
+      <div class="cap" data-n="02">
+        <div class="t" data-n="02"><p class="eyebrow"><b>02</b><i></i>Timing</p><h2>Once a year is too late.</h2></div>
+        <div class="b"><p class="body">A rival moves in week 9. A yearly review gets to it 43 weeks later. A weekly one puts it on the table that Thursday.</p></div>
+      </div>
+      <figure class="frame"><img src="/v3/20-award-showpiece/assets/frames/stage-1.png" alt="Two rows of 52 weeks. In the yearly row, a change spotted in week 9 waits until week 52. In the weekly row, it is on the agenda in week 9." width="1537" height="750"></figure>
+    </li>
+
+    <li class="step" id="s2">
+      <div class="cap" data-n="03">
+        <div class="t" data-n="03"><p class="eyebrow"><b>03</b><i></i>Market intelligence</p><h2>Most news has nothing to do with you.</h2></div>
+        <div class="b"><p class="body">Strapivo checks thousands of sources and places each signal by how close it comes to your Ambition. The few that matter land near the middle. The rest stays out on the edge.</p></div>
+      </div>
+      <figure class="frame"><img src="/v3/20-award-showpiece/assets/frames/stage-2.png" alt="A radar. A few blue signals sit near the centre, where the Ambition is. The noise stays on the outside." width="1537" height="750"></figure>
+    </li>
+
+    <li class="step" id="s3">
+      <div class="cap" data-n="04">
+        <div class="t" data-n="04"><p class="eyebrow"><b>04</b><i></i>Vivo, your Sparring Partner</p><h2>Vivo keeps your goal in sight.</h2></div>
+        <div class="b"><p class="body">Vivo holds your Ambition and reads every signal against it. When one touches it, your team hears about it.</p><p class="note">Fennowick Pumps is a made-up company</p></div>
+      </div>
+      <figure class="frame"><img src="/v3/20-award-showpiece/assets/frames/stage-3.png" alt="A glowing blue ring of dots holds the Ambition of Fennowick Pumps: by 2030, earn half of our profit from service contracts." width="1537" height="750"></figure>
+    </li>
+
+    <li class="step" id="s4">
+      <div class="cap" data-n="05">
+        <div class="t" data-n="05"><p class="eyebrow"><b>05</b><i></i>The inbox</p><h2>Your team sorts. Nothing slips.</h2></div>
+        <div class="b"><p class="body">New signals wait in the inbox until your team sorts them. Vivo screens out the noise first. Relevant goes to your next session, linked to a Success Criterion. Watching comes back on its date. Dismissed can be brought back any time.</p></div>
+      </div>
+      <figure class="frame"><img src="/v3/20-award-showpiece/assets/frames/stage-4.png" alt="Three sorted signals: Relevant, Watching and Dismissed, with the filtered noise below." width="1537" height="879"></figure>
+    </li>
+
+    <li class="step" id="s5">
+      <div class="cap" data-n="06">
+        <div class="t" data-n="06"><p class="eyebrow"><b>06</b><i></i>The decision</p><h2>Then you make the call.</h2></div>
+        <div class="b"><p class="body">Once a week, for an hour, your team answers with Hold, Adapt, Pivot, Take advantage or Not yet. Every confirmed call gets a number, so you can find it again.</p></div>
+      </div>
+      <figure class="frame"><img src="/v3/20-award-showpiece/assets/frames/stage-5.png" alt="The five answers: Hold, Adapt, Pivot, Take advantage, Not yet. Adapt is chosen. The decision number SDS-2026-014 is drawn in dots." width="1537" height="750"></figure>
+    </li>
+  </ol>
+</section>
+
+<section class="answers" aria-label="The five answers your team can give">
+  <span class="lab">Five answers. Every week.</span>
+  <div class="row" aria-hidden="true">
+    <span>Hold</span><span class="on">Adapt</span><span>Pivot</span><span>Take advantage</span><span>Not yet</span>
+    <span>Hold</span><span class="on">Adapt</span><span>Pivot</span><span>Take advantage</span><span>Not yet</span>
+  </div>
+  <p class="skip-sr" style="position:absolute;left:-9999px">Hold, Adapt, Pivot, Take advantage, Not yet.</p>
+</section>
+
+<section class="sec memory" id="memory">
+  <div class="wrap">
+    <p class="eyebrow rv"><b>07</b><i></i>Enterprise memory</p>
+    <h2 class="mega rv d1">Ask why. Get the <em>real reason</em> back.</h2>
+    <div class="row">
+      <p class="lede rv d2">Months later, someone asks why you changed the offer. Ask Vivo. You get the decision, the date and the reasoning, with the source linked.</p>
+      <div class="ask rv d2" id="ask">
+        <div class="q">
+          <svg class="vring" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="gq" x1="15" y1="13" x2="86" y2="87" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#A9D6FF"/><stop offset=".3" stop-color="#3FA0FA"/><stop offset=".72" stop-color="#0082E6"/><stop offset="1" stop-color="#004288"/></linearGradient></defs><circle cx="50" cy="50" r="38" fill="none" stroke="url(#gq)" stroke-width="10"/></svg>
+          <button class="qbtn" type="button" id="askbtn">Why did we bundle remote monitoring? <span class="mono">Ask Vivo</span></button>
+        </div>
+        <div class="ans" aria-live="polite">
+          <p class="mono">SDS-2026-014 · Adapt · Confirmed</p>
+          <p><span class="typed" id="typed" data-text="A rival started including remote monitoring for free. We kept our 15% service growth target and changed the offer instead.">A rival started including remote monitoring for free. We kept our 15% service growth target and changed the offer instead.</span></p>
+          <div class="meta"><span>Decided by the leadership team</span><span>Dated</span><span>Source linked</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec trust" id="trust">
+  <div class="wrap">
+    <p class="eyebrow rv" style="justify-content:center"><b>08</b><i></i>You stay in charge</p>
+    <h2 class="mega rv d1">Vivo suggests. <em>You sign off.</em></h2>
+    <p class="lede rv d2">Every suggestion traces back to your approved strategy. Nothing counts as a decision until your team confirms it.</p>
+    <div class="stamps rv" id="stamps">
+      <span class="stamp" style="--i:0;--r:-3deg">Source linked</span>
+      <span class="stamp" style="--i:1;--r:2deg">Dated</span>
+      <span class="stamp az" style="--i:2;--r:-1deg">Traced to your strategy</span>
+      <span class="stamp" style="--i:3;--r:3deg">Confirmed by your team</span>
+      <span class="stamp" style="--i:4;--r:-2deg">On the record</span>
+    </div>
+    <div class="host rv"><span>Hosting: <b>your choice</b></span><span>EU-only</span><span>or a USA option</span></div>
+  </div>
+</section>
+
+<section class="sec" id="more" style="padding-top:0">
+  <div class="wrap teasers">
+    <a class="tcard rv" href="/v3/20-award-showpiece/about">
+      <div>
+        <p class="mono">09 · Who we are</p>
+        <h3>Two decades of strategy work, built into one product.</h3>
+        <div class="faces">
+          <img src="/v3/20-award-showpiece/assets/team/paris-B.png" alt="Paris Thomas">
+          <img src="/v3/20-award-showpiece/assets/team/mathias-B.png" alt="Mathias Maisberger">
+          <img src="/v3/20-award-showpiece/assets/team/michael-B.png" alt="Michael N. Wilkens">
+        </div>
+      </div>
+      <div class="go"><span class="link">Meet the team</span><span class="circle" aria-hidden="true">→</span></div>
+    </a>
+    <a class="tcard price rv d1" href="/v3/20-award-showpiece/pricing">
+      <div>
+        <p class="mono">09 · Pricing</p>
+        <div class="big">€5,000<small>a year, to start</small></div>
+        <p>Vivo comes with every plan. Core maps your business, Pro runs your strategy every week, Enterprise does it across a group.</p>
+      </div>
+      <div class="go"><span class="link">See pricing</span><span class="circle" aria-hidden="true">→</span></div>
+    </a>
+  </div>
+</section>
+
+<section class="sec close dark" id="start" data-dark>
+  <p class="eyebrow rv" style="justify-content:center"><b>10</b><i></i>Start</p>
+  <h2 class="mega rv d1" style="margin:0 auto">Bring one hard decision.</h2>
+  <p class="lede rv d2">Bring your strategy and one call you're facing, and we'll show you how it runs week by week. There's no checkout. It starts with a conversation.</p>
+  <div class="ringcta rv d2">
+    <div class="vivo-host" data-vivo style="position:absolute;inset:0"></div>
+    <div class="inner">
+      <span class="mono">Vivo · Your Sparring Partner</span>
+      <a class="btn big" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <img src="/v3/20-award-showpiece/assets/brand/strategy-primary-azure-light.svg" alt="Strapivo" style="height:20px;width:auto">
+  <nav aria-label="Footer"><a href="#story">Product</a><a href="/v3/20-award-showpiece/pricing">Pricing</a><a href="/v3/20-award-showpiece/about">About</a><a href="/v3">All versions</a></nav>
+  <span class="fine">Fennowick Pumps is illustrative</span>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="/v3/20-award-showpiece/assets/site.js"></script>
+<script src="/v3/20-award-showpiece/assets/story.js"></script>
+</body>
+</html>

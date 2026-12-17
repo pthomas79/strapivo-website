@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strapivo · Memory first</title>
+<meta name="description" content="Strapivo keeps the record of every strategic decision. Start with why a call was made, then trace it back to your weekly session, inbox and approved strategy.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="/v3/05-memory-first/assets/orb.css">
+<link rel="stylesheet" href="/v3/05-memory-first/assets/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <div class="brand-group">
+      <a class="brand" href="/v3/05-memory-first" aria-label="Strapivo home">
+        <span>Strapivo</span>
+        <svg class="brand-orb" viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>
+      </a>
+      <a class="index-back" href="/v3">← All versions</a>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="active" href="/v3/05-memory-first">Home</a>
+      <a href="/v3/05-memory-first/about">About</a>
+      <a href="/v3/05-memory-first/pricing">Pricing</a>
+      <a class="btn" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO: Memory first, with Concept 39 thousands-of-dots header behind -->
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas id="hero-dots" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><b>Enterprise memory</b> · Fennowick Pumps</p>
+          <h1 id="hero-title">Six months later, someone asks:<br>“Why did we pick <span class="az">Antwerp?</span>”</h1>
+          <p class="lead">At most companies, the room goes quiet and someone hunts for last year's slide deck. In Strapivo, Vivo brings back the numbered decision, its source and the exact reason in seconds.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-lg" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+            <a class="btn btn-soft btn-lg" href="#trace">Trace this decision backwards ↓</a>
+          </div>
+
+          <button type="button" id="explainer-trigger" class="explainer-thumb" aria-expanded="false" aria-controls="explainer-note">
+            <span class="thumb-box" aria-hidden="true">
+              <svg class="thumb-dots" viewBox="0 0 112 68" fill="none">
+                <circle cx="16" cy="14" r="1.2" fill="#0A0A0A" opacity=".32"/>
+                <circle cx="28" cy="48" r="1.2" fill="#0A0A0A" opacity=".28"/>
+                <circle cx="42" cy="18" r="1.3" fill="#006FD1" opacity=".55"/>
+                <circle cx="74" cy="15" r="1.2" fill="#0A0A0A" opacity=".30"/>
+                <circle cx="88" cy="46" r="1.3" fill="#006FD1" opacity=".50"/>
+                <circle cx="96" cy="22" r="1.2" fill="#0A0A0A" opacity=".30"/>
+                <circle cx="22" cy="30" r="1.1" fill="#0A0A0A" opacity=".24"/>
+                <circle cx="64" cy="54" r="1.1" fill="#0A0A0A" opacity=".28"/>
+                <circle cx="84" cy="30" r="1.2" fill="#0A0A0A" opacity=".25"/>
+              </svg>
+              <span class="play-circle">
+                <svg viewBox="0 0 12 14" fill="none"><path d="M1 1.5L11 7L1 12.5V1.5Z" fill="#FFFFFF"/></svg>
+              </span>
+            </span>
+            <span class="thumb-meta">
+              <strong>Watch how Strapivo works</strong>
+              <span>Explainer coming soon</span>
+            </span>
+          </button>
+          <p id="explainer-note" class="explainer-note">The short walkthrough video with Vivo is in production. Want to see Strapivo live on your own strategy first? Start a conversation above.</p>
+        </div>
+
+        <aside class="record-card" aria-label="Fennowick Pumps decision record SDS-2026-021">
+          <div class="record-head">
+            <div class="record-vivo">
+              <svg class="record-orb" viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>
+              <div>
+                <div class="record-ref">SDS-2026-021</div>
+                <div class="record-sub">Vivo · Record of decisions</div>
+              </div>
+            </div>
+            <span class="stance-chip">Take advantage</span>
+          </div>
+
+          <p class="record-why">Bid Antwerp first as our initial water utility outside Denmark, leading with our remote-monitoring service contract against equipment-only rivals.</p>
+
+          <div class="record-meta">
+            <div class="meta-cell">
+              <div class="meta-label">Triggering signal</div>
+              <div class="meta-val">EU water reuse rules push Belgian utilities to tender pump upgrades early (primary source).</div>
+            </div>
+            <div class="meta-cell">
+              <div class="meta-label">Success Criterion</div>
+              <div class="meta-val">Win two water utilities outside Denmark.</div>
+            </div>
+            <div class="meta-cell">
+              <div class="meta-label">Decided by</div>
+              <div class="meta-val">Leadership team · Owner confirmed.</div>
+            </div>
+            <div class="meta-cell">
+              <div class="meta-label">Recorded date</div>
+              <div class="meta-val">19 March 2026 · Confirmed on record.</div>
+            </div>
+          </div>
+
+          <div class="record-foot">
+            <span>Illustrative example · Fennowick Pumps</span>
+            <span>Every decision kept</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="dots-caption">
+        <span>Thousands of sources watched against your approved strategy</span>
+        <span>Rewind the record below ↓</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY LOGOS -->
+  <section class="logos-band" aria-label="Trusted by">
+    <div class="wrap">
+      <p class="logos-label">Trusted by</p>
+      <div class="logos-grid">
+        <div class="logo-item is-lego"><img src="/v3/05-memory-first/assets/logos/lego.png" alt="LEGO"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-004.png" alt="Nespresso"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-006.png" alt="UBC"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-008.png" alt="stc"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-010.png" alt="Strategyzer"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-012.png" alt="IMD"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-014.png" alt="Survitec"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-016.png" alt="Sanovo"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-018.png" alt="Laurastar"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-020.png" alt="Lorenz"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-022.png" alt="CC"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-024.png" alt="Alumeco"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-026.png" alt="CleanAir"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-028.png" alt="BOM"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-030.png" alt="Ramseyer"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-032.png" alt="Copenhagen Changery"></div>
+        <div class="logo-item"><img src="/v3/05-memory-first/assets/logos/logo-034.png" alt="Nordic Powergroup"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REWIND 01: THE WEEKLY SESSION & FIVE STANCES -->
+  <section id="trace" class="band reveal" aria-labelledby="s1-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-text">
+          <div class="rewind-bar">Step back 01 · Thursday, 19 March</div>
+          <h2 id="s1-title" class="section-title">How did Antwerp get on the record? Your team picked a stance.</h2>
+          <p class="section-sub">In a 60-minute weekly session, every strategic question ends in one of five plain answers. Once an owner confirms it, Strapivo assigns a permanent number and keeps the full reason on record.</p>
+        </div>
+
+        <div class="stances-panel">
+          <p class="stances-prompt">Five stances · Select one to inspect</p>
+          <div class="stances-list" role="group" aria-label="Five strategic stances">
+            <button type="button" class="stance-btn" aria-pressed="false" data-ref="HOLD" data-meta="Stay the course" data-copy="You reviewed the signal and chose not to change the plan. Recording Hold stops the same debate coming back next month.">Hold</button>
+            <button type="button" class="stance-btn" aria-pressed="false" data-ref="ADAPT" data-meta="Adjust without changing direction" data-copy="Keep the target intact and change how you deliver it, such as bundling remote monitoring into new service contracts.">Adapt</button>
+            <button type="button" class="stance-btn" aria-pressed="false" data-ref="PIVOT" data-meta="Change a core bet" data-copy="Evidence shows an assumption no longer holds. The team updates where it plays and logs the full reasoning.">Pivot</button>
+            <button type="button" class="stance-btn active" aria-pressed="true" data-ref="SDS-2026-021 · TAKE ADVANTAGE" data-meta="19 Mar 2026" data-copy="An early window opened in Belgium. The team moved first on Antwerp with a service-led bid to win their first water utility outside Denmark.">Take advantage</button>
+            <button type="button" class="stance-btn" aria-pressed="false" data-ref="NOT YET" data-meta="Park with a trigger, or let go" data-copy="Not right now. Either park the item with a clear trigger that brings it back, or let it go with a written reason.">Not yet</button>
+          </div>
+          <div class="stance-detail" aria-live="polite">
+            <div class="stance-detail-top">
+              <span id="stance-ref">SDS-2026-021 · TAKE ADVANTAGE</span>
+              <span id="stance-meta">19 Mar 2026</span>
+            </div>
+            <p id="stance-text">An early window opened in Belgium. The team moved first on Antwerp with a service-led bid to win their first water utility outside Denmark.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REWIND 02: THE INBOX (HUMAN TRIAGE) -->
+  <section class="band band-white reveal" aria-labelledby="s2-title">
+    <div class="wrap">
+      <div class="inbox-head">
+        <div class="rewind-bar">Step back 02 · Tuesday, 17 March</div>
+        <h2 id="s2-title" class="section-title">New signals wait in the inbox until your team sorts them.</h2>
+        <p class="section-sub">Two days before Thursday's room, the Belgian tender sat in the inbox. Vivo screens out noise first. Your team decides what deserves a place on the agenda.</p>
+      </div>
+
+      <div class="inbox-stages">
+        <div class="inbox-col">
+          <span class="inbox-col-title">1 · Arrived and screened</span>
+          <h3>Vivo catches signals, then cuts the noise</h3>
+          <p class="inbox-col-sub">Unsorted signals appear as a rim on the Radar and wait in New. Off-topic noise is moved to Filtered before you spend time on it.</p>
+          <div class="signal-stack">
+            <div class="sig-item"><span class="sig-dot"></span><span>EU water reuse rules push Belgian utilities to tender pump upgrades early</span></div>
+            <div class="sig-item"><span class="sig-dot muted"></span><span>Steel price rises 9% in a quarter</span></div>
+            <div class="sig-item"><span class="sig-dot muted"></span><span>Pump maker opens a Texas plant</span></div>
+            <div class="sig-item noise"><span class="sig-dot muted"></span><span>Local football club signs a new shirt sponsor</span></div>
+            <div class="sig-item noise"><span class="sig-dot muted"></span><span>Ten tips for a tidy spring garden</span></div>
+          </div>
+        </div>
+
+        <div class="inbox-col">
+          <span class="inbox-col-title">2 · Sorted by your team</span>
+          <h3>Every state does something clear</h3>
+          <p class="inbox-col-sub">Nothing enters Thursday's session by accident. Each choice sets what happens next.</p>
+          <div class="sorted-grid">
+            <div class="state-row is-relevant">
+              <div>
+                <div class="state-tag">Relevant</div>
+                <div class="state-signal">EU water reuse rules push Belgian utilities to tender early</div>
+              </div>
+              <div class="state-meaning">Goes to the next Thursday session and is linked to a Success Criterion (Win two water utilities outside Denmark).</div>
+            </div>
+
+            <div class="state-row">
+              <div>
+                <div class="state-tag">Watching</div>
+                <div class="state-signal">Steel price rises 9% in a quarter</div>
+              </div>
+              <div class="state-meaning">Quiet until its revisit date (14 April), when it comes back to New automatically.</div>
+            </div>
+
+            <div class="state-row">
+              <div>
+                <div class="state-tag">Dismissed</div>
+                <div class="state-signal">Pump maker opens a Texas plant</div>
+              </div>
+              <div class="state-meaning">Closed with a note (outside our markets). Can be brought back anytime.</div>
+            </div>
+
+            <div class="state-row is-filtered">
+              <div>
+                <div class="state-tag">Filtered</div>
+                <div class="state-signal">Off-topic press releases and general chatter</div>
+              </div>
+              <div class="state-meaning">Screened out as noise by Vivo first, before your team spends a minute on it.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REWIND 03: VIVO HOLDS THE AMBITION -->
+  <section class="band reveal" aria-labelledby="s3-title">
+    <div class="wrap">
+      <div class="split flip">
+        <div class="split-text">
+          <div class="rewind-bar">Step back 03 · Every week</div>
+          <h2 id="s3-title" class="section-title">Your Ambition decides which news matters. Vivo holds it.</h2>
+          <p class="section-sub">How did Vivo know a Belgian regulation mattered to a Danish pump maker? Because Fennowick Pumps' approved strategy lives inside Strapivo. As your Sparring Partner, Vivo checks thousands of sources against your Ambition and Success Criteria every week.</p>
+        </div>
+
+        <div class="magnet-stage">
+          <svg id="magnet-filings" class="magnet-filings" viewBox="0 0 720 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+
+          <div class="magnet-center">
+            <svg class="magnet-orb" viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>
+            <div class="ambition-inner">
+              <div class="eyebrow">Ambition</div>
+              <p>By 2030, earn half of our profit from service contracts.</p>
+              <span>Fennowick Pumps</span>
+            </div>
+          </div>
+
+          <div class="criteria-strip">
+            <div class="crit-pill">
+              <div class="mono">Focus 01</div>
+              <p>Grow service contracts by 15% a year</p>
+            </div>
+            <div class="crit-pill">
+              <div class="mono">Focus 02</div>
+              <p>Keep gross margin on new pumps above 32%</p>
+            </div>
+            <div class="crit-pill matched">
+              <div class="mono">Focus 03 · Matched</div>
+              <p>Win two water utilities outside Denmark</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REWIND 04: THE ROOT PROBLEM (ANNUAL STRATEGY GOES STALE) -->
+  <section class="band band-tint reveal" aria-labelledby="s4-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-text">
+          <div class="rewind-bar">Step back 04 · Where most teams start</div>
+          <h2 id="s4-title" class="section-title">A year has 52 Thursdays. Most strategies use one.</h2>
+          <p class="section-sub">Annual strategy is slow and goes stale between offsites. When a market shifts in March and your next review is in January, you drift for 43 weeks and nobody remembers why the original plan was written.</p>
+        </div>
+
+        <div class="drift-card">
+          <div class="drift-track">
+            <div class="drift-row-head">
+              <strong>Reviewed once a year</strong>
+              <span>43 weeks of waiting</span>
+            </div>
+            <svg id="weeks-annual" class="weeks-svg" viewBox="0 0 560 26" role="img" aria-label="Annual review timeline showing 43 weeks of waiting"></svg>
+          </div>
+
+          <div class="drift-track">
+            <div class="drift-row-head">
+              <strong>Reviewed every Thursday</strong>
+              <span class="az">1 week to decide · Record kept</span>
+            </div>
+            <svg id="weeks-weekly" class="weeks-svg" viewBox="0 0 560 26" role="img" aria-label="Weekly Thursday timeline showing 52 sessions"></svg>
+          </div>
+
+          <svg class="drift-svg" viewBox="0 0 560 138" fill="none" role="img" aria-label="Course line showing weekly small corrections reaching the destination ring while annual review drifts away">
+            <circle cx="18" cy="46" r="4.5" fill="#0A0A0A"/>
+            <text x="12" y="22" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#4B5561">AGREED TODAY</text>
+            <path d="M24 46 L508 46" stroke="#006FD1" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="132" cy="46" r="3.4" fill="#006FD1"/>
+            <circle cx="244" cy="46" r="3.4" fill="#006FD1"/>
+            <circle cx="356" cy="46" r="3.4" fill="#006FD1"/>
+            <circle cx="448" cy="46" r="3.4" fill="#006FD1"/>
+            <text x="192" y="34" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#006FD1">SMALL WEEKLY CORRECTIONS</text>
+            <circle cx="528" cy="46" r="15" stroke="#006FD1" stroke-width="3.2" fill="#E1EFFB"/>
+            <path d="M24 47 L508 118" stroke="#8C97A4" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"/>
+            <circle cx="510" cy="118" r="4" fill="#4B5561"/>
+            <text x="220" y="110" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#6D7784">ANNUAL REVIEW DRIFTS OFF COURSE</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOVERNANCE & TRUST -->
+  <section class="band band-white reveal" aria-labelledby="s5-title">
+    <div class="wrap">
+      <p class="eyebrow"><b>Governance</b> · Human in the chair</p>
+      <h2 id="s5-title" class="section-title" style="margin-top:14px;max-width:700px">Vivo proposes. Your team decides.</h2>
+      <p class="section-sub">Every recommendation links back to your approved strategy and a primary source. Nothing changes until an owner confirms it.</p>
+
+      <div class="stamps-wrap">
+        <div class="stamp">
+          <span class="stamp-mark">19 MAR</span>
+          <div>
+            <h3>Dated</h3>
+            <p>You always know when the call was made.</p>
+          </div>
+        </div>
+        <div class="stamp">
+          <span class="stamp-mark">PRIMARY</span>
+          <div>
+            <h3>Source linked</h3>
+            <p>Backed by evidence, not one stray blog post.</p>
+          </div>
+        </div>
+        <div class="stamp">
+          <span class="stamp-mark is-az">STANCE</span>
+          <div>
+            <h3>Team decided</h3>
+            <p>One of five plain answers, with the reason kept.</p>
+          </div>
+        </div>
+        <div class="stamp">
+          <span class="stamp-mark">OWNER ✓</span>
+          <div>
+            <h3>Person confirmed</h3>
+            <p>Confirmed by an owner on your team.</p>
+          </div>
+        </div>
+        <div class="stamp">
+          <span class="stamp-mark is-az">SDS-021</span>
+          <div>
+            <h3>Permanent number</h3>
+            <p>Ready when the board asks why six months later.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hosting-note">
+        <span><strong style="font-weight:500">Data residency your way:</strong> customers can choose EU-only hosting, or a USA option.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- POINTERS TO ABOUT AND PRICING -->
+  <section class="band pointers-band reveal" aria-label="About and Pricing">
+    <div class="wrap">
+      <div class="pointers-grid">
+        <a class="pointer-card" href="/v3/05-memory-first/about">
+          <div>
+            <p class="eyebrow">Who we are</p>
+            <h3>20+ years of strategy consulting, from SMEs to large enterprise.</h3>
+            <p>Built by founders and advisors who spent decades helping leadership teams make their hardest calls.</p>
+          </div>
+          <span class="pointer-link">Meet the team →</span>
+        </a>
+
+        <a class="pointer-card is-pale" href="/v3/05-memory-first/pricing">
+          <div>
+            <p class="eyebrow"><b>Pricing</b> · Vivo in every plan</p>
+            <h3>Simple annual plans from €5,000 a year.</h3>
+            <p>Core for mapping your business, Pro and Pro Guided for weekly Dynamic Strategy, and Enterprise for multi-business groups.</p>
+          </div>
+          <span class="pointer-link">See full pricing →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING: VIVO SAYS GOODBYE -->
+  <section class="closing-band reveal" aria-labelledby="close-title">
+    <div class="wrap">
+      <p class="eyebrow"><b>Next Thursday</b> · Start simply</p>
+      <h2 id="close-title">What will your team decide next Thursday?</h2>
+      <p class="section-sub">Bring your approved strategy and one live question. We will walk through how Strapivo runs with your team. There is no checkout form.</p>
+
+      <div class="closing-ring">
+        <svg class="closing-orb" viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>
+        <a class="btn btn-lg" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+      </div>
+      <p class="closing-caption">Your strategy. Last updated: just now.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Strapivo · Strategic intelligence for leadership teams</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/v3/05-memory-first">Home</a>
+      <a href="/v3/05-memory-first/about">About</a>
+      <a href="/v3/05-memory-first/pricing">Pricing</a>
+      <a href="/v3">All versions</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/v3/05-memory-first/assets/orb.js"></script>
+<script src="/v3/05-memory-first/assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strapivo pricing · Core, Pro, Pro Guided and Enterprise</title>
+<meta name="description" content="Four Strapivo plans, each priced by the year, with Vivo in all of them. Plans start at €5,000 a year.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/v3/14-swiss-grid/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/v3/14-swiss-grid/assets/site.css">
+<style>
+/* ---------- 01 ---------- */
+.p-h1{--c:1 / -1;--t:1 / -1;grid-row:2;margin-top:clamp(48px,5vw,80px);font-size:clamp(50px,8.4vw,128px);line-height:.88;letter-spacing:-0.06em;font-weight:700}
+.p-h1 span{display:block}
+.p-h1 .az{color:var(--azure)}
+.p-vivo{--c:9 / span 4;--t:1 / span 6;--m:1 / -1;grid-row:3;margin-top:48px;align-self:start;align-self:center;justify-self:end;width:100%;max-width:360px;aspect-ratio:1;position:relative;display:grid;place-items:center;text-align:center}
+.p-vivo .vivo{position:absolute;inset:0}
+.p-vivo p{position:relative;z-index:1;margin:0;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-0.02em;font-weight:700;max-width:7.5em}
+.p-vivo .mono{display:block;color:var(--azure);margin-bottom:10px;font-weight:500}
+.p-lead{--c:1 / span 6;--t:1 / span 8;--m:1 / -1;grid-row:3;margin-top:48px;font-size:21px;line-height:1.48;color:var(--ink2)}
+.p-lead::before{content:"";display:block;width:56px;height:6px;background:var(--ink);margin-bottom:18px}
+@media (max-width:960px){.p-h1,.p-lead{grid-row:auto}.p-vivo{grid-row:auto;justify-self:start;margin-top:40px;max-width:300px}}
+@media (max-width:640px){.p-h1{font-size:clamp(44px,13vw,62px);letter-spacing:-0.05em}.p-lead{font-size:18px;margin-top:22px}.p-vivo{max-width:260px;justify-self:center}}
+
+/* ---------- 02 the comparison table ---------- */
+.cmp-wrap{--c:1 / -1}
+.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
+.cmp col.lab{width:28%}
+.cmp col.plan{width:18%}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:0 18px;font-weight:400}
+.cmp th:first-child,.cmp td:first-child{padding-left:0}
+.cmp .pro{background:var(--sky)}
+/* plan heads */
+.cmp thead tr.names th{border-top:14px solid var(--ink);padding-top:16px;padding-bottom:4px}
+.cmp thead tr.names th.pro{border-top-color:var(--azure)}
+.pk{display:flex;justify-content:space-between;color:var(--grey)}
+.pk b{color:var(--azure);font-weight:500}
+.pn{display:block;margin-top:22px;font-size:clamp(30px,3vw,48px);letter-spacing:-0.05em!important;line-height:1;letter-spacing:-0.035em;font-weight:700}
+.pw{display:block;margin-top:12px;font-size:15px;line-height:1.4;color:var(--ink2);min-height:2.8em}
+.cmp thead tr.prices th,.cmp thead tr.prices td{padding-top:22px;padding-bottom:28px}
+.pv{display:block;font-size:clamp(34px,3.6vw,56px);letter-spacing:-0.055em!important;line-height:1;letter-spacing:-0.04em;font-weight:700;font-feature-settings:"tnum"}
+.pv.req{font-size:clamp(22px,2vw,28px);letter-spacing:-0.025em;line-height:1.1}
+.pu{display:block;margin-top:10px;color:var(--grey)}
+.pv2{display:block;margin-top:18px;padding-top:14px;border-top:2px solid var(--ink);font-size:clamp(20px,1.8vw,26px);letter-spacing:-0.03em;font-weight:700}
+.found{margin-top:22px;padding:14px 14px 16px;background:var(--azure);color:#fff}
+.found p{margin:0;font-size:14px;line-height:1.45}
+.found .btn{margin-top:14px;padding:10px 12px;font-size:14px}
+.lab-h{display:block;font-size:clamp(28px,2.6vw,40px);line-height:1;letter-spacing:-0.035em;font-weight:700;margin-top:22px}
+.lab-s{display:block;margin-top:12px;font-size:15px;color:var(--grey);max-width:18em}
+/* groups and rows */
+.cmp tbody th[scope=rowgroup]{padding:0;border-top:6px solid var(--ink)}
+.grp{display:flex;gap:14px;align-items:baseline;padding:14px 0 10px}
+.grp b{font-weight:500;color:var(--azure)}
+.grp span{color:var(--grey)}
+.cmp tbody tr.g td.pro{border-top:var(--rule) solid var(--ink)}
+.cmp tbody tr.r th,.cmp tbody tr.r td{padding-top:15px;padding-bottom:15px;border-top:2px solid var(--faint);font-size:17px;line-height:1.35}
+.cmp tbody tr.r th{font-weight:500}
+.cmp tbody tr.r th small{display:block;font-size:14px;color:var(--grey);font-weight:400;margin-top:3px}
+.yes{display:inline-block;width:16px;height:16px;background:var(--ink);vertical-align:-2px}
+.pro .yes{background:var(--azure)}
+.cmp td .note{display:block;font-size:14px;color:var(--grey);margin-top:4px}
+.cmp tfoot td,.cmp tfoot th{border-top:var(--rule) solid var(--ink);padding-top:16px}
+.cmp tfoot .mono{color:var(--grey)}
+
+/* phone: stacked plans */
+.stack{--c:1 / -1;display:none}
+.plan{border-top:var(--rule) solid var(--ink);padding:16px 0 28px}
+.plan.pro{background:var(--sky);border-top-color:var(--azure);padding:16px 16px 28px;margin:0 calc(var(--side) * -1);padding-left:var(--side);padding-right:var(--side)}
+.plan + .plan{margin-top:20px}
+.plan .pv{margin-top:20px}
+.plan ul{list-style:none;margin:22px 0 0;padding:0}
+.plan li{display:flex;gap:12px;align-items:baseline;padding:10px 0;border-top:2px solid var(--faint);font-size:16px}
+.plan li .yes{flex:none;width:12px;height:12px}
+.plan li.ev{font-weight:600}
+@media (max-width:900px){.cmp-wrap{display:none}.stack{display:block}}
+
+.cmp .st-row{margin-top:10px;font-size:13px;gap:6px 12px}
+.plan .st-row{margin-top:8px;font-size:13px;gap:6px 12px}
+
+/* ---------- 03 terms ---------- */
+.terms{--c:1 / -1;--t:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap)}
+.term{border-top:14px solid var(--ink);padding-top:16px}
+.term .mono{color:var(--grey)}
+.term h3{margin-top:28px;font-size:clamp(26px,2.4vw,36px);letter-spacing:-0.045em!important;line-height:1.15;letter-spacing:-0.025em;font-weight:700}
+.term p{margin-top:10px;font-size:17px;color:var(--ink2);max-width:24em}
+@media (max-width:960px){.terms{grid-template-columns:1fr;row-gap:32px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="head">
+  <div class="wrap grid">
+    <a class="brand" href="/v3/14-swiss-grid" aria-label="Strapivo home"><img src="/v3/14-swiss-grid/assets/brand/strategy-mono-paper.svg" alt="Strapivo"></a>
+    <nav class="nav" aria-label="Main">
+      <a class="idx" href="/v3">All versions</a>
+      <a class="hide-s" href="/v3/14-swiss-grid">Product</a>
+      <a class="on" href="/v3/14-swiss-grid/pricing">Pricing</a>
+      <a href="/v3/14-swiss-grid/about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 01 -->
+<section class="sec" aria-labelledby="h01">
+  <div class="wrap grid">
+    <div class="rule"></div>
+    <div class="sec-no">01</div>
+    <div class="sec-tag mono"><b>Pricing</b><span>Four plans, per year</span></div>
+    <div class="sec-aside mono">From €5,000 a year</div>
+    <h1 class="p-h1" id="h01"><span>Four plans.</span><span>One yearly price.</span><span class="az">Vivo in all of them.</span></h1>
+    <p class="p-lead">Start with Core if you want to map how your business makes money. Go to Pro when you want your team deciding on the market every week. Pro Guided adds two days with us. Enterprise covers several businesses in one group.</p>
+    <div class="p-vivo" data-vivo="1.1"><p><span class="mono">Vivo</span>Your Sparring Partner, in every plan.</p></div>
+  </div>
+</section>
+
+<!-- 02 compare -->
+<section class="sec" aria-labelledby="h02">
+  <div class="wrap grid">
+    <div class="rule"></div>
+    <div class="sec-no">02</div>
+    <div class="sec-tag mono"><b>Compare</b><span>What each plan includes</span></div>
+    <div class="sec-aside mono">Prices per year, in euros</div>
+    <h2 class="sec-h" id="h02">Side by side, <span class="az">line by line.</span></h2>
+
+    <div class="cmp-wrap sec-body">
+      <table class="cmp">
+        <caption class="sr">Strapivo plans compared: Core, Pro, Pro Guided and Enterprise</caption>
+        <colgroup><col class="lab"><col class="plan"><col class="plan"><col class="plan"><col class="plan"></colgroup>
+        <thead>
+          <tr class="names">
+            <th scope="col"><span class="pk mono"><b>Plans</b><span></span></span><span class="lab-h">The plans</span><span class="lab-s">Every price is per year.</span></th>
+            <th scope="col"><span class="pk mono"><b>01</b><span>Map</span></span><span class="pn">Core</span><span class="pw">For a team of five mapping the business.</span></th>
+            <th scope="col" class="pro"><span class="pk mono"><b>02</b><span>Run</span></span><span class="pn">Pro</span><span class="pw">For leadership teams reviewing strategy every week.</span></th>
+            <th scope="col" class="pro"><span class="pk mono"><b>03</b><span>Run</span></span><span class="pn">Pro Guided</span><span class="pw">For teams that want a guided start.</span></th>
+            <th scope="col"><span class="pk mono"><b>04</b><span>Group</span></span><span class="pn">Enterprise</span><span class="pw">For groups managing several businesses.</span></th>
+          </tr>
+          <tr class="prices">
+            <th scope="row" class="mono" style="color:var(--grey)">Price</th>
+            <td><span class="pv">€5,000</span><span class="pu mono">per year</span></td>
+            <td class="pro"><span class="pv">€50,000</span><span class="pu mono">per year</span>
+              <div class="found">
+                <p>Our first founding customers are in. We have opened more founding seats at €20,000 for teams who want to learn and co-create with us.</p>
+                <a class="btn paper" href="mailto:strategy@strapivo.com?subject=Founding%20seat">Apply for a seat</a>
+              </div>
+            </td>
+            <td class="pro"><span class="pv req">Price on request</span><span class="pu mono">Pro plus two days with us</span></td>
+            <td><span class="pv">€75,000</span><span class="pu mono">per year, including your first business</span><span class="pv2">+ €40,000</span><span class="pu mono">per year for each extra business</span></td>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="g"><th scope="rowgroup" colspan="5"><span class="grp mono"><b>A</b><span>Map your business</span></span></th></tr>
+          <tr class="r"><th scope="row">Business models</th><td><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+          <tr class="r"><th scope="row">Customer segments</th><td><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+          <tr class="r"><th scope="row">Lenses<small>Look at the business from different angles</small></th><td><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+        </tbody>
+
+        <tbody>
+          <tr class="g"><th scope="rowgroup" colspan="5"><span class="grp mono"><b>B</b><span>Your Sparring Partner</span></span></th></tr>
+          <tr class="r"><th scope="row">Vivo<small>Holds your Ambition and reads the news against it</small></th><td><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+          <tr class="r"><th scope="row">Chat with the expert</th><td><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+        </tbody>
+
+        <tbody>
+          <tr class="g"><th scope="rowgroup" colspan="5"><span class="grp mono"><b>C</b><span>Run your strategy every week</span></span></th></tr>
+          <tr class="r"><th scope="row">Dynamic Strategy<small>Weekly sessions where each question gets one of five answers</small><span class="st-row"><span class="st s-hold">Hold</span><span class="st s-adapt">Adapt</span><span class="st s-pivot">Pivot</span><span class="st s-take">Take advantage</span><span class="st s-notyet">Not yet</span></span></th><td><span class="sr">Not included</span></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+          <tr class="r"><th scope="row">Market intelligence and the Radar</th><td><span class="sr">Not included</span></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+          <tr class="r"><th scope="row">Business portfolio management</th><td><span class="sr">Not included</span></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><i class="yes" aria-label="Included"></i></td></tr>
+        </tbody>
+
+        <tbody>
+          <tr class="g"><th scope="rowgroup" colspan="5"><span class="grp mono"><b>D</b><span>Two days with us</span></span></th></tr>
+          <tr class="r"><th scope="row">One-day strategy focus session<small>Run by us, with your leadership team</small></th><td><span class="sr">Not included</span></td><td class="pro"><span class="sr">Not included</span></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><span class="sr">Not included</span></td></tr>
+          <tr class="r"><th scope="row">One extra day of on-site onboarding</th><td><span class="sr">Not included</span></td><td class="pro"><span class="sr">Not included</span></td><td class="pro"><i class="yes" aria-label="Included"></i></td><td><span class="sr">Not included</span></td></tr>
+        </tbody>
+
+        <tbody>
+          <tr class="g"><th scope="rowgroup" colspan="5"><span class="grp mono"><b>E</b><span>Several businesses</span></span></th></tr>
+          <tr class="r"><th scope="row">Each business gets its own strategy</th><td><span class="sr">Not included</span></td><td class="pro"><span class="sr">Not included</span></td><td class="pro"><span class="sr">Not included</span></td><td><i class="yes" aria-label="Included"></i><span class="note">First business included, then €40,000 a year for each extra one</span></td></tr>
+        </tbody>
+
+        <tfoot>
+          <tr><th scope="row" class="mono">Key</th><td colspan="4" class="mono"><i class="yes" aria-hidden="true"></i>&nbsp; Included. A blank cell means the plan does not include it.</td></tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <!-- phone and tablet: one plan per block -->
+    <div class="stack sec-body">
+      <div class="plan">
+        <div class="pk mono"><b>01</b><span>Map</span></div>
+        <span class="pn">Core</span><span class="pw">For a team of five mapping the business.</span>
+        <span class="pv">€5,000</span><span class="pu mono">per year</span>
+        <ul>
+          <li><i class="yes"></i>Business models</li>
+          <li><i class="yes"></i>Customer segments</li>
+          <li><i class="yes"></i>Lenses</li>
+          <li><i class="yes"></i>Vivo, your Sparring Partner</li>
+          <li><i class="yes"></i>Chat with the expert</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <div class="pk mono"><b>02</b><span>Run</span></div>
+        <span class="pn">Pro</span><span class="pw">For leadership teams reviewing strategy every week.</span>
+        <span class="pv">€50,000</span><span class="pu mono">per year</span>
+        <div class="found">
+          <p>Our first founding customers are in. We have opened more founding seats at €20,000 for teams who want to learn and co-create with us.</p>
+          <a class="btn paper" href="mailto:strategy@strapivo.com?subject=Founding%20seat">Apply for a seat</a>
+        </div>
+        <ul>
+          <li class="ev"><i class="yes"></i>Everything in Core, plus</li>
+          <li><i class="yes"></i><span>Dynamic Strategy<span class="st-row"><span class="st s-hold">Hold</span><span class="st s-adapt">Adapt</span><span class="st s-pivot">Pivot</span><span class="st s-take">Take advantage</span><span class="st s-notyet">Not yet</span></span></span></li>
+          <li><i class="yes"></i>Market intelligence and the Radar</li>
+          <li><i class="yes"></i>Business portfolio management</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <div class="pk mono"><b>03</b><span>Run</span></div>
+        <span class="pn">Pro Guided</span><span class="pw">For teams that want a guided start.</span>
+        <span class="pv req">Price on request</span><span class="pu mono">Pro plus two days with us</span>
+        <ul>
+          <li class="ev"><i class="yes"></i>Everything in Pro, plus</li>
+          <li><i class="yes"></i>A one-day strategy focus session, run by us</li>
+          <li><i class="yes"></i>One extra day of on-site onboarding</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <div class="pk mono"><b>04</b><span>Group</span></div>
+        <span class="pn">Enterprise</span><span class="pw">For groups managing several businesses.</span>
+        <span class="pv">€75,000</span><span class="pu mono">per year, including your first business</span>
+        <span class="pv2">+ €40,000</span><span class="pu mono">per year for each extra business</span>
+        <ul>
+          <li class="ev"><i class="yes"></i>Everything in Pro, plus</li>
+          <li><i class="yes"></i>Each business gets its own strategy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 how buying works -->
+<section class="sec" aria-labelledby="h03">
+  <div class="wrap grid">
+    <div class="rule"></div>
+    <div class="sec-no">03</div>
+    <div class="sec-tag mono"><b>How it works</b><span>Before you sign anything</span></div>
+    <h2 class="sec-h" id="h03">We'd rather talk <span class="az">than sell you a plan.</span></h2>
+    <div class="terms sec-body">
+      <div class="term rv">
+        <span class="mono">01 · Talk</span>
+        <h3>Start with one decision.</h3>
+        <p>Bring your strategy and the question on your mind. We'll show you how Strapivo handles it.</p>
+      </div>
+      <div class="term rv">
+        <span class="mono">02 · Choose</span>
+        <h3>Pick the plan that fits.</h3>
+        <p>Core if you're mapping the business. Pro if you want your strategy to run every week.</p>
+      </div>
+      <div class="term rv">
+        <span class="mono">03 · Host</span>
+        <h3>Decide where your data lives.</h3>
+        <p>EU-only hosting, or a USA option. You choose when you start.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 start -->
+<section class="sec" id="start" aria-labelledby="h04">
+  <div class="wrap grid">
+    <div class="rule"></div>
+    <div class="sec-no">04</div>
+    <div class="sec-tag mono"><b>Start</b><span>No checkout</span></div>
+    <h2 class="close-h" id="h04">Not sure which plan? <span class="az">Ask us.</span></h2>
+    <p class="close-p">Tell us about your business and the calls your team is facing. We'll tell you honestly which plan fits. Want to know who you'd be talking to? <a href="/v3/14-swiss-grid/about">Meet the team.</a></p>
+    <div class="close-act">
+      <span class="mono nocheck">There's no checkout. It starts with a conversation.</span>
+    </div>
+    <div class="close-ring" data-vivo="1.2">
+      <a class="btn big" href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap grid">
+    <div class="foot-rule"></div>
+    <div class="foot-brand"><img src="/v3/14-swiss-grid/assets/brand/strategy-mono-paper.svg" alt="Strapivo"><p>Strategy that keeps up with the week.</p></div>
+    <div class="foot-col" style="--c:7 / span 2"><span class="mono">Site</span><a href="/v3/14-swiss-grid">Product</a><a href="/v3/14-swiss-grid/pricing">Pricing</a><a href="/v3/14-swiss-grid/about">About</a></div>
+    <div class="foot-col" style="--c:9 / span 2"><span class="mono">Talk</span><a href="mailto:strategy@strapivo.com?subject=Strapivo%20conversation">strategy@strapivo.com</a></div>
+    <div class="foot-col" style="--c:11 / span 2"><span class="mono">Review</span><a href="/v3">All versions</a></div>
+    <div class="foot-base mono" style="--c:1 / -1"><span>Strapivo · Version 14 · Swiss grid</span><button type="button" data-grid-toggle>Show the grid (G)</button></div>
+  </div>
+</footer>
+
+<script src="/v3/14-swiss-grid/assets/site.js"></script>
+</body>
+</html>
