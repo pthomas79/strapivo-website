@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strapivo | Weekly strategy decisions</title>
+<link rel="stylesheet" href="/v3/noise-to-signal/09/assets/orb.css">
+<style>
+@font-face{font-family:Inter;src:url(/v3/noise-to-signal/09/assets/inter.woff2)}
+@font-face{font-family:Jet;src:url(/v3/noise-to-signal/09/assets/mono.woff2)}
+*{box-sizing:border-box}
+:root{--blue:#006fd1;--pad:6vw;color:#0a0a0a;font:400 clamp(18px,1.52vw,28px)/1.44 Inter,sans-serif;letter-spacing:-.03em}
+body,h1,h2,p{margin:0}
+svg.strapivo-orb{--logo-field-light:#A9D6FF;--logo-field-soft:#3FA0FA;--logo-field-primary:#0082E6;--logo-field-dark:#004288;--logo-field-accent:#006fd1}
+a{color:inherit;text-decoration:none}
+header,.brand,nav,.pill,.jump,.controls,.tag,footer{display:flex;align-items:center}
+header,footer,.controls{justify-content:space-between}
+header{position:absolute;inset:0 var(--pad) auto;z-index:3;height:112px}
+.brand{font-size:30px;font-weight:600;letter-spacing:-.065em;gap:6px;margin-left:-7px}
+svg{width:53px;height:53px}
+nav{gap:40px;font-size:16px;letter-spacing:-.025em}
+nav>a:hover,.jump:hover{color:var(--blue)}
+.pill{background:#0a0a0a;color:white;padding:15px 23px;border-radius:60px;gap:20px;font-size:16px;letter-spacing:-.02em;width:fit-content}
+.pill:hover{background:var(--blue);color:white}
+.pill span{font-size:21px;line-height:1}
+section{padding:0 var(--pad);position:relative}
+#journey{position:relative}
+.field{position:absolute;inset:0;pointer-events:none}
+canvas{width:100%;height:100%;display:block}
+.hero,#news{display:flex;flex-direction:column;justify-content:center;min-height:max(100svh,730px)}
+h1,h2{font-size:clamp(64px,6.32vw,150px);font-weight:500;letter-spacing:-.078em;line-height:.99}
+em{font-style:normal;color:var(--blue)}
+.hero p,#news p{margin-top:30px;max-width:24em;color:#383d43}
+.controls{position:absolute;bottom:5%;left:var(--pad);right:var(--pad)}
+.jump{font-size:17px;gap:14px;letter-spacing:-.02em}
+.jump b,button#spin{border-radius:50%;display:grid;place-items:center;width:45px;height:45px;background:#edf4fc;font:24px Inter;color:var(--blue)}
+button{cursor:pointer;border:none;color:inherit;font:inherit;letter-spacing:inherit}
+#spin{font-size:15px!important}
+#spin[hidden], [hidden]{display:none!important}
+.tag,.ref{font:14px Jet,monospace;text-transform:uppercase;letter-spacing:.045em}
+.tag{gap:11px;color:var(--blue);margin-bottom:28px}
+.tag:before{content:'';background:#d2452f;width:10px;height:10px;border-radius:50%}
+h2{font-size:clamp(52px,5vw,110px);letter-spacing:-.065em;line-height:1.04}
+#news h2{max-width:10.7em}
+#news p{max-width:25em}
+#decision{background:#edf5ff;display:grid;grid-template-columns:1fr 1fr;gap:7vw;padding-block:10vw;align-items:center}
+#decision p{margin:26px 0}
+#choices{display:flex;flex-wrap:wrap;gap:10px;margin-top:35px}
+#choices button{padding:12px 21px;background:white;border-radius:50px;font-size:18px}
+#choices button:hover{box-shadow:inset 0 0 0 2px var(--blue)}
+#choices [aria-pressed=true]{background:var(--blue);color:white}
+article{background:var(--blue);color:white;padding:3.5vw;position:relative;min-height:22em;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(2deg)}
+article:after{content:'';background:radial-gradient(circle,#edf5ff 42%,transparent 44%) center/19px 19px;position:absolute;bottom:-10px;height:20px;left:0;right:0}
+article h2{font-size:clamp(42px,4.35vw,90px);margin-top:48px}
+article .ref:last-child{border-top:2px dashed #ffffff80;padding-top:22px;margin-top:20px}
+.end{text-align:center;padding-block:10vw}
+.end svg{width:120px;height:120px;margin-bottom:20px}
+.end p{max-width:29em;margin:28px auto 38px}
+.end .pill{margin:auto;background:var(--blue);padding:19px 28px;font-size:18px}
+.end .pill:hover{background:black}
+footer{padding:32px var(--pad);font-size:16px}
+@media(max-width:1000px){.hero p,#news p{max-width:45vw}h1{font-size:6.7vw}#news h2{font-size:5vw}}
+@media(max-width:740px){
+header{height:80px}.brand{font-size:23px;gap:1px}svg{width:40px;height:40px}nav>a:first-child{display:none}.pill{font-size:13px;padding:12px 14px;gap:7px}.pill span{font-size:16px}
+.hero,#news{justify-content:flex-start;padding-top:109px;min-height:max(100svh,790px)}
+h1{font-size:11.35vw}.hero p,#news p{max-width:none;margin-top:20px;font-size:17px}
+.controls{bottom:22px}.jump{font-size:15px}.jump b,button#spin{width:39px;height:39px}
+#news{padding-top:60px;min-height:760px;padding-bottom:325px}#news h2,h2{font-size:10vw}.tag,.ref{font-size:12px}
+#decision{display:block;padding-block:80px}article{margin:60px 4px 0;padding:30px;min-height:370px}
+#choices button{font-size:16px;padding:10px 16px}.end{padding-block:90px}.end svg{width:90px;height:90px}footer{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.strapivo-orb *{animation:none!important}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+noscript p{font-size:16px}
+</style><noscript><style>.hero,#news{min-height:0;padding-block:140px 60px}#decision>div p{display:none}</style></noscript></head>
+<body>
+<header><a class="brand" href="#"><svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves><circle cx="50" cy="50" r="37" stroke="#006fd1" stroke-width="9" fill="none"/></g></svg>Strapivo</a>
+<nav><a href="#news">How it works</a><a class="pill" href="mailto:hello@strapivo.com">Start a conversation <span>↗</span></a></nav></header>
+<main>
+<div id="journey">
+<div class="field"><canvas aria-hidden="true"></canvas></div>
+<section class="hero">
+<h1>Market news.<br><em>Weekly strategy<br>decisions.</em></h1>
+<p>Strapivo checks news from thousands of sources against your approved strategy. Your team decides what to do each week. Every decision and its reason are kept.</p>
+<div class="controls"><a class="jump" href="#news"><b>↓</b>Follow one signal</a><button hidden id="spin" aria-label="Pause globe">Ⅱ</button></div>
+</section>
+<section id="news">
+<div class="tag">Client Co. / Example signal</div>
+<h2>A competitor now includes repairs in its standard price.</h2>
+<p>Client Co. wants to grow its service contracts. That’s why Vivo, its Sparring Partner, flags this news in the inbox.</p>
+<p>The team marks it Relevant for the next weekly session. Should they change their offer?</p>
+</section>
+</div>
+<section id="decision">
+<div><h2>What would<br>you decide?</h2>
+<p>Choose a stance to see how Client Co. could explain its decision.</p>
+<div id="choices" hidden><button>Hold</button><button aria-pressed="true">Adapt</button><button>Pivot</button><button>Take advantage</button><button>Not yet</button></div>
+</div>
+<article aria-live="polite"><div class="ref">Client Co. / Decision record</div><div><h2 id="stance">Adapt</h2>
+<p id="reason">We’ll include repairs in our next renewal offer. Customers can then compare the two prices directly.</p></div><div class="ref">SDS-2026-014</div></article>
+</section>
+<section class="end"><svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg><h2>Vivo proposes.<br>Your team decides.</h2>
+<p>Months later, anyone on your team can still see what you decided and why. You can choose EU-only hosting or a USA option.</p>
+<a class="pill" href="mailto:hello@strapivo.com">Start a conversation <span>↗</span></a></section>
+</main><footer><strong>Strapivo</strong><a href="mailto:hello@strapivo.com">hello@strapivo.com</a></footer>
+<script src="/v3/noise-to-signal/09/assets/orb.js"></script><script src="/v3/noise-to-signal/09/assets/land.js"></script><script src="/v3/noise-to-signal/09/assets/page.js"></script></body></html>

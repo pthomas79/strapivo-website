@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strapivo | Weekly strategy decisions with Vivo</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/v3/noise-to-signal/04/assets/orb.css">
+<style>
+@font-face{font-family:Inter;src:url(/v3/noise-to-signal/04/assets/regular.woff2)}
+@font-face{font-family:Inter;src:url(/v3/noise-to-signal/04/assets/medium.woff2);font-weight:500}
+@font-face{font-family:JetBrains Mono;src:url(/v3/noise-to-signal/04/assets/mono.woff2)}
+*{box-sizing:border-box}
+:root{--blue:#006fd1;--ink:#0a0a0a;--pad:6vw}
+body{margin:0;color:var(--ink);font:400 18px Inter,sans-serif;letter-spacing:-.03em}
+a{color:inherit;text-decoration:none}
+header,footer{position:absolute;left:var(--pad);right:var(--pad);display:flex;align-items:center;justify-content:space-between;z-index:3}
+header{top:32px}
+.brand,nav,.button,.cue{display:flex;align-items:center}
+.brand{font-size:30px;font-weight:500;letter-spacing:-.065em;gap:6px;margin-left:-6px}
+.brand svg{width:44px}.brand .logo__field{stroke-width:1.75;opacity:.72}#vivo .logo__field{stroke-width:calc(var(--logo-field-stroke)*1.32);opacity:calc(var(--logo-field-opacity)*1.55)}
+nav{gap:36px;font-size:16px;font-weight:500}
+a:hover{color:var(--blue)}
+.button{background:var(--ink);color:white;padding:15px 23px;border-radius:40px;gap:24px;width:fit-content;font-weight:500}
+.button:hover{background:var(--blue);color:white}
+.arrow{width:1.1em;fill:none;stroke:currentColor;stroke-width:1.7}
+section{min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;padding:100px var(--pad)}
+article{width:44vw;max-width:780px}
+h1,h2,p{margin:0}
+h1,h2{font-size:clamp(48px,5.55vw,103px);font-weight:500;letter-spacing:-.071em;line-height:1.02}
+h2{font-size:clamp(44px,4.85vw,90px);text-wrap:balance}
+em{color:var(--blue);font-style:normal}
+p{margin-top:30px;max-width:24em;font-size:clamp(19px,1.58vw,29px);line-height:1.45;color:#414141}
+.cue{position:absolute;bottom:6%;gap:13px;font-size:16px;font-weight:500}
+.cue span{display:grid;place-items:center;background:#edf5fc;border-radius:50%;height:44px;width:44px;color:var(--blue)}
+small{display:block;color:var(--blue);font:500 14px JetBrains Mono,monospace;letter-spacing:.02em;margin-bottom:26px}
+blockquote{margin:34px 0 0;padding-left:22px;border-left:4px solid var(--blue);font-size:clamp(20px,1.8vw,32px);line-height:1.4;max-width:21em}
+blockquote small{margin-bottom:10px;color:#555}
+#contact .button{margin-top:38px;background:var(--blue);padding:19px 27px}
+#contact .button:hover{background:black}
+footer{bottom:38px;color:#555;font-size:16px}
+#field{position:fixed;inset:0;pointer-events:none}
+canvas{width:100%;height:100%}
+#vivo{position:absolute;left:74%;top:50%;width:30vw;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center}
+#vivo svg{position:absolute;width:100%}
+.strapivo-orb{--logo-field-light:#a9d6ff;--logo-field-soft:#3fa0fa;--logo-field-primary:#0082e6;--logo-field-accent:#006fd1;--logo-field-dark:#004288}
+#core{background:#d2452f;width:5%;aspect-ratio:1;border-radius:50%}
+#caption{position:absolute;top:56%;text-align:center;font-size:clamp(15px,1.45vw,26px);font-weight:500;opacity:0}
+@media(max-width:800px){
+header{top:18px}.brand{font-size:24px}.brand svg{width:36px}
+nav a:not(.button){display:none}nav .button{font-size:14px;padding:11px 17px;gap:12px}
+#field{z-index:2;background:white;height:42svh}
+#vivo{left:50%;top:54%}
+section{padding:43svh var(--pad) 56px;align-items:center}
+article{width:100%}#home{padding-bottom:85px}
+h1,h2{font-size:min(10.6vw,6.1svh);line-height:1.04}
+p{font-size:clamp(17px,4.6vw,22px);margin-top:18px}
+small{font-size:12px;margin-bottom:14px}
+blockquote{font-size:18px;margin-top:18px}
+.cue{bottom:3%;font-size:14px}.cue span{width:34px;height:34px}
+footer{bottom:24px;font-size:14px}
+#contact .button{margin-top:22px;font-size:16px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<noscript><style>#field{display:none}section{padding-top:100px;min-height:80vh}article{width:100%;margin:auto}</style></noscript>
+</head>
+<body>
+<header><a class="brand" href="#home"><svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>Strapivo</a>
+<nav><a href="#meet">Meet Vivo</a><a href="#example">See an example</a><a class="button" href="#contact">Get in touch <svg class="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M4 4H16V16"/></svg></a></nav></header>
+<div id="field" aria-hidden="true"><canvas></canvas><div id="vivo"><svg viewBox="0 0 100 100"><g data-ov-waves></g></svg><div id="core"></div><div id="caption"></div></div></div>
+<main>
+<section id="home"><article><h1>Market news,<br>checked against<br><em>your approved<br>strategy.</em></h1>
+<p>Your team decides what to do each week. Strapivo keeps every decision and the reason behind it.</p></article>
+<a class="cue" href="#meet"><span><svg class="arrow" viewBox="0 0 20 20"><path d="M10 2V18M3 11 10 18 17 11"/></svg></span>See how Vivo works</a></section>
+<section id="meet"><article><small>Meet Vivo</small><h2>Your Ambition sets the filter.</h2><p>An annual strategy can go stale in weeks. Vivo, your Sparring Partner, holds your Ambition and checks news from thousands of sources against your approved strategy.</p><p>Vivo screens out noise before it reaches your inbox.</p></article></section>
+<section id="example"><article><small>Client Co. / Inbox</small><h2>Does this change our plans?</h2>
+<p>Client Co. wants to win public contracts. A buyer now requires independent certification.</p>
+<blockquote>Should we bring our certification forward?</blockquote>
+<p>The team marks it Relevant for the next weekly session.</p></article></section>
+<section id="record"><article><small>Client Co. / SDS-2026-014</small><h2>The team chose <em>Adapt.</em></h2>
+<blockquote><small>Decision</small>Book the certification audit before the next tender opens.</blockquote>
+<blockquote><small>Reason</small>Our current audit date would leave us too late to bid.</blockquote>
+<p>Months later, anyone on the team can still see why the plan changed.</p></article></section>
+<section id="contact"><article><h2>Vivo proposes.<br><em>Your team decides.</em></h2>
+<p>Bring a question your team is facing. We’ll show you how to work through it in Strapivo.</p>
+<a class="button" href="mailto:hello@strapivo.com?subject=Strapivo%20conversation">Start a conversation <svg class="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M4 4H16V16"/></svg></a></article>
+<footer><span>© Strapivo</span><a href="#home">Back to top ↑</a></footer></section>
+</main>
+<script src="/v3/noise-to-signal/04/assets/orb.js"></script>
+<script src="/v3/noise-to-signal/04/assets/field.js"></script>
+</body></html>

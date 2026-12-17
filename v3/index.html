@@ -106,6 +106,32 @@ footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-item
  .sec-head{flex-direction:column;align-items:flex-start;gap:12px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+/* Noise to signal section */
+.nts{margin-top:10px;padding-top:56px;padding-bottom:70px;border-top:1px solid #dde5ec}
+.nts .sec-head{align-items:flex-end;margin-top:0}
+.nts .kicker{font-size:12px;color:var(--blue);margin:0 0 10px}
+.nts .sec-head .note{max-width:360px;text-align:right;line-height:1.45}
+.nts-group{margin:34px 0 16px;display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted)}
+.nts-group::after{content:"";flex:1;height:1px;background:#dde5ec}
+.nts .grid{padding-bottom:0}
+.ncard{display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 rgba(10,10,10,.06),0 14px 30px -26px rgba(10,30,60,.4);transition:transform .2s ease;color:inherit}
+.ncard:hover{transform:translateY(-3px)}
+.ncard .shot{display:block;aspect-ratio:16/10;overflow:hidden;background:#e9eef3}
+.ncard img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s ease}
+.ncard:hover img{transform:scale(1.025)}
+.ncard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.ncard .top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}
+.ncard .num{color:var(--blue);font-size:13px}
+.ncard h3{margin:0;font-size:19px;letter-spacing:-.03em;font-weight:500;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ncard h3 .star{font-size:10px;background:#fbeae6;color:var(--red);border-radius:999px;padding:3px 8px;font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase}
+.ncard p{margin:0;font-size:14px;color:var(--muted);line-height:1.45}
+.ncard.lead{background:var(--ink);color:#fff}
+.ncard.lead .num{color:#8cc6ff}
+.ncard.lead .top,.ncard.lead p{color:#c9d3de}
+.ncard .open{margin-top:auto;padding-top:8px;font-size:12px;font-weight:500;color:var(--blue)}
+.ncard.lead .open{color:#8cc6ff}
+@media (max-width:860px){.nts .sec-head .note{text-align:left}}
 </style>
 </head>
 <body>
@@ -138,6 +164,33 @@ footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-item
     </div>
   </div>
   <div class="grid" id="grid"></div>
+</section>
+
+
+<section class="nts" id="noise-to-signal" aria-labelledby="nts-title">
+  <div class="sec-head">
+    <div><p class="kicker mono">New · Homepage only</p><h2 id="nts-title">Noise to signal: 10 homepages</h2></div>
+    <span class="note mono">Each page starts busy with thousands of dots and gets clearer as you scroll</span>
+  </div>
+  <div class="nts-group mono">01 to 04 · Free</div>
+  <div class="grid nts-grid">
+    <a class="ncard lead" href="/v3/noise-to-signal/01"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/01.jpg" alt="Top of homepage 01, Wave to one decision" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">01</span><span class="mono">Free</span></span><h3>Wave to one decision <span class="star">Top pick</span></h3><p>A wave of market news gathers around Vivo, then settles into one decision you can try yourself.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/02"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/02.jpg" alt="Top of homepage 02, One Client Co. question" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">02</span><span class="mono">Free</span></span><h3>One Client Co. question</h3><p>A wave of market news narrows to one Client Co. question, with five answers to try and a record of each choice.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/03"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/03.jpg" alt="Top of homepage 03, Editorial flood" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">03</span><span class="mono">Free</span></span><h3>Editorial flood</h3><p>An editorial page where a flood of market news gathers into three numbered questions and ends on a single full stop.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/04"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/04.jpg" alt="Top of homepage 04, Vivo holds the Ambition" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">04</span><span class="mono">Free</span></span><h3>Vivo holds the Ambition</h3><p>Vivo holds the Ambition at the centre of swirling market news and draws the relevant dots into one decision and its record.</p><span class="open">Open homepage ↗</span></span></a>
+  </div>
+  <div class="nts-group mono">05 to 08 · Focused</div>
+  <div class="grid nts-grid">
+    <a class="ncard" href="/v3/noise-to-signal/05"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/05.jpg" alt="Top of homepage 05, Tightening spiral" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">05</span><span class="mono">Focused</span></span><h3>Tightening spiral</h3><p>A spiral of market news tightens around Vivo, sorts into weekly signals and settles beside one decision your team can revisit.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/06"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/06.jpg" alt="Top of homepage 06, From swirl to weekly columns" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">06</span><span class="mono">Focused</span></span><h3>From swirl to weekly columns</h3><p>A swirling field of market news tightens into weekly columns, sorts into inbox rows and settles on one recorded decision.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/07"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/07.jpg" alt="Top of homepage 07, Tilted spiral" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">07</span><span class="mono">Focused</span></span><h3>Tilted spiral</h3><p>A tilted spiral of market news tightens around Vivo, sorts into three dot diagrams and ends in one documented decision.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/08"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/08.jpg" alt="Top of homepage 08, Three steps to a decision" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">08</span><span class="mono">Focused</span></span><h3>Three steps to a decision</h3><p>A swirling field of market news tightens around Vivo, sorts into three steps and settles into one recorded decision.</p><span class="open">Open homepage ↗</span></span></a>
+  </div>
+  <div class="nts-group mono">09 to 10 · Wildcards</div>
+  <div class="grid nts-grid">
+    <a class="ncard" href="/v3/noise-to-signal/09"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/09.jpg" alt="Top of homepage 09, Globe to dotted arrow" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">09</span><span class="mono">Wildcards</span></span><h3>Globe to dotted arrow</h3><p>A globe of market news breaks into a dotted arrow pointing to one signal, then you choose a stance and the decision record changes.</p><span class="open">Open homepage ↗</span></span></a>
+    <a class="ncard" href="/v3/noise-to-signal/10"><span class="shot"><img src="/v3/noise-to-signal/_thumbs/10.jpg" alt="Top of homepage 10, Hands-on week" loading="lazy" width="720" height="450"></span><span class="body"><span class="top"><span class="num mono">10</span><span class="mono">Wildcards</span></span><h3>Hands-on week</h3><p>A hands-on view of the week lets you sort a swirling field of news into a decision, then try a different answer for Client Co.</p><span class="open">Open homepage ↗</span></span></a>
+  </div>
 </section>
 
 <footer><div class="bar"><span>Strapivo · Internal review of website v3</span><span class="mono">Thumbnails show the top of each home page</span></div></footer>

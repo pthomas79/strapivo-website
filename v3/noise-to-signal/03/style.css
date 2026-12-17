@@ -1,0 +1,70 @@
+@font-face{font-family:Inter;src:url(assets/Inter.woff2)}
+@font-face{font-family:JetBrains;src:url(assets/JetBrainsMono.woff2)}
+:root{--blue:#006FD1;--ink:#0A0A0A;--paper:#f9f9f6;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:500 16px Inter,sans-serif;letter-spacing:-.016em}
+svg.strapivo-orb{--logo-field-light:#A9D6FF;--logo-field-soft:#3FA0FA;--logo-field-primary:#0082E6;--logo-field-accent:#006FD1;--logo-field-dark:#004288}
+a{color:inherit;text-decoration:none}
+header,footer,nav,.brand,.cta{display:flex;align-items:center}
+header,footer{justify-content:space-between;margin:0 4.5vw;height:100px}
+header{position:absolute;inset:0 0 auto;z-index:2}
+.brand{font-size:30px;font-weight:650;letter-spacing:-.045em;gap:6px}
+.brand svg{width:53px;margin-left:-7px}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:40px;font-size:15px}
+nav a:hover,footer a:hover,.scroll:hover{color:var(--blue)}
+.cta{background:var(--ink);color:white;border-radius:100px;padding:0 23px;height:49px;gap:20px;font-size:15px;letter-spacing:-.025em;transition:background .2s}
+.cta span{font-size:1.35em}
+.cta:hover{background:var(--blue)}
+section{position:relative;isolation:isolate}
+.hero,#contact,.intro{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero{min-height:max(100svh,55vw);box-sizing:border-box;padding:130px 0 110px}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+h1,h2,p{margin:0}
+h1,h2{font-weight:550;letter-spacing:-.051em;line-height:.96}
+h1{font-size:min(9.1vw,16svh)}
+h1 span{display:block}
+h1 span:last-child,b{color:var(--blue);font-weight:inherit}
+i{font-style:normal;color:#D2452F}
+p{font-size:clamp(19px,1.58vw,28px);line-height:1.42;letter-spacing:-.018em;font-weight:430}
+.hero p{margin:42px auto 0;width:min(52vw,720px);text-wrap:balance;font-size:clamp(18px,1.45vw,26px)}
+.scroll{position:absolute;bottom:30px;font-size:34px;padding:6px 20px}
+.intro{min-height:84svh;padding:50px 0}
+.intro h2{max-width:18ch;font-size:7vw;text-wrap:balance}
+article{width:min(86%,1420px);margin:auto}
+article section{display:grid;grid-template-columns:50% 45%;gap:5%;align-items:center;min-height:72svh;padding:5vw 0}
+.number{position:relative;height:min(41vw,670px);font-size:min(44vw,720px);line-height:.9;letter-spacing:-.08em;color:var(--blue);text-align:center;font-weight:650}
+article h2{font-size:min(6.4vw,108px);margin-bottom:32px}
+aside{margin-top:42px;font-size:clamp(18px,1.38vw,24px);line-height:1.45;max-width:38ch;color:#424242;font-weight:430}
+small{display:block;font:14px JetBrains,monospace;text-transform:uppercase;letter-spacing:.04em;margin-bottom:12px;color:var(--blue)}
+#contact{min-height:88svh;gap:54px}
+#contact h2{font-size:9.3vw}
+#contact .cta{height:66px;font-size:20px;padding:0 32px;gap:32px}
+footer{justify-content:space-between;color:#525252}
+footer a{color:var(--ink);font-weight:600}
+@media(max-width:800px){
+nav{display:none}
+header{height:78px}
+.brand{font-size:23px;gap:3px}
+.brand svg{width:40px}
+.cta{font-size:13px;gap:10px;height:40px;padding:0 15px}
+.hero{padding:105px 0 85px}
+h1{font-size:10.7vw;line-height:1}
+.hero p{width:86%;font-size:18px;margin-top:30px}
+.scroll{bottom:18px}
+.intro{min-height:65svh}
+.intro h2{font-size:9vw}
+article section{display:block;padding:50px 0}
+.number{height:62vw;font-size:65vw;margin-bottom:32px}
+article h2{font-size:13vw;margin-bottom:24px}
+aside{margin-top:26px}
+small{font-size:12px}
+#contact{min-height:70svh;gap:34px}
+#contact h2{font-size:9.7vw}
+#contact .cta{font-size:17px;height:54px;padding:0 24px}
+footer{font-size:14px;height:72px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+.brand .logo__field{stroke-width:calc(var(--logo-field-stroke)*2.1);opacity:calc(var(--logo-field-opacity)*1.6)}
+.hero{overflow:hidden}
+@media(prefers-reduced-motion:no-preference){.hero canvas{animation:drift 13s ease-in-out infinite alternate;transform-origin:center}}
+@keyframes drift{from{transform:scale(1.025) rotate(-1deg)}to{transform:scale(1.075) rotate(1deg)}}

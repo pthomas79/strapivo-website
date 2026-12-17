@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strapivo | Weekly strategy decisions</title>
+<link rel="stylesheet" href="/v3/noise-to-signal/10/assets/orb.css">
+<style>
+@font-face{font-family:Inter;src:url(/v3/noise-to-signal/10/assets/inter.woff2)}
+@font-face{font-family:Jet;src:url(/v3/noise-to-signal/10/assets/mono.woff2)}
+*{box-sizing:border-box}
+body{margin:0;color:#0a0a0a;font:400 18px/1.5 Inter,sans-serif;letter-spacing:-.025em;--blue:#006fd1;--pad:max(6vw,(100vw - 1440px)/2)}
+a,button{color:inherit;text-decoration:none}
+button{background:none;border:none;padding:0;cursor:pointer;font:inherit;letter-spacing:inherit}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{background:var(--blue);color:white;position:relative;isolation:isolate;min-height:max(760px,100svh);display:flex;flex-direction:column;justify-content:space-between;padding:32px var(--pad) 50px;overflow:hidden}
+header,.brand,nav,.pill,.controls,.tag,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+.brand{font-size:29px;font-weight:600;letter-spacing:-.065em;gap:8px}
+svg.strapivo-orb{--logo-field-light:#A9D6FF;--logo-field-soft:#3FA0FA;--logo-field-primary:#0082E6;--logo-field-dark:#004288;--logo-field-accent:#006fd1}
+.brand svg{width:48px;margin-left:-6px}
+.brand .logo__field{stroke-width:1.75;opacity:.55}header .logo__field{stroke:white}
+nav{gap:38px;font-size:16px}
+.pill{border-radius:100px;padding:14px 23px;gap:22px;background:white;color:#0a0a0a;font-weight:500;justify-content:center;width:fit-content}
+.pill:hover{background:#0a0a0a;color:white;text-decoration:none}
+.pill span{font-size:1.28em;line-height:1}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:500;letter-spacing:-.066em;line-height:1.02}
+h1{font-size:clamp(64px,6.1vw,105px)}
+.intro{padding:80px 0}
+.intro p{font-size:clamp(19px,1.52vw,25px);max-width:22em;margin-top:30px;line-height:1.45}
+.controls{justify-content:space-between}
+.down{display:flex;align-items:center;gap:14px;font-size:16px}
+.down span{border:1px solid #ffffff80;border-radius:50%;width:46px;height:46px;text-align:center;line-height:42px;font-size:22px}
+.player{display:flex;gap:6px;width:49%;font-size:15px}
+.player button{flex:1;text-align:left;color:#ffffffc9}
+.player button:before{content:'';display:block;margin-bottom:14px;height:3px;background:#ffffff45}
+.player button[aria-pressed=true]{color:white}
+.player button[aria-pressed=true]:before{background:white}
+.player i,.tag,small{font:13px Jet,monospace;letter-spacing:.02em}
+.player i{margin-right:9px}
+section:not(.hero){padding:clamp(90px,10vw,170px) var(--pad)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}
+h2{font-size:clamp(44px,5vw,86px);margin:24px 0}
+.split p,.close p{font-size:clamp(18px,1.45vw,23px);max-width:25em;color:#484848}
+.tag,small{text-transform:uppercase;color:var(--blue);gap:10px}
+.tag:before{content:'';width:9px;height:9px;border-radius:50%;background:currentColor}
+.vivo{position:relative;text-align:center;display:grid;place-items:center;aspect-ratio:1}
+.vivo svg{width:110%;position:absolute}
+.vivo strong{display:block;font-size:clamp(24px,2.4vw,40px);letter-spacing:-.055em;font-weight:500;line-height:1.1;margin-top:10px}
+#example{background:#eef6ff}
+#example h2{max-width:13em}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:65px;align-items:center}
+h3{font-size:clamp(32px,3vw,54px);line-height:1.12;letter-spacing:-.045em;margin:20px 0}
+.choices{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.choices button{padding:10px 18px;background:white;border-radius:40px;font-size:16px}
+.choices button[aria-pressed=true],.close a{background:var(--blue);color:white}
+article{background:white;padding:clamp(30px,4vw,76px);border-radius:18px;box-shadow:0 25px 55px #0042880d}
+article small{display:flex;justify-content:space-between}
+article h3{color:var(--blue);font-size:clamp(36px,4vw,68px);margin:45px 0 16px}
+article p{min-height:4.5em}
+.close{text-align:center}
+.close p,.close a{margin:32px auto 0}
+.close a:hover{background:#0a0a0a}
+.settled{display:flex;gap:12px;justify-content:center;margin-bottom:44px}
+.settled i{background:var(--blue);height:10px;width:10px;border-radius:100%}
+footer{padding:25px var(--pad) 38px;font-size:16px}
+@media(max-width:980px){
+.player{width:56%;font-size:14px}.player i{display:none}.intro p{max-width:19em}h1{font-size:6.5vw}
+}
+@media(max-width:760px){
+.hero{padding-top:18px;padding-bottom:26px;min-height:100svh}
+.brand{font-size:23px;gap:4px}.brand svg{width:38px}
+nav a:not(.pill),.down{display:none}
+nav .pill{font-size:13px;padding:11px 15px;gap:9px}
+.intro{padding:52px 0 0}
+h1{font-size:min(11.25vw,68px)}
+.intro p{font-size:17px;margin-top:20px;max-width:24em}
+.controls{margin-top:max(320px,80vw)}
+.player{width:100%;font-size:13px;gap:5px}
+.player button:before{margin-bottom:10px}
+.split,.demo{grid-template-columns:1fr;gap:42px}
+.demo{margin-top:42px}.vivo{grid-row:2}.vivo svg{width:108%}
+article p{min-height:0}.choices button{font-size:15px;padding:9px 14px}
+small,.tag{font-size:11px}
+footer{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<noscript><style>.player,.choices,.try{display:none}</style></noscript>
+</head><body>
+<main>
+<section class="hero">
+<canvas aria-hidden="true"></canvas>
+<header><a class="brand" href="/v3/noise-to-signal/10"><svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>Strapivo</a>
+<nav><a href="#how">How it works</a><a href="#example">Try an example</a><a class="pill" href="mailto:hello@strapivo.com">Start a conversation <span>↗</span></a></nav></header>
+<div class="intro"><h1>Market news,<br>checked against<br>your strategy.</h1>
+<p>Each week, your team decides which changes matter to your approved strategy. Strapivo records what you decide and why.</p></div>
+<div class="controls"><a class="down" href="#how"><span>↓</span>Scroll to explore</a>
+<div class="player" role="group" aria-label="Explore the weekly process">
+<button aria-pressed="true"><i>01</i>Market news</button>
+<button aria-pressed="false"><i>02</i>Weekly review</button>
+<button aria-pressed="false"><i>03</i>Decision record</button>
+</div></div>
+</section>
+<section class="split" id="how">
+<div><div class="tag">How it works</div><h2>Which news deserves your team’s time?</h2>
+<p>Vivo, your Sparring Partner, holds your Ambition and checks market news from thousands of sources against your approved strategy. Your team sorts the signals in your inbox and picks what to discuss this week.</p></div>
+<div class="vivo"><svg viewBox="0 0 100 100" aria-label="Vivo"><g data-ov-waves></g></svg><div><small>Client Co. Ambition</small><strong>Grow our service<br>business.</strong></div></div>
+</section>
+<section id="example">
+<div class="tag">Client Co. example</div><h2>A rival now includes free servicing. What would you do?</h2>
+<div class="demo"><div><p>Client Co. wants more customers to renew their service contracts. A rival’s new offer could change what customers expect.</p>
+<h3 class="try">Choose a response.</h3>
+<div class="choices"><button aria-pressed="false">Hold</button><button aria-pressed="true">Adapt</button><button aria-pressed="false">Pivot</button><button aria-pressed="false">Take advantage</button><button aria-pressed="false">Not yet</button></div></div>
+<article aria-live="polite"><small>Decision record <span>SDS-2026-014</span></small><h3>Adapt</h3><p>Include a first service with each renewal. It gives customers a reason to stay without making every visit free.</p></article></div>
+</section>
+<section class="close"><div class="settled" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h2>Vivo proposes.<br>Your team decides.</h2><p>You can always look back at what you decided and why. Choose EU-only hosting or a USA option.</p><a class="pill" href="mailto:hello@strapivo.com">Start a conversation <span>↗</span></a></section>
+</main>
+<footer><a class="brand" href="/v3/noise-to-signal/10"><svg viewBox="0 0 100 100" aria-hidden="true"><g data-ov-waves></g></svg>Strapivo</a><a href="mailto:hello@strapivo.com">hello@strapivo.com</a></footer>
+<script src="/v3/noise-to-signal/10/assets/orb.js"></script><script src="/v3/noise-to-signal/10/assets/field.js"></script>
+</body></html>
