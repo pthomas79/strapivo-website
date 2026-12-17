@@ -61,6 +61,13 @@ section{padding:0 var(--pad)}
 .pick.lead .links a:hover{background:var(--blue)}
 .links a.primary{background:var(--blue);color:#fff}
 
+/* Newest round, above the top picks */
+.newest{margin-bottom:54px}
+.newest .pick{display:grid;grid-template-columns:1.25fr 1fr}
+.newest .body{justify-content:center}
+.newest .links{margin-top:6px}
+@media (max-width:860px){.newest .pick{grid-template-columns:1fr}}
+
 /* Filter */
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filters button{font:500 13px Inter,sans-serif;border:0;border-radius:999px;padding:9px 16px;background:#e9eef3;color:var(--ink);cursor:pointer}
@@ -147,6 +154,16 @@ footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-item
   </div>
   <p class="side">Each version has a home page, an About page and a Pricing page. Open any of them, and use "All versions" on the page to come back here.</p>
 </div>
+
+<section class="newest" aria-labelledby="newest-title">
+  <div class="sec-head"><h2 id="newest-title">Newest round</h2><span class="note mono">Built on version 13</span></div>
+  <article class="pick lead">
+    <a class="shot" href="/v3/13b-sketchbook"><img src="/v3/13b-sketchbook/assets/thumb.jpg" alt="Home page of version 13b, The sketchbook, round 3" width="1200" height="750"></a>
+    <div class="body"><div class="rank mono"><span class="badge">New</span></div>
+    <h3>13b The sketchbook, round 3</h3><p>The ink sketchbook with a calmer hero, a company picker with a full telecom week, and five answers you can stamp.</p>
+    <div class="links"><a class="primary" href="/v3/13b-sketchbook">Home</a><a href="/v3/13b-sketchbook/about">About</a><a href="/v3/13b-sketchbook/pricing">Pricing</a></div></div>
+  </article>
+</section>
 
 <section aria-labelledby="picks-title">
   <div class="sec-head"><h2 id="picks-title">Top picks</h2><span class="note mono">Ranked 1 to 3</span></div>
