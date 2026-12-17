@@ -172,7 +172,7 @@ footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-item
     {s:'15-3d-orb', label:'Third', why:'The most striking Vivo, a living 3D ring, with the agreed hero line and plain section headlines.'}
   ];
   function links(s, primary){
-    return '<div class="links"><a'+(primary?' class="primary"':'')+' href="/v3/'+s">Home</a><a href="/v3/'+s+'/about">About</a><a href="/v3/'+s+'/pricing">Pricing</a></div>';
+    return '<div class="links"><a'+(primary?' class="primary"':'')+' href="/v3/'+s+'">Home</a><a href="/v3/'+s+'/about">About</a><a href="/v3/'+s+'/pricing">Pricing</a></div>';
   }
   function find(s){ for (var i=0;i<V.length;i++) if (V[i].s===s) return V[i]; }
   var picks = document.getElementById('picks');
@@ -180,7 +180,7 @@ footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-item
     var v = find(p.s);
     var el = document.createElement('article');
     el.className = 'pick' + (i===0?' lead':'');
-    el.innerHTML = '<a class="shot" href="/v3/'+v.s"><img src="/v3/_index/thumbs/'+v.s+'.jpg" alt="Home page of version '+v.n+', '+v.name+'" width="720" height="450"></a>'
+    el.innerHTML = '<a class="shot" href="/v3/'+v.s+'"><img src="/v3/_index/thumbs/'+v.s+'.jpg" alt="Home page of version '+v.n+', '+v.name+'" width="720" height="450"></a>'
       + '<div class="body"><div class="rank mono">' + (i===0 ? '<span class="badge">Our pick for nailed it</span>' : '') + '<span>'+p.label+' · '+v.n+'</span></div>'
       + '<h3>'+v.name+'</h3><p>'+p.why+'</p>'
       + '<div class="meta mono"><span class="tone '+v.tone+'">'+v.tone+'</span></div>'
@@ -192,7 +192,7 @@ footer .bar{border-top:1px solid #dde5ec;min-height:96px;display:flex;align-item
     var pick = PICKS.map(function(p){return p.s;}).indexOf(v.s);
     var el = document.createElement('article');
     el.className = 'card'; el.dataset.tone = v.tone;
-    el.innerHTML = '<a class="shot" href="/v3/'+v.s"><img src="/v3/_index/thumbs/'+v.s+'.jpg" alt="Home page of version '+v.n+', '+v.name+'" loading="lazy" width="720" height="450"></a>'
+    el.innerHTML = '<a class="shot" href="/v3/'+v.s+'"><img src="/v3/_index/thumbs/'+v.s+'.jpg" alt="Home page of version '+v.n+', '+v.name+'" loading="lazy" width="720" height="450"></a>'
       + '<div class="body"><div class="top"><span class="num mono">'+v.n+'</span><span class="tone mono '+v.tone+'">'+v.tone+'</span></div>'
       + '<h3>'+v.name + (pick===0?' <span class="star">Top pick</span>':'') + '</h3>'
       + '<p>'+v.d+'</p>'
