@@ -25,3 +25,39 @@ Ink.stage(document.querySelector('#stages'),function(h,W){
   return sc;
 },{fit:true});
 });
+
+/* closing headline: the subject line flips quickly, slows down, and lands on "Your competitors" */
+SKETCH.push(function(){
+  var box=document.querySelector('[data-flip]');if(!box)return;
+  var WORDS=['The market','AI','Your customers','Regulators','New entrants','Supply chains','Your board','Your competitors'];
+  var HOLD=[240,250,260,300,360,520,750];
+  var FLIP=[200,210,220,250,300,400,520];
+  var sec=box.closest('section')||box,cur=box.querySelector('.flip-w'),busy=false;
+  function reduced(){return matchMedia('(prefers-reduced-motion: reduce)').matches}
+  function word(t,cls){var s=document.createElement('span');s.className='flip-w'+(cls?' '+cls:'');s.textContent=t;return s}
+  function flipTo(t,d,last){
+    var out=cur,inn=word(t);inn.setAttribute('aria-hidden','true');box.appendChild(inn);
+    out.setAttribute('aria-hidden','true');
+    var half=d/2,ease='cubic-bezier(.4,0,.6,1)';
+    var a=out.animate([{transform:'rotateX(0deg)',opacity:1},{transform:'rotateX(-90deg)',opacity:.25}],{duration:half,easing:ease,fill:'forwards'});
+    var b=inn.animate([{transform:'rotateX(90deg)',opacity:.25},{transform:'rotateX(0deg)',opacity:1}],{duration:half,delay:half,easing:'cubic-bezier(.2,.7,.3,1)',fill:'both'});
+    return b.finished.then(function(){out.remove();inn.removeAttribute('aria-hidden');cur=inn;if(last)inn.classList.add('settled')}).catch(function(){});
+  }
+  function run(){
+    if(busy||reduced())return;busy=true;
+    box.classList.remove('landed');
+    var all=[].slice.call(box.querySelectorAll('.flip-w'));all.forEach(function(e){if(e!==cur)e.remove()});
+    cur.classList.remove('settled');cur.textContent=WORDS[0];cur.style.transform='';cur.style.opacity='';
+    var i=0;
+    (function next(){
+      if(i>=HOLD.length){busy=false;box.classList.add('landed');return}
+      setTimeout(function(){var last=i===HOLD.length-1;flipTo(WORDS[i+1],FLIP[i],last).then(function(){i++;next()})},HOLD[i]);
+    })();
+  }
+  if(!reduced()){
+    cur.textContent=WORDS[0];
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es,ob){es.forEach(function(x){if(x.isIntersecting){ob.disconnect();run()}})},{threshold:.35}).observe(sec)}
+    else run();
+  } else cur.classList.add('settled');
+  box.addEventListener('click',function(){if(box.classList.contains('landed'))run()});
+});

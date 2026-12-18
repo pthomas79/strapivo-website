@@ -45,3 +45,9 @@
  .pi-ask{flex-direction:column;align-items:flex-start}}
 @media(max-width:599px){.pilot{padding:30px 22px 32px}.pi-top{grid-template-columns:minmax(0,1fr);gap:20px}.pi-top h2{font-size:30px}.credit{font-size:18px;text-wrap:pretty}
  .stages{padding-left:44px}.stages h3+p{font-size:17px}.pi-ask h3{font-size:22px}.pi-ask .btn{width:100%;font-size:17px;padding:17px 12px 18px}}
+
+/* closing headline: the subject flips on its own fixed line, then settles on "Your competitors" */
+.end h2 .flip{display:block;position:relative;height:1.2em;line-height:1.2;margin:0 auto;white-space:nowrap;overflow:hidden;perspective:700px}
+.end h2 .flip-w{position:absolute;left:0;right:0;top:0;display:block;text-align:center;white-space:nowrap;transform-origin:50% 50%;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.end h2 .flip-w.settled{color:var(--az)}
+.end h2 .flip-rest{display:block}
