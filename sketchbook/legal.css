@@ -1,0 +1,59 @@
+/* Legal pages (imprint, privacy, terms, dpa) in the Sketchbook system.
+   Loaded after /sketchbook/ink.css. Long-form reading column, no straight CSS hairlines. */
+.legal{padding-top:clamp(40px,5.5vw,76px);padding-bottom:clamp(24px,3vw,48px)}
+.lg-col{max-width:1040px}
+.legal .ey{display:inline-block;font-family:var(--hand);font-size:30px;line-height:1;color:var(--az);margin-bottom:10px;transform:rotate(-2deg)}
+.lg-ey{display:inline-block;font-family:var(--hand);font-size:30px;line-height:1;color:var(--az);margin-bottom:10px;transform:rotate(-2deg)}
+.legal h1.imp-title{font-size:clamp(44px,5.6vw,78px);line-height:1.02;letter-spacing:-.04em;margin:0 0 22px}
+.imp-sub{font-size:clamp(18px,1.4vw,20.5px);line-height:1.55;color:var(--soft);max-width:36em;margin:0 0 clamp(36px,4.5vw,60px);text-wrap:pretty}
+.imp-grid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:10px 48px;align-items:start;padding:34px 0 36px;scroll-margin-top:24px}
+.imp-grid>h2{font-size:21px;line-height:1.25;letter-spacing:-.018em;font-weight:500;color:var(--ink);margin:1px 0 0;text-wrap:balance}
+.imp-body{font-size:17px;line-height:1.68;color:#1E252C;max-width:68ch;min-width:0;overflow-wrap:break-word}
+.imp-body p{margin:0 0 13px}
+.imp-body p:last-child{margin-bottom:0}
+.imp-body ul,.imp-body ol{margin:0 0 13px;padding:0 0 0 4px;list-style:none}
+.imp-body ul:last-child,.imp-body ol:last-child{margin-bottom:0}
+.imp-body li{position:relative;padding-left:24px;margin:0 0 9px}
+.imp-body li:last-child{margin-bottom:0}
+.imp-body ul>li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;background:var(--az);border-radius:52% 46% 55% 48%/48% 54% 46% 52%}
+.imp-body ol{counter-reset:lg}
+.imp-body ol>li{counter-increment:lg}
+.imp-body ol>li::before{content:counter(lg) ".";position:absolute;left:0;top:0;color:var(--az);font-weight:500}
+.imp-body strong{color:var(--ink);font-weight:600}
+.imp-body a{color:var(--az);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:rgba(0,111,209,.45)}
+.imp-body a:hover{color:var(--az7);text-decoration-color:currentColor}
+.imp-body code{font-family:var(--mono);font-size:.84em;background:rgba(0,111,209,.09);border-radius:5px 6px 4px 6px;padding:1px 6px;color:var(--ink);word-break:break-word}
+.lg-name{font-size:20px;font-weight:500;color:var(--ink);margin-bottom:8px!important}
+.lg-note{font-size:14.5px;line-height:1.55;color:var(--soft);margin-top:8px!important}
+.imp-kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 28px;margin:0}
+.imp-kv dt{font-weight:500;color:var(--ink)}
+.imp-kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.lg-updated{font-family:var(--mono);font-size:13.5px;letter-spacing:-.01em;color:var(--soft);margin-top:40px!important;padding-top:26px}
+/* DPA draft */
+.draft-notice{position:relative;background:rgba(0,111,209,.09);border-radius:12px 9px 13px 10px/10px 13px 9px 12px;padding:24px 28px 26px;margin:6px 0 30px;max-width:80ch;font-size:16.5px;line-height:1.62;color:#1E252C}
+.draft-notice p{margin:0 0 12px}
+.draft-notice p:last-child{margin:0}
+.draft-notice strong{color:var(--ink);font-weight:600}
+.draft-notice p:first-child strong{font-size:18px}
+.dpa-toc{margin:0 0 18px;padding:26px 0 30px;font-size:16px;line-height:1.5;max-width:900px}
+.dpa-toc h2{font-size:21px;letter-spacing:-.018em;margin-bottom:14px}
+.dpa-toc ol{columns:2;column-gap:40px;margin:0;padding:0;list-style:none}
+.dpa-toc li{break-inside:avoid;margin-bottom:8px;padding-right:16px}
+.dpa-toc a{color:var(--az);text-decoration:none}
+.dpa-toc a:hover{text-decoration:underline;text-underline-offset:3px}
+.dpa-paragraph{margin-bottom:20px;overflow-wrap:anywhere}
+.dpa-paragraph:last-child{margin-bottom:0}
+.confirmation{background:rgba(0,111,209,.06);border-radius:8px 6px 9px 7px/7px 9px 6px 8px;padding:12px 16px 13px}
+.dpa-end{margin-top:36px;color:var(--soft);font-size:15px}
+.legal .foot{padding-top:clamp(56px,6vw,90px)}
+@media(max-width:760px){
+ .imp-grid{grid-template-columns:minmax(0,1fr);gap:10px;padding:26px 0 28px}
+ .imp-grid>h2{font-size:20px}
+ .imp-body{font-size:16.5px}
+ .imp-kv{grid-template-columns:minmax(0,1fr);gap:2px}
+ .imp-kv dd{margin-bottom:8px}
+ .dpa-toc ol{columns:1}
+ .draft-notice{padding:18px 18px 20px}
+}
+@media print{.top,.foot,#cookie-consent,.dpa-toc,#talk,#__cms_bar{display:none!important}body{background:#fff}.imp-grid{display:block}.imp-grid>h2{margin-bottom:10px}.imp-body{max-width:none!important}}
+

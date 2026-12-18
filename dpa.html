@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
 <script>
   !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Mi Ri init Vi Gi Rr Wi Ji Bi capture calculateEventProperties tn register register_once register_for_session unregister unregister_for_session an getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync un identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty nn Xi createPersonProfile setInternalOrTestUser sn Hi cn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ki debug Lr rn getPageViewId captureTraceFeedback captureTraceMetric Di".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -18,7 +18,7 @@
 <title>Data Processing Addendum (Draft) · Strapivo</title>
 <meta name="description" content="Draft data processing terms for Strapivo business customers, including processing details, security measures and subprocessors.">
 <link rel="canonical" href="https://www.strapivo.com/dpa">
-<meta name="theme-color" content="#EEF6FF">
+<meta name="theme-color" content="#F6F9FB">
 <meta name="robots" content="noindex, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Strapivo">
@@ -35,195 +35,29 @@
 <meta name="twitter:description" content="Draft data processing terms for Strapivo business customers, including processing details, security measures and subprocessors.">
 <meta name="twitter:image" content="https://strapivo.com/assets/strapivo-social.jpg">
 <meta name="twitter:image:alt" content="Strapivo: Strategy has a home now. Bring your judgment. Strapivo brings the intelligence.">
-<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
-<link rel="preload" href="fonts/Inter-Regular.otf" as="font" type="font/otf" crossorigin>
-<link rel="preload" href="fonts/Inter-Medium.otf" as="font" type="font/otf" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-
-<style>
-/* Tokens (mirrors index.html) */
-:root {
-  --sky:    #EEF6FF;
-  --white:  #F6F9FB;
-  --ink:    #141B24;
-  --p500:   #0082E6;
-  --p600:   #006FD1;
-  --p700:   #005DBD;
-  --p200:   #A9D6FF;
-  --n800:   #141B24;
-  --n700:   #2C343C;
-  --n600:   #495158;
-  --n500:   #6C727A;
-  --n400:   #999FA6;
-  --n300:   #CCD2D7;
-  --n200:   #E1E5EA;
-  --n100:   #EFF2F6;
-  --n50:    #F6F9FB;
-  --n900:   #050C14;
-}
-* { box-sizing: border-box; }
-body { background: var(--sky); color: var(--n700); margin: 0; }
-
-.pw { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
-
-/* Eyebrow */
-.ey {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--p700);
-  display: inline-block;
-  margin-bottom: 16px;
-}
-
-/* Page heading */
-.imp-title {
-  font-size: clamp(40px, 6vw, 64px);
-  line-height: 1.04;
-  letter-spacing: -0.025em;
-  font-weight: 500;
-  color: var(--n800);
-  margin: 0 0 16px;
-}
-.imp-sub {
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--n600);
-  max-width: 56ch;
-  margin: 0 0 64px;
-}
-
-/* Sections */
-.imp-grid {
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 48px 64px;
-  align-items: start;
-  padding: 36px 0;
-  border-top: 1px solid var(--n200);
-}
-.imp-grid:last-of-type { border-bottom: 1px solid var(--n200); }
-.imp-grid h2 {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--p700);
-  margin: 4px 0 0;
-}
-.imp-grid .imp-body {
-  font-size: 17px;
-  line-height: 1.65;
-  color: var(--n700);
-  max-width: 64ch;
-}
-.imp-grid .imp-body p { margin: 0 0 12px; }
-.imp-grid .imp-body p:last-child { margin-bottom: 0; }
-.imp-grid .imp-body ul {
-  margin: 0 0 12px;
-  padding-left: 20px;
-}
-.imp-grid .imp-body li { margin: 0 0 8px; }
-.imp-grid .imp-body li:last-child { margin-bottom: 0; }
-.imp-grid .imp-body strong { color: var(--n800); font-weight: 500; }
-.imp-grid .imp-body code {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 0.82em;
-  background: #ffffff;
-  border: 1px solid var(--n200);
-  border-radius: 4px;
-  padding: 1px 5px;
-  color: var(--n700);
-  word-break: break-word;
-}
-.imp-grid .imp-body a {
-  color: var(--p700);
-  text-decoration: none;
-  border-bottom: 1px solid var(--p200);
-  transition: color 150ms, border-color 150ms;
-}
-.imp-grid .imp-body a:hover { color: var(--p600); border-color: var(--p500); }
-
-/* Header */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  background: rgba(238,246,255,0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--n200);
-}
-
-/* Button */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  text-decoration: none;
-  border-radius: 8px;
-  transition: background 150ms ease-out, color 150ms ease-out;
-  cursor: pointer;
-  border: 1px solid transparent;
-}
-.btn-primary {
-  background: var(--p700);
-  color: #ffffff;
-  padding: 10px 20px;
-  font-size: 14.5px;
-}
-.btn-primary:hover { background: var(--p600); }
-.btn-primary.sm { font-size: 14px; padding: 9px 18px; }
-
-/* Footer */
-.s-foot { background: var(--n900); color: var(--n500); }
-
-@media (max-width: 720px) {
-  .imp-grid { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
-  .imp-grid h2 { margin: 0; }
-  .imp-sub { margin-bottom: 40px; }
-}
-
-.draft-notice { border-left: 4px solid var(--p700); background: #fff; padding: 20px 24px; margin: 28px 0; max-width: 80ch; font-size: 16px; line-height: 1.6; }
-.draft-notice p { margin: 0 0 12px; }
-.draft-notice p:last-child { margin: 0; }
-.dpa-toc { margin: 0 0 40px; font-size: 15px; line-height: 1.6; }
-.dpa-toc h2 { font-size: 18px; font-weight: 500; }
-.dpa-toc ol { columns: 2; padding-left: 0; list-style: none; }
-.dpa-toc li { break-inside: avoid; margin-bottom: 8px; padding-right: 24px; }
-.dpa-toc a { color: var(--p700); text-underline-offset: 3px; }
-.dpa-paragraph { margin-bottom: 20px; overflow-wrap: anywhere; }
-.dpa-paragraph:last-child { margin-bottom: 0; }
-.confirmation { border-left: 2px solid var(--p200); padding-left: 16px; }
-.imp-grid { scroll-margin-top: 90px; }
-.imp-grid > * { min-width: 0; }
-.dpa-end { margin-top: 40px; color: var(--n600); font-size: 14px; }
-@media (max-width: 720px) { .dpa-toc ol { columns: 1; } .draft-notice { padding: 16px; } }
-@media print { .site-header, .s-foot, .dpa-toc, #__cms_bar { display: none !important; } body { background: white; } .pw { padding: 0; } .imp-grid { display: block; } .imp-grid h2 { margin-bottom: 12px; } .imp-body { max-width: none !important; } }
-
-</style>
+<link rel="icon" href="/sketchbook/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
+<link rel="stylesheet" href="/sketchbook/ink.css">
+<link rel="stylesheet" href="/sketchbook/legal.css">
+<script defer src="/sketchbook/modal.js"></script>
+<script defer src="/consent.js"></script>
+<script defer src="/sketchbook/ink.js"></script>
 </head>
 <body>
-
-<!-- ───────── NAV ───────── -->
-<header class="site-header">
-  <div class="pw" style="display:flex; align-items:center; justify-content:space-between; padding-top:14px; padding-bottom:14px;">
-    <a href="index.html" aria-label="Strapivo home" style="display:flex; align-items:center; text-decoration:none;">
-      <img src="assets/logo/strategy-primary-azure.svg" alt="Strapivo" style="height:28px; width:auto; display:block;">
-    </a>
-    <a href="index.html#access" class="btn btn-primary sm">Request early access</a>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="logo" href="/" aria-label="Strapivo home"><img src="/sketchbook/assets/strapivo.svg" alt="Strapivo" width="115" height="29"></a>
+  <nav aria-label="Main">
+    <a class="hide-s" href="/#vivo">Product</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/about">About</a>
+    <a href="https://strapivo.app">Sign in</a>
+    <button type="button" class="btn hide-s" data-modal-plan="General conversation">Start a conversation</button>
+  </nav>
 </header>
 
 <main id="main">
-<section class="pw" style="padding-top:80px; padding-bottom:80px;">
+<section class="wrap legal"><div class="lg-col">
 <span class="ey">Legal · Draft for review</span>
 <h1 class="imp-title">Data Processing Addendum</h1>
 <div class="draft-notice" data-edit="dpa.status">
@@ -232,8 +66,8 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <p>Version 0.1 · Published for review: 5 October 2026 · Effective date: not yet assigned.</p>
 </div>
 <p class="imp-sub" data-edit="dpa.intro">The proposed terms below address how STRAPIVO LTD processes personal data on behalf of business customers during strategic setup, onboarding and use of the Platform. The schedules form part of the proposed DPA and must be completed before it is adopted.</p>
-<nav class="dpa-toc" aria-label="DPA contents"><h2>Contents</h2><ol><li><a href="#section-1">1. Parties, Scope And Incorporation</a></li><li><a href="#section-2">2. Client Instructions And Responsibilities</a></li><li><a href="#section-3">3. People And Confidentiality</a></li><li><a href="#section-4">4. Security</a></li><li><a href="#section-5">5. Subprocessors</a></li><li><a href="#section-6">6. Locations And International Transfers</a></li><li><a href="#section-7">7. Data Subject Requests And Other Assistance</a></li><li><a href="#section-8">8. Personal Data Breaches</a></li><li><a href="#section-9">9. Information And Audits</a></li><li><a href="#section-10">10. Return, Export And Deletion</a></li><li><a href="#section-11">11. Liability, Suspension And General Terms</a></li><li><a href="#schedule-1">Schedule 1 — Processing Details And Contacts</a></li><li><a href="#schedule-2">Schedule 2 — Technical And Organisational Measures</a></li><li><a href="#schedule-3">Schedule 3 — Subprocessor And Transfer Register</a></li></ol></nav>
-<section class="imp-grid" id="section-1" aria-labelledby="section-1-title">
+<nav class="dpa-toc" data-ink="rule" data-w="2" aria-label="DPA contents"><h2>Contents</h2><ol><li><a href="#section-1">1. Parties, Scope And Incorporation</a></li><li><a href="#section-2">2. Client Instructions And Responsibilities</a></li><li><a href="#section-3">3. People And Confidentiality</a></li><li><a href="#section-4">4. Security</a></li><li><a href="#section-5">5. Subprocessors</a></li><li><a href="#section-6">6. Locations And International Transfers</a></li><li><a href="#section-7">7. Data Subject Requests And Other Assistance</a></li><li><a href="#section-8">8. Personal Data Breaches</a></li><li><a href="#section-9">9. Information And Audits</a></li><li><a href="#section-10">10. Return, Export And Deletion</a></li><li><a href="#section-11">11. Liability, Suspension And General Terms</a></li><li><a href="#schedule-1">Schedule 1 — Processing Details And Contacts</a></li><li><a href="#schedule-2">Schedule 2 — Technical And Organisational Measures</a></li><li><a href="#schedule-3">Schedule 3 — Subprocessor And Transfer Register</a></li></ol></nav>
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-1" aria-labelledby="section-1-title">
 <h2 id="section-1-title">1. Parties, Scope And Incorporation</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-1.1"><p><strong>1.1 </strong>This Data Processing Addendum (DPA) is between STRAPIVO LTD, a Cyprus limited liability company, registration number HE 492139, with registered office at 28 Georgiou Kalogeropoulou, Flat/Office 101, Mesa Geitonia, 4007 Limassol, Cyprus (STRAPIVO), and the business customer identified as the client in the written services agreement incorporating this DPA (Client). That agreement, including its order or engagement documents, is the Agreement. The services supplied under it, including bespoke setup, onboarding, the strategic intelligence platform and support, are the Services.</p></div>
@@ -245,7 +79,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-1.7"><p><strong>1.7 </strong>This DPA applies for the duration of the relevant processing, including the export, return, deletion and restricted retention periods after the Services end. Duties intended to protect data or establish accountability continue for as long as relevant data or required compliance records are retained.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-2" aria-labelledby="section-2-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-2" aria-labelledby="section-2-title">
 <h2 id="section-2-title">2. Client Instructions And Responsibilities</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-2.1"><p><strong>2.1 </strong>The Agreement, this DPA, the completed schedules, and the Client&#x27;s authorised use and configuration of the Services are the Client&#x27;s initial documented instructions. These instruct STRAPIVO to carry out the processing described in Schedule 1 solely to provide the Services. Additional instructions may be given in writing, including by email, by the Client&#x27;s designated contacts. STRAPIVO will keep a record of material instructions. An instruction that changes the agreed service scope may require a written variation of scope or charges, but this does not excuse compliance with Data Protection Law.</p></div>
@@ -256,14 +90,14 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-2.6"><p><strong>2.6 </strong>STRAPIVO will not use Client Data to train, retrain or fine-tune AI models shared with other customers, or authorise a third-party AI provider to do so. STRAPIVO will use third-party AI services only under contractual terms prohibiting that use and will maintain the settings needed to give effect to the restriction. It will exercise reasonable skill and care in selecting and configuring those services. Maintaining the Client&#x27;s strategic memory and generating responses for the Client are permitted within the agreed instructions. If STRAPIVO becomes aware of a provider&#x27;s failure to honour these restrictions, it will promptly take reasonable steps to stop the affected processing, mitigate the consequences and notify the Client, without limiting its other obligations under this DPA.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-3" aria-labelledby="section-3-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-3" aria-labelledby="section-3-title">
 <h2 id="section-3-title">3. People And Confidentiality</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-3.1"><p><strong>3.1 </strong>STRAPIVO will restrict access to Client Personal Data to persons who need access for the instructed processing. It will ensure that authorised persons are bound by contractual confidentiality commitments or an appropriate statutory duty of confidentiality, receive instructions relevant to their role, and process the data only as authorised.</p></div>
 <div class="dpa-paragraph " data-edit="dpa.section-3.2"><p><strong>3.2 </strong>Confidentiality duties covering Client Personal Data continue after a person&#x27;s access or engagement ends and for as long as the data remains personal data. The Agreement&#x27;s general confidentiality expiry does not shorten these duties. STRAPIVO will apply access revocation procedures when access is no longer required.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-4" aria-labelledby="section-4-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-4" aria-labelledby="section-4-title">
 <h2 id="section-4-title">4. Security</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-4.1"><p><strong>4.1 </strong>STRAPIVO will implement and maintain appropriate technical and organisational measures as required by Article 32 GDPR, taking account of the state of the art, implementation costs, the nature, scope, context and purposes of processing, and the likelihood and severity of risks to individuals. This includes considering confidentiality, integrity, availability, resilience, recovery and evaluation of effectiveness, and encryption and pseudonymisation where appropriate.</p></div>
@@ -271,7 +105,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-4.3"><p><strong>4.3 </strong>STRAPIVO may update the technical implementation of the measures to address evolving risks or technology, provided the updates do not materially reduce the protection of Client Personal Data or depart from an express contractual commitment. It will document material changes and provide the Client with updated relevant information. Any change requiring a new Subprocessor, new transfer or materially different processing remains subject to the relevant provisions of this DPA.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-5" aria-labelledby="section-5-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-5" aria-labelledby="section-5-title">
 <h2 id="section-5-title">5. Subprocessors</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-5.1"><p><strong>5.1 </strong>By agreeing this DPA with a completed Schedule 3, the Client gives general written authorisation for the Subprocessors identified there to perform the specified activities, and for additions or replacements made under this clause. This is not authorisation to use unidentified providers. STRAPIVO will make an accurate register available to the Client, identifying the relevant legal entities throughout the processing chain, their addresses and data protection contacts, services, data access, locations and transfer arrangements. It will identify which providers may receive that Client&#x27;s data, including alternative AI providers that can be selected or used in fallback routing.</p></div>
@@ -281,7 +115,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-5.5"><p><strong>5.5 </strong>STRAPIVO remains fully liable to the Client for the performance of its Subprocessors&#x27; data protection obligations under Article 28(4) GDPR. Client authorisation does not transfer that responsibility to the Client or restrict the Client to pursuing the provider. STRAPIVO will provide information necessary for the Client to assess the chain&#x27;s guarantees and, where necessary to demonstrate compliance, relevant contractual terms, subject to proportionate protection of unrelated confidential information.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-6" aria-labelledby="section-6-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-6" aria-labelledby="section-6-title">
 <h2 id="section-6-title">6. Locations And International Transfers</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-6.1"><p><strong>6.1 </strong>The parties will record storage, backup and processing locations, including locations from which personnel or providers may access data, in Schedules 1 and 3. Any EU hosting commitment in the Agreement remains binding according to its terms. This DPA does not authorise processing contrary to a stricter location commitment in the Agreement; any needed clarification or change must be expressly agreed before the affected processing.</p></div>
@@ -291,7 +125,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-6.5"><p><strong>6.5 </strong>STRAPIVO will assess governmental requests for Client Personal Data, notify the Client where legally permitted, and disclose only what is lawfully required. It will comply with Article 48 GDPR and applicable transfer safeguards, including duties to assess and, where required, challenge requests, seek permission to notify, and document its response. Nothing here provides blanket consent to foreign-government access.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-7" aria-labelledby="section-7-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-7" aria-labelledby="section-7-title">
 <h2 id="section-7-title">7. Data Subject Requests And Other Assistance</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-7.1"><p><strong>7.1 </strong>Taking account of the nature of processing, STRAPIVO will assist the Client through appropriate technical and organisational measures, insofar as possible, with requests to exercise rights under Chapter III GDPR. This includes locating relevant data, providing accessible copies, and implementing the Client&#x27;s lawful instructions to correct, restrict, export or erase data, including relevant stored memory and derived records where personal data persists.</p></div>
@@ -300,7 +134,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-7.4"><p><strong>7.4 </strong>Ordinary assistance under this DPA is included in the Services. The parties may agree in advance reasonable charges for exceptional, clearly defined assistance beyond ordinary support, excluding work needed to remedy STRAPIVO&#x27;s or its Subprocessors&#x27; failure to meet their obligations. A fee discussion or dispute will not delay legally required assistance or prevent the Client from exercising its rights under this DPA.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-8" aria-labelledby="section-8-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-8" aria-labelledby="section-8-title">
 <h2 id="section-8-title">8. Personal Data Breaches</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-8.1"><p><strong>8.1 </strong>STRAPIVO will notify the Client without undue delay after becoming aware of a personal data breach affecting Client Personal Data. Notification is not conditional on STRAPIVO deciding that the breach creates a reportable risk to individuals. STRAPIVO will not wait for a complete investigation before notifying.</p></div>
@@ -308,7 +142,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-8.3"><p><strong>8.3 </strong>STRAPIVO will investigate, take appropriate containment and remedial measures, preserve relevant evidence and incident records, and cooperate with the Client in assessing consequences and making any required notifications. The Client determines notifications to authorities and individuals concerning its controller processing; STRAPIVO will not make them on the Client&#x27;s behalf without instruction unless legally required, in which case it will inform the Client where permitted. Each party remains responsible for its own statutory obligations. Notification under this clause is not by itself an admission of liability.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-9" aria-labelledby="section-9-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-9" aria-labelledby="section-9-title">
 <h2 id="section-9-title">9. Information And Audits</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-9.1"><p><strong>9.1 </strong>STRAPIVO will make available all information necessary to demonstrate compliance with Article 28 GDPR and this DPA and will allow for and contribute to audits, including inspections, by the Client or an independent auditor mandated by it. STRAPIVO may first provide relevant documentation, answers and available independent assurance reports; these do not replace an audit where further verification is reasonably necessary.</p></div>
@@ -316,7 +150,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-9.3"><p><strong>9.3 </strong>STRAPIVO will provide relevant findings and a reasonable remediation plan for identified deficiencies. Access to a Subprocessor&#x27;s information or premises will be coordinated through STRAPIVO and its contractual rights without diminishing STRAPIVO&#x27;s obligations to demonstrate compliance and ensure sufficient guarantees. No confidentiality or cost arrangement may prevent disclosure to a competent supervisory authority or render the Client&#x27;s audit right ineffective. Each party bears its ordinary internal cooperation costs; the Client ordinarily bears its external auditor&#x27;s fees, without prejudice to remedies under the Agreement and law.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-10" aria-labelledby="section-10-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-10" aria-labelledby="section-10-title">
 <h2 id="section-10-title">10. Return, Export And Deletion</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-10.1"><p><strong>10.1 </strong>During the Services STRAPIVO will implement the Client&#x27;s lawful return, restriction and deletion instructions, subject to any retention required by Union or Member State law. The Client may use available service controls or request assistance through the designated contact. Retention and erasure must cover relevant source materials, conversations, outputs, strategic memory, indexes, logs and provider-held copies to the extent they contain Client Personal Data.</p></div>
@@ -326,7 +160,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-10.5"><p><strong>10.5 </strong>If Union or Member State law requires retention, STRAPIVO will identify the legal requirement, affected categories and duration to the Client unless legally prohibited; retain only the required data, restrict its processing to that legal purpose and necessary protection, and delete it when the requirement ends. STRAPIVO will confirm completion of return/deletion on request and identify any limited retained copies, their basis and scheduled destruction. All continuing copies remain protected by this DPA.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="section-11" aria-labelledby="section-11-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="section-11" aria-labelledby="section-11-title">
 <h2 id="section-11-title">11. Liability, Suspension And General Terms</h2>
 <div class="imp-body">
 <div class="dpa-paragraph " data-edit="dpa.section-11.1"><p><strong>11.1 </strong>To the extent legally permitted, the Agreement&#x27;s exclusions and aggregate limitation of liability apply to claims between the parties under this DPA as part of the same aggregate limit, not as a separate additional cap. No new indemnity is created by this DPA.</p></div>
@@ -336,7 +170,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
 <div class="dpa-paragraph " data-edit="dpa.section-11.5"><p><strong>11.5 </strong>The Agreement&#x27;s governing law and dispute provisions apply to this DPA, without limiting mandatory supervisory authority jurisdiction, data subject remedies or the law and forum provisions of any applicable SCCs.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="schedule-1" aria-labelledby="schedule-1-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="schedule-1" aria-labelledby="schedule-1-title">
 <h2 id="schedule-1-title">Schedule 1 — Processing Details And Contacts</h2>
 <div class="imp-body">
 <div class="dpa-paragraph confirmation" data-edit="dpa.schedule-1.1"><p>A. Parties and contacts<br>
@@ -376,7 +210,7 @@ Legal retention: only as permitted by clause 10.5; [To be confirmed any presentl
 The periods above must be completed with justified, achievable limits before this schedule is adopted; absence of a value is not permission for indefinite retention.</p></div>
 </div>
 </section>
-<section class="imp-grid" id="schedule-2" aria-labelledby="schedule-2-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="schedule-2" aria-labelledby="schedule-2-title">
 <h2 id="schedule-2-title">Schedule 2 — Technical And Organisational Measures</h2>
 <div class="imp-body">
 <div class="dpa-paragraph confirmation" data-edit="dpa.schedule-2.1"><p>Pending confirmation. These are proposed security commitments. Their implementation and the details below must be verified before this DPA becomes effective.</p></div>
@@ -400,7 +234,7 @@ The periods above must be completed with justified, achievable limits before thi
 [To be confirmed responsible role, review frequency, assessment evidence and provider assurance actually available.]</p></div>
 </div>
 </section>
-<section class="imp-grid" id="schedule-3" aria-labelledby="schedule-3-title">
+<section class="imp-grid" data-ink="rule" data-w="2" id="schedule-3" aria-labelledby="schedule-3-title">
 <h2 id="schedule-3-title">Schedule 3 — Subprocessor And Transfer Register</h2>
 <div class="imp-body">
 <div class="dpa-paragraph confirmation" data-edit="dpa.schedule-3.1"><p>Pending confirmation. This schedule is a register to be completed, not an approved list of providers. The actual legal entities, locations and processing arrangements must be entered before this DPA becomes effective.</p></div>
@@ -428,32 +262,19 @@ Change-notice destination: Client contact in Schedule 1; subscription to an opti
 </div>
 </section>
 <p class="dpa-end">End of draft 0.1. This document remains subject to completion and review.</p>
+</div>
 </section>
 </main>
 
-<!-- ───────── FOOTER ───────── -->
-<footer class="s-foot">
-  <div class="pw" style="padding-top:64px; padding-bottom:64px;">
-    <div style="padding-bottom:40px;border-bottom:1px solid #141B24;margin-bottom:32px;">
-      <img src="assets/logo/strategy-mono-paper.svg" alt="Strapivo" style="height:26px;width:auto;display:block;margin-bottom:20px;">
-      <p style="font-size:15px;line-height:1.65;color:var(--n500);max-width:48ch;margin:0 0 6px;">
-        Strapivo is a strategic intelligence platform built in Europe.
-      </p>
-      <p style="font-size:15px;line-height:1.65;color:var(--n600);max-width:48ch;margin:0;">
-        Currently in use with selected strategy teams across Europe.
-      </p>
-    </div>
-    <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;">
-      <p style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);letter-spacing:0.06em;margin:0;">© 2026 Strapivo</p>
-      <nav style="display:flex;gap:20px;flex-wrap:wrap;" aria-label="Legal">
-        <a href="imprint.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Imprint</a>
-        <a href="privacy.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Privacy</a>
-        <a href="terms.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Terms</a>
-        <a href="/dpa" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">DPA (draft)</a>
-        <a href="#" data-cookie-settings style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Cookie settings</a>
-        <a href="/api/auth/login" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;opacity:0.3;">Admin</a>
-      </nav>
-    </div>
+<footer class="foot wrap">
+  <div class="foot-t">
+    <a href="/" aria-label="Strapivo home"><img src="/sketchbook/assets/strapivo.svg" alt="Strapivo" width="103" height="26"></a>
+    <p>Strapivo is a strategic intelligence platform built in Europe.</p>
+    <p>Currently in use with selected strategy teams across Europe.</p>
+  </div>
+  <div class="foot-b" data-ink="rule" data-w="2.2">
+    <p class="mono">© 2026 Strapivo</p>
+    <nav aria-label="Footer"><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/dpa">DPA (draft)</a><a href="#" data-cookie-settings>Cookie settings</a><a href="https://strapivo.app">Sign in</a></nav>
   </div>
 </footer>
 
@@ -471,9 +292,6 @@ Change-notice destination: Client contact in Schedule 1; subscription to an opti
     }
   })();
 </script>
-
-
-<script defer src="consent.js"></script>
 
 </body>
 </html>

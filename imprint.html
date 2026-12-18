@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
 <script>
   !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Mi Ri init Vi Gi Rr Wi Ji Bi capture calculateEventProperties tn register register_once register_for_session unregister unregister_for_session an getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync un identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty nn Xi createPersonProfile setInternalOrTestUser sn Hi cn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ki debug Lr rn getPageViewId captureTraceFeedback captureTraceMetric Di".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -18,7 +18,7 @@
 <title>Imprint · Strapivo</title>
 <meta name="description" content="Imprint and legal information for Strapivo Ltd.">
 <link rel="canonical" href="https://strapivo.com/imprint">
-<meta name="theme-color" content="#EEF6FF">
+<meta name="theme-color" content="#F6F9FB">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Strapivo">
@@ -35,192 +35,30 @@
 <meta name="twitter:description" content="Imprint and legal information for Strapivo Ltd.">
 <meta name="twitter:image" content="https://strapivo.com/assets/strapivo-social.jpg">
 <meta name="twitter:image:alt" content="Strapivo: Strategy has a home now. Bring your judgment. Strapivo brings the intelligence.">
-<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
-<link rel="preload" href="fonts/Inter-Regular.otf" as="font" type="font/otf" crossorigin>
-<link rel="preload" href="fonts/Inter-Medium.otf" as="font" type="font/otf" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-
-<style>
-/* Tokens (mirrors index.html) */
-:root {
-  --sky:    #EEF6FF;
-  --white:  #F6F9FB;
-  --ink:    #141B24;
-  --p500:   #0082E6;
-  --p600:   #006FD1;
-  --p700:   #005DBD;
-  --p200:   #A9D6FF;
-  --n800:   #141B24;
-  --n700:   #2C343C;
-  --n600:   #495158;
-  --n500:   #6C727A;
-  --n400:   #999FA6;
-  --n300:   #CCD2D7;
-  --n200:   #E1E5EA;
-  --n100:   #EFF2F6;
-  --n50:    #F6F9FB;
-  --n900:   #050C14;
-}
-* { box-sizing: border-box; }
-body { background: var(--sky); color: var(--n700); margin: 0; }
-
-.pw { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
-
-/* Eyebrow */
-.ey {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--p700);
-  display: inline-block;
-  margin-bottom: 16px;
-}
-
-/* Page heading */
-.imp-title {
-  font-size: clamp(40px, 6vw, 64px);
-  line-height: 1.04;
-  letter-spacing: -0.025em;
-  font-weight: 500;
-  color: var(--n800);
-  margin: 0 0 16px;
-}
-.imp-sub {
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--n600);
-  max-width: 56ch;
-  margin: 0 0 64px;
-}
-
-/* Sections */
-.imp-grid {
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 48px 64px;
-  align-items: start;
-  padding: 36px 0;
-  border-top: 1px solid var(--n200);
-}
-.imp-grid:last-of-type { border-bottom: 1px solid var(--n200); }
-.imp-grid h2 {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--p700);
-  margin: 4px 0 0;
-}
-.imp-grid .imp-body {
-  font-size: 17px;
-  line-height: 1.65;
-  color: var(--n700);
-  max-width: 60ch;
-}
-.imp-grid .imp-body p { margin: 0 0 12px; }
-.imp-grid .imp-body p:last-child { margin-bottom: 0; }
-.imp-grid .imp-body a {
-  color: var(--p700);
-  text-decoration: none;
-  border-bottom: 1px solid var(--p200);
-  transition: color 150ms, border-color 150ms;
-}
-.imp-grid .imp-body a:hover { color: var(--p600); border-color: var(--p500); }
-
-.imp-kv {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 6px 24px;
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--n700);
-}
-.imp-kv dt {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--n500);
-  align-self: center;
-}
-.imp-kv dd { margin: 0; }
-
-.imp-tag {
-  display: inline-block;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 10.5px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--n500);
-  background: #ffffff;
-  border: 1px solid var(--n200);
-  border-radius: 4px;
-  padding: 3px 8px;
-}
-
-/* Header */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  background: rgba(238,246,255,0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--n200);
-}
-
-/* Button */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  text-decoration: none;
-  border-radius: 8px;
-  transition: background 150ms ease-out, color 150ms ease-out;
-  cursor: pointer;
-  border: 1px solid transparent;
-}
-.btn-primary {
-  background: var(--p700);
-  color: #ffffff;
-  padding: 10px 20px;
-  font-size: 14.5px;
-}
-.btn-primary:hover { background: var(--p600); }
-.btn-primary.sm { font-size: 14px; padding: 9px 18px; }
-
-/* Footer */
-.s-foot { background: var(--n900); color: var(--n500); }
-
-@media (max-width: 720px) {
-  .imp-grid { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
-  .imp-grid h2 { margin: 0; }
-  .imp-sub { margin-bottom: 40px; }
-}
-</style>
+<link rel="icon" href="/sketchbook/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
+<link rel="stylesheet" href="/sketchbook/ink.css">
+<link rel="stylesheet" href="/sketchbook/legal.css">
+<script defer src="/sketchbook/modal.js"></script>
+<script defer src="/consent.js"></script>
+<script defer src="/sketchbook/ink.js"></script>
 </head>
 <body>
-
-<!-- ───────── NAV ───────── -->
-<header class="site-header">
-  <div class="pw" style="display:flex; align-items:center; justify-content:space-between; padding-top:14px; padding-bottom:14px;">
-    <a href="index.html" aria-label="Strapivo home" style="display:flex; align-items:center; text-decoration:none;">
-      <img src="assets/logo/strategy-primary-azure.svg" alt="Strapivo" style="height:28px; width:auto; display:block;">
-    </a>
-    <a href="index.html#access" class="btn btn-primary sm">Request early access</a>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="logo" href="/" aria-label="Strapivo home"><img src="/sketchbook/assets/strapivo.svg" alt="Strapivo" width="115" height="29"></a>
+  <nav aria-label="Main">
+    <a class="hide-s" href="/#vivo">Product</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/about">About</a>
+    <a href="https://strapivo.app">Sign in</a>
+    <button type="button" class="btn hide-s" data-modal-plan="General conversation">Start a conversation</button>
+  </nav>
 </header>
 
 <main id="main">
 
-<section class="pw" style="padding-top:80px; padding-bottom:80px;">
+<section class="wrap legal"><div class="lg-col">
 
   <span class="ey">Legal</span>
   <h1 class="imp-title">Imprint</h1>
@@ -229,22 +67,22 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
   </p>
 
   <!-- Responsible entity -->
-  <div class="imp-grid">
+  <div class="imp-grid" data-ink="rule" data-w="2">
     <h2>Company</h2>
     <div class="imp-body" data-edit="imprint.entity">
-      <p style="font-size:19px;color:var(--n800);font-weight:500;margin-bottom:8px;">Strapivo Ltd</p>
+      <p class="lg-name">Strapivo Ltd</p>
       <p>
         Georgiou Kalogeropoulou 28, Flat/Office 101<br>
         Mesa Geitonia<br>
         4007 Limassol<br>
         Cyprus
       </p>
-      <p style="font-size:14px;color:var(--n500);margin-top:8px;">A private company limited by shares, incorporated in the Republic of Cyprus under the Companies Law, Cap. 113.</p>
+      <p class="lg-note">A private company limited by shares, incorporated in the Republic of Cyprus under the Companies Law, Cap. 113.</p>
     </div>
   </div>
 
   <!-- Contact -->
-  <div class="imp-grid">
+  <div class="imp-grid" data-ink="rule" data-w="2">
     <h2>Contact</h2>
     <div class="imp-body" data-edit="imprint.contact">
       <dl class="imp-kv">
@@ -255,7 +93,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
   </div>
 
   <!-- Registration -->
-  <div class="imp-grid">
+  <div class="imp-grid" data-ink="rule" data-w="2">
     <h2>Registration</h2>
     <div class="imp-body" data-edit="imprint.registration">
       <dl class="imp-kv">
@@ -269,7 +107,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
   </div>
 
   <!-- Consumer disputes -->
-  <div class="imp-grid">
+  <div class="imp-grid" data-ink="rule" data-w="2">
     <h2>Consumer disputes</h2>
     <div class="imp-body">
       <p>We are not obliged, and are not willing, to participate in dispute resolution proceedings before a consumer arbitration board.</p>
@@ -277,7 +115,7 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
   </div>
 
   <!-- Liability -->
-  <div class="imp-grid">
+  <div class="imp-grid" data-ink="rule" data-w="2">
     <h2>Liability</h2>
     <div class="imp-body">
       <p>
@@ -289,41 +127,28 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
     </div>
   </div>
 
-  <p data-edit="imprint.updated" style="margin-top:48px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--n500);letter-spacing:0.04em;">
+  <p data-edit="imprint.updated" class="lg-updated" data-ink="rule" data-w="2">
     Last updated: May 2026
   </p>
 
+</div>
 </section>
 
 </main>
 
-<!-- ───────── FOOTER ───────── -->
-<footer class="s-foot">
-  <div class="pw" style="padding-top:64px; padding-bottom:64px;">
-    <div style="padding-bottom:40px;border-bottom:1px solid #141B24;margin-bottom:32px;">
-      <img src="assets/logo/strategy-mono-paper.svg" alt="Strapivo" style="height:26px;width:auto;display:block;margin-bottom:20px;">
-      <p style="font-size:15px;line-height:1.65;color:var(--n500);max-width:48ch;margin:0 0 6px;">
-        Strapivo is a strategic intelligence platform built in Europe.
-      </p>
-      <p style="font-size:15px;line-height:1.65;color:var(--n600);max-width:48ch;margin:0;">
-        Currently in use with selected strategy teams across Europe.
-      </p>
-    </div>
-    <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;">
-      <p style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);letter-spacing:0.06em;margin:0;">© 2026 Strapivo</p>
-      <nav style="display:flex;gap:20px;flex-wrap:wrap;" aria-label="Legal">
-        <a href="imprint.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Imprint</a>
-        <a href="privacy.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Privacy</a>
-        <a href="terms.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Terms</a>
-        <a href="/dpa" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">DPA (draft)</a>
-        <a href="#" data-cookie-settings style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n400);text-decoration:none;letter-spacing:0.06em;">Cookie settings</a>
-        <a href="/api/auth/login" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;opacity:0.3;">Admin</a>
-      </nav>
-    </div>
+<footer class="foot wrap">
+  <div class="foot-t">
+    <a href="/" aria-label="Strapivo home"><img src="/sketchbook/assets/strapivo.svg" alt="Strapivo" width="103" height="26"></a>
+    <p>Strapivo is a strategic intelligence platform built in Europe.</p>
+    <p>Currently in use with selected strategy teams across Europe.</p>
+  </div>
+  <div class="foot-b" data-ink="rule" data-w="2.2">
+    <p class="mono">© 2026 Strapivo</p>
+    <nav aria-label="Footer"><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/dpa">DPA (draft)</a><a href="#" data-cookie-settings>Cookie settings</a><a href="https://strapivo.app">Sign in</a></nav>
   </div>
 </footer>
 
-<!-- Admin CMS bootstrap — only loads for authenticated admins -->
+<!-- Admin CMS bootstrap: only loads for authenticated admins -->
 <script>
   (function () {
     function getCookie(name) {
@@ -337,9 +162,6 @@ body { background: var(--sky); color: var(--n700); margin: 0; }
     }
   })();
 </script>
-
-
-<script defer src="consent.js"></script>
 
 </body>
 </html>
