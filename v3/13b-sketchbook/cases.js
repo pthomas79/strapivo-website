@@ -1,8 +1,11 @@
 /* The example that runs through the page. Each case fills every element marked data-case="key",
    every list marked data-case-list="key" and every stance marked data-case-st="key".
-   To switch on a new industry: add its object here and turn its pill in index.html into a live one (data-pick). */
+   label is how the case is named in a sentence ("... plays out for Telecom").
+   moves holds one short example per stance for the back of the five move cards: the signal, then what the team decided.
+   To switch on a new industry: add its object here (with label and all five moves) and turn its pill in index.html into a live one (data-pick). */
 var CASES={
 generic:{
+  label:'any company',
   ambition:'By 2030, earn half of our profit from service contracts.',
   model:'Equipment sales and service contracts',
   criteria:'Grow service contracts by 15% a year',
@@ -24,11 +27,12 @@ generic:{
   st2:'Take advantage',d2:'Offer a service contract with every replacement this year.',
   q3:'Material costs are up 9%. Do we raise our prices?',
   st3:'Not yet',d3:'Wait for the next supplier quotes. We look again on 6 May.',
-  answers:{
-    'Hold':"Keep the offer as it is. Our engineers are on site within a day, and that's why clients stay.",
-    'Pivot':'Stop selling repair visits. Sell equipment that is guaranteed to run, for a monthly fee.',
-    'Take advantage':"Free usually means basic. Let's offer their clients a proper service contract this quarter.",
-    'Not yet':"One offer isn't a trend. We'll look again on 6 May, when their first results are out."},
+  moves:{
+    'Hold':{signal:'A rival drops its call-out fee.',move:'Keep ours. Clients stay because we are on site within a day.'},
+    'Adapt':{signal:'A rival offers free remote monitoring.',move:'Include remote monitoring in every new service contract from Q3.'},
+    'Pivot':{signal:'Clients ask to pay for uptime, not for repairs.',move:'Stop selling repair visits. Sell guaranteed uptime for a monthly fee.'},
+    'Take advantage':{signal:'New EU rule: old equipment must be replaced sooner.',move:'Offer a service contract with every replacement this year.'},
+    'Not yet':{signal:'Material costs are up 9%.',move:'Wait for the next supplier quotes. We look again on 6 May.'}},
   record:'Adapt. Include remote monitoring in every new service contract.',
   why:"A rival started giving it away. Without it we'd lose renewals, and we need renewals to reach our Ambition.",
   source:"The rival's own announcement, 5 April 2027",
@@ -44,6 +48,7 @@ generic:{
   ma:'Yes. Include it in every new service contract from Q3.'
 },
 telecom:{
+  label:'Telecom',
   ambition:"By 2030, become the region's most trusted enterprise connectivity partner, generating 40% of revenue from B2B fiber, private 5G, and managed services.",
   model:'Postpaid 5G mobile and B2B enterprise connectivity',
   criteria:'Protect enterprise margin, hold churn below 1.2%',
@@ -65,11 +70,12 @@ telecom:{
   st2:'Take advantage',d2:'Prepare a bid for the industrial private-5G spectrum block.',
   q3:"Does the rival's price cut change our consumer 5G prices?",
   st3:'Hold',d3:'Keep consumer 5G pricing unchanged.',
-  answers:{
-    'Hold':'Keep our fiber prices as they are. Enterprise customers stay for the service, not for the price.',
-    'Pivot':'Stop selling fiber on its own. Sell connectivity, security and support as one managed service.',
-    'Take advantage':'Deep cuts often mean thinner service. Offer their unhappy customers a better contract this quarter.',
-    'Not yet':"One price cut isn't a trend. We'll look again on 6 May, after the first renewals."},
+  moves:{
+    'Hold':{signal:'A rival cuts prices. Should consumer 5G follow?',move:'Keep consumer 5G pricing unchanged.'},
+    'Adapt':{signal:'A rival cuts mid-market B2B fiber bundles by 18%.',move:'Bundle managed security into renewals instead of matching the cut.'},
+    'Pivot':{signal:'Enterprises want one bill for connectivity and security.',move:'Stop selling fiber on its own. Sell it as one managed service.'},
+    'Take advantage':{signal:'The private-5G spectrum auction moves four months earlier.',move:'Prepare a bid for the industrial private-5G block.'},
+    'Not yet':{signal:'Satellite broadband enters the rural market.',move:'Too early to call. We look again on 6 May.'}},
   record:'Adapt. Bundle managed security into mid-market B2B renewals instead of cutting fiber price.',
   why:'A rival cut its bundles by 18%. Matching the cut would hurt our enterprise margin.',
   source:"The rival's published prices, 5 April 2027",
@@ -100,7 +106,7 @@ function fill(k){
 }
 function pick(k,quiet){
   if(k===now)return;clearTimeout(tm);
-  var say=document.getElementById('said');if(say)say.textContent=k==='telecom'?'The page now shows the Telecom example.':'The page now shows the example for any company.';
+  var say=document.getElementById('said');if(say)say.textContent=k==='generic'?'The page now shows the example for any company.':'The page now shows the '+CASES[k].label+' example.';
   if(quiet||(window.Ink&&Ink.still)){fill(k);return}
   root.classList.add('swap');tm=setTimeout(function(){fill(k);requestAnimationFrame(function(){root.classList.remove('swap')})},170);
 }

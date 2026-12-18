@@ -9,7 +9,7 @@ function layout(){
   W=b.width;H=b.height;phone=W<900;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cx.setTransform(dpr,0,0,dpr,0,0);
   X=q.left-b.left+q.width/2;Y=q.top-b.top+q.height/2;R=q.width*.437;
   /* clear paper: [left, top, right, bottom, how far the dots fade out around it] */
-  masks=[].map.call(hero.querySelectorAll('.hero-t h1,.hero-t .upd,.hero-t .sub,.hero-t .acts,.hero-t .film,.top .logo,.top nav,.n1'),function(e){
+  masks=[].map.call(hero.querySelectorAll('.hero-t h1,.hero-t .upd,.hero-t .sub,.hero-t .acts,.hero-t .chip,.top .logo,.top nav,.n1'),function(e){
     var r=e.getBoundingClientRect(),p=phone?8:16;return[r.left-b.left-p,r.top-b.top-p,r.right-b.left+p,r.bottom-b.top+p,phone?18:40]});
 }
 function open(x,y){var k=1,i,m,dx,dy,d;for(i=0;i<masks.length;i++){m=masks[i];dx=Math.max(m[0]-x,0,x-m[2]);dy=Math.max(m[1]-y,0,y-m[3]);d=Math.sqrt(dx*dx+dy*dy)/m[4];if(d<k)k=d}return Math.min(k,Math.max(0,(H-y)/70))}

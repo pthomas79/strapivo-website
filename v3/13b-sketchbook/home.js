@@ -13,16 +13,43 @@ I.stage($('#notes'),function(h,W){
   sc.show($('.n2'));
   return sc;
 });
-I.stage($('#film'),function(h,W){
-  var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:1500}),k=W/252,i;sc.t=.7;
-  sc.fill('M0 0H'+W+'V'+H+'H0Z','#fff').box(0,0,W,H,{w:2.6});
-  /* three tiny storyboard panels: dots, ring, page */
-  var d='',R=I.rng(3);for(i=0;i<26;i++){var x=(20+R()*52)*k,y=(30+R()*86)*k;d+='M'+x+' '+y+'l1.600 .5'}
-  sc.ink(d,{w:2.6,flat:1,step:1,lap:.12,dur:.04});
-  sc.loop(W/2,H/2,48*k,47*k,{w:1.8});
-  sc.ink('M'+190*k+' '+42*k+'L'+231*k+' '+41*k+'L'+232*k+' '+104*k+'L'+190*k+' '+105*k+'Z M'+198*k+' '+58*k+'l24 0M'+198*k+' '+70*k+'l26 0M'+198*k+' '+82*k+'l17 0',{w:1.7});
-  return sc;
-});
+/* ---------- the walkthrough: a small pill under the buttons, and the dialog it opens ---------- */
+var chip=$('#chip');
+if(chip){
+  /* one thin pen line round the pill */
+  I.stage(chip,function(h,W){
+    var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:1500}),r=(H-2)/2;sc.t=.7;
+    return sc.ink('M'+(r+2)+' 1H'+(W-r-1)+'a'+r+' '+r+' 0 0 1 0 '+2*r+'H'+(r+2)+'a'+r+' '+r+' 0 0 1 0 '+(-2*r),{w:1.55,wob:.62});
+  });
+  /* The dialog borrows the paper, frame, close button and backdrop of the conversation form (.md in ink.css).
+     The video's address is VIDEO_URL, read from data-video on the pill in index.html. Empty means "coming soon". */
+  var VIDEO_URL=(chip.dataset.video||'').trim(),isFile=/\.(mp4|webm|ogv|mov)(\?|#|$)/i.test(VIDEO_URL);
+  var vd=document.createElement('dialog');vd.className='md vid';vd.id='watch';vd.setAttribute('aria-labelledby','vid-h');
+  vd.innerHTML='<div class="md-sheet" data-ink="box shade" data-w="2.6">'
+   +'<button type="button" class="md-x" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5.4L19 18.8M18.6 5L5.3 19"/></svg></button>'
+   +'<h3 id="vid-h">Strapivo in two minutes</h3>'
+   +'<div class="vid-f"></div>'
+   +'<p class="vid-n"></p></div>';
+  document.body.appendChild(vd);
+  var vf=vd.querySelector('.vid-f'),vn=vd.querySelector('.vid-n');
+  function vfill(){
+    var m;vf.textContent='';
+    if(!VIDEO_URL){vf.innerHTML='<div class="vid-soon"><span class="play" aria-hidden="true"></span><p class="hand az">Explainer video coming soon</p></div>';vn.textContent='A two-minute walkthrough of one week with Strapivo.';return}
+    if(isFile){m=document.createElement('video');m.controls=true;m.autoplay=true;m.playsInline=true}
+    else{m=document.createElement('iframe');m.allow='autoplay; fullscreen; picture-in-picture';m.allowFullscreen=true;m.title='Strapivo walkthrough video'}
+    m.src=VIDEO_URL;vf.appendChild(m);vn.textContent='';vn.hidden=true;
+  }
+  function vshut(){vf.textContent='';document.documentElement.classList.remove('md-open');chip.focus()}
+  function vclose(){if(vd.close)vd.close();else{vd.removeAttribute('open');vshut()}}
+  chip.addEventListener('click',function(){
+    vfill();if(vd.showModal){if(!vd.open)vd.showModal()}else vd.setAttribute('open','');
+    document.documentElement.classList.add('md-open');I.refresh();
+    setTimeout(function(){vd.querySelector('.md-x').focus()},60);
+  });
+  /* Escape closes a dialog by itself; so does a click on the backdrop or the cross. Closing empties the frame, which stops the video. */
+  vd.addEventListener('close',vshut);
+  vd.addEventListener('click',function(e){if(e.target===vd||e.target.closest('.md-x'))vclose()});
+}
 
 /* ---------- the annual plan on a flipchart, crossed out ---------- */
 I.stage($('#easel'),function(h,W){
@@ -208,7 +235,6 @@ I.stage($('#ag'),function(h,W){
 },{fit:true});
 
 /* ---------- five moves: one small route map per stance ---------- */
-var PAD={Hold:'#EBC400',Adapt:'#006FD1',Pivot:'#D2452F','Take advantage':'#1E9E5A','Not yet':'#8A8A8A'};
 var MOVES=[
  {st:'Hold',big:'Keep going.',small:'Change nothing.',d:'M112 226L112 66',head:[112,62,-90],sig:[158,136]},
  {st:'Adapt',big:'Same goal.',small:'New route.',d:'M112 226L112 186C112 162 70 162 70 134C70 106 112 108 112 88L112 66',head:[112,62,-90],sig:[112,134]},
@@ -236,35 +262,60 @@ function route(h){
   if(m.st==='Not yet')sc.text(138,152,'?',{s:34});
   return sc;
 }
-$$('.moves').forEach(function(ol){
-  MOVES.forEach(function(m,i){
-    var li=document.createElement('li');li.className='mv';li.dataset.st=m.st;li.dataset.ink='sheet shade';li.style.setProperty('--i',i);
-    li.innerHTML='<div class="scene mv-s" data-i="'+i+'" aria-hidden="true"></div><h3></h3><p class="mv-b"></p><p class="mv-m"></p>';
-    li.children[1].textContent=m.st;li.children[2].textContent=m.big;li.children[3].textContent=m.small;ol.appendChild(li);
-    I.stage(li.firstChild,route);
-  });
-  if(I.still){ol.classList.add('on');return}
-  /* draw the routes in when the row comes into view; pause the pulse when it leaves */
-  new IntersectionObserver(function(es){var x=es[es.length-1];if(x.isIntersecting)ol.classList.add('on');ol.classList.toggle('rest',!x.isIntersecting)},{threshold:.18}).observe(ol);
+/* each move is a card that turns over: the route map on the front, one example decision from the chosen case on the back */
+var FLIP='<svg class="mv-fl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12C4 7 8 4 12.500 4C16 4 18.600 5.800 20 8.500M20 3.500V8.500H15M20 12C20 17 16 20 11.500 20C8 20 5.400 18.200 4 15.500M4 20.500V15.500H9"/></svg>';
+var ol=$('#moves'),cards=[];
+function sayMove(q){var c=CASE.data(),x=c.moves[q.st],say=$('#said');if(say)say.textContent=q.st+', example for '+c.label+'. '+x.signal+' '+x.move}
+MOVES.forEach(function(m,i){
+  var li=document.createElement('li');li.className='mv';li.dataset.st=m.st;li.style.setProperty('--i',i);
+  li.innerHTML='<button type="button" class="mv-c" aria-pressed="false" aria-describedby="mv-tip"><span class="mv-in">'+
+    '<span class="mv-f" data-ink="sheet shade">'+FLIP+'<span class="scene mv-s" data-i="'+i+'" aria-hidden="true"></span><span class="mv-h"></span><span class="mv-b"></span><span class="mv-m"></span></span>'+
+    '<span class="mv-k" data-ink="sheet shade" aria-hidden="true">'+FLIP+'<span class="mv-h"></span><span class="mv-w mono"></span><span class="mv-sg"></span><span class="mv-d"></span></span>'+
+    '</span></button>';
+  var b=li.firstChild,f=li.querySelector('.mv-f'),k=li.querySelector('.mv-k'),q={st:m.st,w:k.querySelector('.mv-w'),sg:k.querySelector('.mv-sg'),d:k.querySelector('.mv-d')};
+  f.querySelector('.mv-h').textContent=k.querySelector('.mv-h').textContent=m.st;f.querySelector('.mv-b').textContent=m.big;f.querySelector('.mv-m').textContent=m.small;
+  /* every card opens and closes on its own, so two can sit open side by side */
+  b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);f.setAttribute('aria-hidden',on);k.setAttribute('aria-hidden',!on);if(on)sayMove(q)});
+  cards.push(q);ol.appendChild(li);
+  I.stage(li.querySelector('.mv-s'),route);
 });
-/* preview B: sixty years of strategy books, poured through a funnel */
+/* the backs, and the line above the cards, follow the company picked at the top of the page */
+function fillMoves(){
+  var c=CASE.data();$('#mv-for').textContent=c.label;
+  cards.forEach(function(q){var x=c.moves[q.st];q.w.textContent=c.label;q.sg.textContent=CASE.keep(x.signal);q.d.textContent=CASE.keep(x.move)});
+}
+fillMoves();
+if(I.still)ol.classList.add('on');
+/* draw the routes in when the row comes into view; pause the pulse when it leaves */
+else new IntersectionObserver(function(es){var x=es[es.length-1];if(x.isIntersecting)ol.classList.add('on');ol.classList.toggle('rest',!x.isIntersecting)},{threshold:.18}).observe(ol);
+/* sixty years of strategy books, poured through a funnel */
 var SHELF=[['SWOT',1965,58,190],['Growth-Share Matrix',1970,64,226],['Scenario Planning',1973,56,206],['Five Forces',1979,70,236],['Value Chain',1985,54,200],['Core Competence',1990,62,228],['Balanced Scorecard',1992,66,214],['Disruption',1997,52,196],['Three Horizons',1999,58,222],['Blue Ocean',2005,68,238],['Business Model Canvas',2010,72,230],['Lean Startup',2011,54,200],['Platform Strategy',2016,60,216]];
-if($('#shelf'))I.stage($('#shelf'),function(h,W){
+var shelf=$('#shelf'),pouring=!!shelf&&!I.still,ptick=0;
+/* as the page scrolls past, the books ease a little inward and down, toward the funnel's throat.
+   They sit on a layer of their own, so this is one transform and nothing is redrawn. Off for reduced motion. */
+function pour(){
+  ptick=0;var bk=shelf.querySelector('svg.bks');if(!bk)return;
+  var r=shelf.getBoundingClientRect(),vh=innerHeight,p=Math.max(0,Math.min(1,(vh*.78-r.top)/(vh*.36+r.height)));p=p*p*(3-2*p);
+  bk.style.transform='translate3d(0,'+(p*7).toFixed(2)+'px,0) scale('+(1-p*(+bk.dataset.k)).toFixed(4)+')';
+}
+if(shelf)I.stage(shelf,function(h,W){
+  var old=h.querySelector('svg.bks');if(old)h.removeChild(old);
   if(!W){return new I.Scene(I.fresh(h,10,10))}
   var two=W<760,rows=two?[SHELF.slice(0,7),SHELF.slice(7)]:[SHELF],gap=3,k=1,rh=250,top=two?8:34;
   rows.forEach(function(r){var w=r.reduce(function(a,b){return a+b[2]+gap},-gap);k=Math.min(k,(W-(two?16:40))/w)});
   var H=top+rows.length*(rh*k+16)+(two?122:138);h.style.height=H+'px';
-  var s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:2600}),fs=Math.max(13,Math.min(20,20*k*1.12)),base=top,x0=W,x1=0;
+  var s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:2600}),bk=I.el('svg',{'class':'ink bks','aria-hidden':'true',viewBox:'0 0 '+W+' '+H},h),fs=Math.max(13,Math.min(20,20*k*1.12)),base=top,x0=W,x1=0;
+  /* the books and their shelf are drawn on the bk layer; the notes and the funnel stay put underneath */
   rows.forEach(function(r,ri){
     var w=r.reduce(function(a,b){return a+(b[2]+gap)*k},-gap*k),x=(W-w)/2;base+=rh*k+(ri?16:0);x0=Math.min(x0,x);x1=Math.max(x1,x+w);
     r.forEach(function(b,i){var bw=b[2]*k,bh=b[3]*k,y=base-bh,tint=(i+ri*3)%4===1;
-      sc.fill('M'+x.toFixed(1)+' '+y.toFixed(1)+'h'+bw.toFixed(1)+'v'+bh.toFixed(1)+'h'+(-bw).toFixed(1)+'Z',tint?'#DCEBFA':'#fff',{dur:.08});
-      sc.box(x,y,bw,bh,{w:2.2,k:1.5,lap:.12,dur:.1});
-      sc.ink('M'+(x+2)+' '+(y+12*k)+'L'+(x+bw-2)+' '+(y+12*k-.6)+'M'+(x+2)+' '+(base-30*k)+'L'+(x+bw-2)+' '+(base-30*k-.5),{w:1.5,lap:.1,dur:.07,o:.8});
-      sc.text(x+bw/2+fs*.3,base-38*k,b[0],{r:-90,s:fs,dur:.1,lap:.2});
-      var t=I.el('text',{x:(x+bw/2).toFixed(1),y:(base-11*k).toFixed(1),'text-anchor':'middle','class':'wr yr',fill:'#6B747D'},s);t.textContent=b[1];sc.show(t,{dur:.05,lap:.3});
+      sc.fill('M'+x.toFixed(1)+' '+y.toFixed(1)+'h'+bw.toFixed(1)+'v'+bh.toFixed(1)+'h'+(-bw).toFixed(1)+'Z',tint?'#DCEBFA':'#fff',{dur:.08,in:bk});
+      sc.box(x,y,bw,bh,{w:2.2,k:1.5,lap:.12,dur:.1,in:bk});
+      sc.ink('M'+(x+2)+' '+(y+12*k)+'L'+(x+bw-2)+' '+(y+12*k-.6)+'M'+(x+2)+' '+(base-30*k)+'L'+(x+bw-2)+' '+(base-30*k-.5),{w:1.5,lap:.1,dur:.07,o:.8,in:bk});
+      sc.text(x+bw/2+fs*.3,base-38*k,b[0],{r:-90,s:fs,dur:.1,lap:.2});bk.appendChild(s.lastChild);
+      var t=I.el('text',{x:(x+bw/2).toFixed(1),y:(base-11*k).toFixed(1),'text-anchor':'middle','class':'wr yr',fill:'#6B747D'},bk);t.textContent=b[1];sc.show(t,{dur:.05,lap:.3});
       x+=bw+gap*k});
-    sc.ink('M'+((W-w)/2-16)+' '+(base+2)+'L'+((W+w)/2+16)+' '+(base+1),{w:3.4,lap:.3});
+    sc.ink('M'+((W-w)/2-16)+' '+(base+2)+'L'+((W+w)/2+16)+' '+(base+1),{w:3.4,lap:.3,in:bk});
   });
   if(!two){sc.text(x0-6,22,'60 years of strategy models',{s:27,c:AZ,a:'start'});sc.text(x1+6,22,'built for the annual offsite',{s:27,c:AZ,a:'end'})}
   /* the funnel */
@@ -274,51 +325,13 @@ if($('#shelf'))I.stage($('#shelf'),function(h,W){
   sc.hatch([[m-fw*.62,y+6],[m+fw*.62,y+6],[m+20,y+fh*.78],[m-20,y+fh*.78]],{g:8,w:1.3,o:.55,c:AZ,lap:.05});
   sc.arrow('M'+m+' '+(y+fh+22)+'L'+(m+1)+' '+(H-8),{w:3,h:13,c:AZ});
   sc.text(m+26,y+fh+34,'distilled',{s:30,c:AZ});
+  bk.style.transformOrigin=m.toFixed(1)+'px '+(y+fh).toFixed(1)+'px';bk.dataset.k=two?.045:.07;if(pouring)pour();
   return sc;
 },{fit:true});
-/* the two previews share one place on the page */
-(function(){
-  var bs=$$('.ab button'),ps=$$('[data-ab-panel]');
-  bs.forEach(function(b){b.addEventListener('click',function(){
-    if(b.getAttribute('aria-pressed')==='true')return;
-    bs.forEach(function(q){q.setAttribute('aria-pressed',q===b)});
-    ps.forEach(function(p){var on=p.dataset.abPanel===b.dataset.ab,ol=p.querySelector('.moves');p.hidden=!on;if(!I.still)ol.classList.remove('on')});
-    I.refresh();
-    if(!I.still)requestAnimationFrame(function(){requestAnimationFrame(function(){ps.forEach(function(p){if(!p.hidden){p.querySelector('.moves').classList.add('on');p.querySelector('.moves').classList.remove('rest')}})})});
-  })});
-})();
-
-/* ---------- five rubber stamps, one colour each ---------- */
-var btns=$$('#stamps button'),imp=$('#imp'),ans=$('#ans'),refn=$('#refn');
-function thunk(e){if(I.still)return;var p=e.parentNode;e.classList.remove('hit');p.classList.remove('hit');void e.offsetWidth;e.classList.add('hit');p.classList.add('hit')}
-btns.forEach(function(b,i){
-  I.stage(b,function(h){
-    var s=I.fresh(h,170,170),sc=new I.Scene(s,{speed:1300}),c=PAD[h.dataset.st];sc.t=i*.14;
-    sc.fill('M57 34C55 10 115 8 114 34C113 50 101 54 100 62C99 76 104 88 108 98L143 100L156 130L156 154L14 155L14 131L28 101L62 99C67 86 71 74 70 62C69 54 58 50 57 34Z','#fff');
-    sc.fill('M14 131L156 130L156 154L14 155Z',c,{o:.92});
-    sc.ink('M57 34C54 8 117 7 114 34C112 50 101 52 100 62C99 76 104 88 109 98M57 34C58 50 69 52 70 62C71 74 67 86 61 99',{w:2.7});
-    sc.ink('M70 62C80 67 91 67 100 62M61 99C76 106 95 106 109 98',{w:2});
-    sc.hatch([[94,14],[112,24],[112,40],[98,56],[98,76],[106,97],[92,101],[89,70],[90,50]],{g:5.5,w:1.3,a:-30,lap:.07});
-    sc.ink('M28 101L60 100M110 99L143 100M28 101L13 131M143 100L157 130M11 131L159 130M14 129L14 157M156 128L156 157M11 155L159 154',{w:2.7,lap:.35});
-    sc.hatch([[112,103],[141,103],[153,128],[122,128]],{g:6.5,w:1.2,a:-30,lap:.07});
-    sc.ink('M15 161L155 160',{w:6,flat:1,c:c});
-    return sc;
-  });
-  b.addEventListener('click',function(){choose(b.dataset.st);thunk(imp)});
-});
-function choose(st){
-  var c=CASE.data(),own=st===c.st1;
-  btns.forEach(function(q){q.setAttribute('aria-pressed',q.dataset.st===st)});
-  imp.textContent=st;imp.dataset.st=st;ans.textContent=CASE.keep(own?c.d1:c.answers[st]);refn.textContent=own?'Thursday 8 April 2027':'Your call. This team chose '+c.st1+'.';
-}
-I.stage($('#tryit'),function(h,W){var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s),p=h.querySelector('p'),x=p.offsetLeft,y=p.offsetTop;sc.t=.9;
-  return sc.arrow('M'+(x-8)+' '+(y+16)+'C'+(x-34)+' '+(y+16)+' '+(x-48)+' '+(y+30)+' '+(x-50)+' '+(H-6),{w:2.6,h:12,c:AZ})});
-/* the three decisions are stamped one after the other when they come into view */
-(function(){
-  var im=$$('.dcard .imp');if(I.still)return;
-  im.forEach(function(e){e.classList.add('wait')});
-  var ob=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;ob.unobserve(x.target);var i=im.indexOf(x.target),d=innerWidth>=900?i*300:120;setTimeout(function(){x.target.classList.remove('wait');thunk(x.target)},500+d)})},{threshold:.9});
-  im.forEach(function(e){ob.observe(e)});
+if(pouring)(function(){
+  var near=false;function ask(){if(near&&!ptick)ptick=requestAnimationFrame(pour)}
+  new IntersectionObserver(function(es){near=es[es.length-1].isIntersecting;ask()},{rootMargin:'160px 0px'}).observe(shelf);
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
 })();
 
 /* ---------- tools and agents ask Vivo through MCP ---------- */
@@ -339,16 +352,6 @@ if($('#hub'))I.stage($('#hub'),function(h,W){
   if(d)sc.ink(d,{w:2.4,c:AZ,dur:.06,lap:.6,step:2,wob:0});
   return sc;
 },{fit:true});
-
-/* ---------- a padlock for the memory ---------- */
-I.stage($('#lock'),function(h){
-  var s=I.fresh(h,100,112),sc=new I.Scene(s,{speed:700});sc.t=.5;
-  sc.ink('M27 52C25 34 26 8 50 8C74 8 76 34 74 52',{w:4}).ink('M37 52C36 36 38 19 50 19C63 19 64 36 63 52',{w:2});
-  sc.fill('M13 51L88 50L89 104L12 105Z','#fff').box(13,51,75,54,{w:3,k:3});
-  sc.fill('M50 70a6.500 6.500 0 1 1 .1 0M47 74h7l3 16h-13Z',AZ).ink('M44 71C43 62 57 62 57 71C57 75 54 76 54 78L57 91L44 91L47 78C47 76 44 75 44 71',{w:1.8,c:AZ});
-  sc.hatch([[68,54],[86,54],[87,102],[74,102]],{g:6,w:1.2,o:.7,lap:.07});
-  return sc;
-});
 
 /* ---------- Vivo suggests, the team signs off, it goes on the record ---------- */
 I.stage($('#flow'),function(h,W){
@@ -395,6 +398,6 @@ I.stage($('#book'),function(h,W){
   return sc;
 });
 
-/* ---------- a new case: put the first decision back, then redraw what follows the text ---------- */
-CASE.onfill(function(){choose(CASE.data().st1);I.refresh()});
+/* ---------- a new case: rewrite the backs of the move cards, then redraw what follows the text ---------- */
+CASE.onfill(function(){fillMoves();I.refresh()});
 });

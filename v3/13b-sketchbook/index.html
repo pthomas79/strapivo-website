@@ -40,10 +40,9 @@
         <button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button>
         <a class="btn line" data-ink="box" data-w="2" href="/v3/13b-sketchbook/pricing">See pricing</a>
       </div>
-      <div class="film">
-        <div class="frame scene" id="film"><button type="button" disabled aria-label="Play the explainer video, coming soon"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7.5 4.6c0-.9.9-1.4 1.7-.9l10.6 6.5c.8.5.8 1.6 0 2.1L9.200 19.800c-.8.5-1.7 0-1.7-.9z" fill="#fff"/></svg></button></div>
-        <p><b>See how it works</b>Explainer coming soon</p>
-      </div>
+      <!-- The walkthrough video. Put its address in data-video: an .mp4 or .webm file, or an embed link from a video host.
+           While data-video is empty, the dialog shows a "coming soon" frame. -->
+      <button type="button" class="chip scene" id="chip" data-video="" aria-haspopup="dialog"><span class="play" aria-hidden="true"></span>Watch 2-min walkthrough</button>
     </div>
     <div class="hero-r">
       <div class="hring" data-vivo data-draw></div>
@@ -223,74 +222,27 @@
 </section>
 
 <section class="sec wrap dec" id="stances">
-  <p class="ab" role="group" aria-label="Preview two versions of this section"><span>Preview:</span><button type="button" data-ab="a" aria-pressed="true">A · Five Moves</button><span aria-hidden="true">|</span><button type="button" data-ab="b" aria-pressed="false">B · 13 Books + Five Moves</button></p>
-  <div class="mv-p" data-ab-panel="a">
-    <div class="mid">
-      <h2>Every signal gets one of <span class="u">five moves.</span></h2>
-      <p class="sub">Sixty years of strategy models, distilled. Your team picks the move every week, not once a year.</p>
-    </div>
-    <ol class="moves" aria-label="The five moves"></ol>
+  <div class="mid">
+    <h2>Sixty years of strategy models, boiled down to <span class="u">five moves.</span></h2>
+    <p class="sub">Every signal gets one of them. Your team decides every week, not once a year at the offsite.</p>
   </div>
-  <div class="mv-p" data-ab-panel="b" hidden>
-    <div class="mid">
-      <h2>Sixty years of strategy models, boiled down to <span class="u">five moves.</span></h2>
-      <p class="sub">Every signal gets one of them. Your team decides every week, not once a year at the offsite.</p>
-    </div>
-    <div class="scene shelf" id="shelf" role="img" aria-label="A shelf of thirteen strategy books, from SWOT in 1965 to Platform Strategy in 2016, poured through a funnel and distilled into five moves."></div>
-    <ol class="moves" aria-label="The five moves"></ol>
-  </div>
+  <div class="scene shelf" id="shelf" role="img" aria-label="A shelf of thirteen strategy books, from SWOT in 1965 to Platform Strategy in 2016, poured through a funnel and distilled into five moves."></div>
+  <p class="mv-tip" id="mv-tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9C6 5 10 3.500 14 4.500C18 5.500 20.500 9 20 13M20 13L16.500 10.500M20 13L22 9M20 15C18 19 14 20.500 10 19.500C6 18.500 3.500 15 4 11M4 11L7.500 13.500M4 11L2 15"/></svg><span>Click any move to see how it plays out for <b id="mv-for">any company</b></span></p>
+  <ol class="moves" id="moves" aria-label="The five moves. Each card flips to show an example decision."></ol>
   <p class="hand az mv-n">one move per signal, picked every week</p>
-  <p class="sub try-s">One hour, one board, one move per signal. Try it on this week's first signal.</p>
-  <div class="stamps" id="stamps" role="group" aria-label="Pick a move for the first signal">
-    <button type="button" data-st="Hold" aria-pressed="false"><span>Hold</span></button>
-    <button type="button" data-st="Adapt" aria-pressed="true"><span>Adapt</span></button>
-    <button type="button" data-st="Pivot" aria-pressed="false"><span>Pivot</span></button>
-    <button type="button" data-st="Take advantage" aria-pressed="false"><span>Take advantage</span></button>
-    <button type="button" data-st="Not yet" aria-pressed="false"><span>Not yet</span></button>
-  </div>
-  <div class="scene tryit" id="tryit"><p class="hand az">go on, try a stamp</p></div>
-  <div class="dcards" id="dcards">
-    <article class="dcard" data-ink="sheet shade" aria-live="polite">
-      <p class="mono ref"><b>SDS-2027-014</b><span id="refn">Thursday 8 April 2027</span></p>
-      <p class="q"><i class="dot"></i><span data-case="q1">Rival offers free remote monitoring with every contract</span></p>
-      <p class="press"><span class="imp" id="imp" data-st="Adapt" data-case-st="st1">Adapt</span></p>
-      <p class="ans" id="ans" data-case="d1">Include remote monitoring in every new service contract from Q3.</p>
-    </article>
-    <article class="dcard" data-ink="sheet shade">
-      <p class="mono ref"><b>SDS-2027-015</b><span>Thursday 8 April 2027</span></p>
-      <p class="q"><span data-case="q2">New EU rule: old equipment must be replaced sooner</span></p>
-      <p class="press"><span class="imp" data-st="Take advantage" data-case-st="st2">Take advantage</span></p>
-      <p class="ans" data-case="d2">Offer a service contract with every replacement this year.</p>
-    </article>
-    <article class="dcard" data-ink="sheet shade">
-      <p class="mono ref"><b>SDS-2027-016</b><span>Thursday 8 April 2027</span></p>
-      <p class="q"><span data-case="q3">Material costs are up 9%. Do we raise our prices?</span></p>
-      <p class="press"><span class="imp" data-st="Not yet" data-case-st="st3">Not yet</span></p>
-      <p class="ans" data-case="d3">Wait for the next supplier quotes. We look again on 6 May.</p>
-    </article>
-  </div>
 </section>
 
-<section class="sec wrap mem">
-  <div class="stack" id="stack">
-    <div class="pg p4" data-ink="sheet"><p class="mono"><b>SDS-2027-011</b><span class="tag" data-st="Take advantage">Take advantage</span><span>4 March</span></p></div>
-    <div class="pg p3" data-ink="sheet"><p class="mono"><b>SDS-2027-012</b><span class="tag" data-st="Hold">Hold</span><span>18 March</span></p></div>
-    <div class="pg p2" data-ink="sheet"><p class="mono"><b>SDS-2027-013</b><span class="tag" data-st="Not yet">Not yet</span><span>1 April</span></p></div>
-    <div class="pg p1" data-ink="sheet shade">
-      <p class="mono"><b>SDS-2027-014</b><span class="tag" data-st="Adapt" data-case-st="st1">Adapt</span><span>8 April</span></p>
-      <p class="say" data-case="record">Adapt. Include remote monitoring in every new service contract.</p>
-      <dl>
-        <dt>Why</dt><dd data-case="why">A rival started giving it away. Without it we'd lose renewals, and we need renewals to reach our Ambition.</dd>
-        <dt>Source</dt><dd data-case="source">The rival's own announcement, 5 April 2027</dd>
-        <dt>Approved by</dt><dd data-case="who">Owner (CEO) and Members (Finance, Service)</dd>
-      </dl>
+<section class="memo" id="memory">
+  <div class="wrap memo-in">
+    <div class="mid">
+      <h2>Your strategic memory, <span class="u">locked in.</span></h2>
+      <p class="sub">Your approved strategy and every decision are kept in one governed record, with who approved what.</p>
     </div>
-  </div>
-  <div class="mem-t">
-    <div class="scene lock" id="lock" aria-hidden="true"></div>
-    <h2>Your strategic memory, <span class="u">locked in.</span></h2>
-    <p class="sub">Your approved strategy and every decision are kept in one governed record, with who approved what.</p>
-    <div class="ask"><div class="aring" data-vivo="small"></div><p>Vivo informs. People decide.</p></div>
+    <ol class="pil">
+      <li><span class="mono">01</span><h3>Human in the loop</h3><p>Vivo informs, people decide.</p></li>
+      <li><span class="mono">02</span><h3>New weekly rituals</h3><p>Sitting down together every week turns strategy from an annual slide deck into a living habit.</p></li>
+      <li><span class="mono">03</span><h3>Institutional enterprise memory</h3><p>Every decision, its reasoning, and the evidence behind it stay locked in one governed record that outlasts any single person.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -365,7 +317,7 @@
     <li><img src="/v3/13b-sketchbook/assets/team/michael.png" alt="Ink portrait of Michael N. Wilkens" width="700" height="700" loading="lazy"><b>Michael N. Wilkens</b><span>Co-founder &amp; CCO</span><p>Board chair and adviser to global enterprises. Twenty years advising Bayer, Lego, Microsoft, and UK Strategic Command; author of the Resilience Lens.</p></li>
     <li><img src="/v3/13b-sketchbook/assets/team/paul.png" alt="Ink portrait of Paul Cubbon" width="700" height="700" loading="lazy"><b>Paul Cubbon</b><span>Co-founder &amp; Advisor</span><p>Award-winning professor of innovation and marketing at UBC Sauder. First site lead and Academic Director of CDL-Vancouver, after ten years in global innovation at Unilever.</p></li>
   </ul>
-  <p class="rv">Portraits drawn with <a href="https://rapidvisual.ai" rel="noopener">Rapid Visual</a>.</p>
+  <p class="rv">The same founding team behind <a href="https://rapidvisual.ai" target="_blank" rel="noopener">Rapid Visual</a> (started in 2024), now evolved into Strapivo.</p>
   <p class="mid"><a class="go" data-ink="under" href="/v3/13b-sketchbook/about">Meet the team</a></p>
 </section>
 
@@ -383,10 +335,16 @@
   </div>
 </section>
 
-<section class="sec wrap end">
-  <h2>What should your team decide <span class="u">next Thursday?</span></h2>
-  <p class="sub">Bring us one real question, and we'll show you how your team would work through it in Strapivo. There's no checkout, just a conversation.</p>
-  <div class="orb"><div data-vivo data-draw></div><button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button></div>
+<section class="sec wrap end demo" id="demo">
+  <p class="tag"><i aria-hidden="true"></i>Simulated demo built on your public data</p>
+  <h2>Want to see Strapivo run on <span class="u">your own company's public data?</span></h2>
+  <p class="sub">Tell us your company name. Before we even meet, we will run a simulated demo using public data on your company so your team can see real signals and moves on day one. No checkout, just a conversation.</p>
+  <div class="orb"><div data-vivo data-draw></div>
+    <div class="orb-a">
+      <button type="button" class="btn" data-modal-plan="General conversation">See a demo with your public data</button>
+      <a class="btn line" data-ink="box" data-w="2" href="/v3/13b-sketchbook/pricing">See pricing</a>
+    </div>
+  </div>
 </section>
 
 <footer class="foot wrap">
