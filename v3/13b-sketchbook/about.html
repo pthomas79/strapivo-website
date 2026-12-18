@@ -9,6 +9,8 @@
 <link rel="icon" href="/v3/13b-sketchbook/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/v3/13b-sketchbook/ink.css">
 <link rel="stylesheet" href="/v3/13b-sketchbook/about.css">
+<script defer src="/v3/13b-sketchbook/modal.js"></script>
+<script defer src="/consent.js"></script>
 <script defer src="/v3/13b-sketchbook/ink.js"></script>
 <script defer src="/v3/13b-sketchbook/about.js"></script>
 </head>
@@ -21,7 +23,7 @@
     <a href="/v3/13b-sketchbook/pricing">Pricing</a>
     <a href="/v3/13b-sketchbook/about" aria-current="page">About</a>
     <a href="https://strapivo.app">Sign in</a>
-    <a class="btn hide-s" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation</a>
+    <button type="button" class="btn hide-s" data-modal-plan="General conversation">Start a conversation</button>
   </nav>
 </header>
 <main id="main">
@@ -34,33 +36,40 @@
 </section>
 
 <section class="sec wrap founders">
-  <h2>Four founders, at the table with you.</h2>
+  <h2>Four founders, at the table <span class="u">with you.</span></h2>
   <div class="scene table">
     <article class="pers"><img src="/v3/13b-sketchbook/assets/team/paris.png" alt="Ink portrait of Paris Thomas" width="700" height="700">
-      <div class="card" data-ink="box"><h3>Paris Thomas</h3><p>CEO, Co-founder</p></div>
-      <ul class="bio"><li>On the faculty at London Business School and IMD.</li><li>Spent thirteen years as Executive Advisor to Strategyzer.</li><li>Contributed to the book Value Proposition Design.</li><li>Serial entrepreneur.</li></ul></article>
+      <div class="card" data-ink="box"><h3>Paris Thomas</h3><p>Founder &amp; CEO</p></div>
+      <p class="bio"><i>Strategy educator and executive advisor.</i> Thirteen years as Executive Advisor to Strategyzer and contributor to <i>Value Proposition Design</i>. Advises leadership teams at Nestlé, Roche, Microsoft, and Audi, and lectures at London Business School and IMD. Co-author of <i>How to Know Which Idea to Pursue</i>.</p></article>
     <article class="pers"><img src="/v3/13b-sketchbook/assets/team/mathias.png" alt="Ink portrait of Mathias Maisberger" width="700" height="700">
-      <div class="card" data-ink="box"><h3>Mathias Maisberger</h3><p>CTO, Co-founder</p></div>
-      <ul class="bio"><li>Built Strategyzer, the world's most&NoBreak;-&NoBreak;used strategic innovation toolkit.</li><li>Comes from SAP solutions architecture and rapid product engineering.</li></ul></article>
+      <div class="card" data-ink="box"><h3>Mathias Maisberger</h3><p>Co-founder &amp; CTO</p></div>
+      <p class="bio"><i>Enterprise platform architect and product engineer.</i> Eight years as Senior Product Engineer on the Strategyzer platform, with a background in SAP solutions architecture and enterprise product engineering. Helped build this category's technical backbone once, and is building the next generation with AI.</p></article>
     <article class="pers"><img src="/v3/13b-sketchbook/assets/team/michael.png" alt="Ink portrait of Michael N. Wilkens" width="700" height="700">
-      <div class="card" data-ink="box"><h3>Michael N. Wilkens</h3><p>CCO, Co-founder</p></div>
-      <ul class="bio"><li>Has spent 20 years advising and chairing boards, for companies such as Bayer, Lego and Microsoft.</li><li>Wrote the Resilience lens in Strapivo.</li></ul></article>
+      <div class="card" data-ink="box"><h3>Michael N. Wilkens</h3><p>Co-founder &amp; CCO</p></div>
+      <p class="bio"><i>Board chair and adviser to global enterprises.</i> Twenty years advising Bayer, Lego, Microsoft, and UK Strategic Command. Sits on thirteen boards and chairs seven. Author of <i>Resilience as a Strategy</i>, which became the Resilience lens in Strapivo, and lead of Strapivo's commercial strategy.</p></article>
     <article class="pers"><img src="/v3/13b-sketchbook/assets/team/paul.png" alt="Ink portrait of Paul Cubbon" width="700" height="700">
-      <div class="card" data-ink="box"><h3>Paul Cubbon</h3><p>Co-founder</p></div>
-      <ul class="bio"><li>On the innovation strategy faculty at UBC Sauder School of Business.</li><li>Has taught strategy to MBA and executive groups for decades.</li></ul></article>
+      <div class="card" data-ink="box"><h3>Paul Cubbon</h3><p>Co-founder &amp; Advisor</p></div>
+      <p class="bio"><i>Award-winning professor of innovation and marketing.</i> Educator at the UBC Sauder School of Business, where he served as Assistant Dean of Innovation, and first site lead and Academic Director of Creative Destruction Lab Vancouver (CDL-Vancouver), after ten years in global innovation at Unilever. Advises Strapivo on strategic design and product direction.</p></article>
   </div>
 </section>
 
 <section class="sec wrap end">
-  <h2>Which call is hard for you right now?</h2>
+  <h2>Which call is hard for you <span class="u">right now?</span></h2>
   <p class="sub">Tell us about it. We'll talk it through and show you how your team would handle it in Strapivo.</p>
-  <div class="ering"><div data-vivo data-draw></div><a class="btn" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation</a></div>
+  <div class="orb"><div data-vivo data-draw></div><button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button></div>
 </section>
 </main>
 
 <footer class="foot wrap">
-  <a href="/v3/13b-sketchbook" aria-label="Strapivo home"><img src="/v3/13b-sketchbook/assets/strapivo.svg" alt="Strapivo" width="95" height="24"></a><span class="sp"></span>
-  <a href="/v3/13b-sketchbook/pricing">Pricing</a><a href="/v3/13b-sketchbook/about">About</a><a href="https://strapivo.app">Sign in</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/v3">All versions</a>
+  <div class="foot-t">
+    <a href="/v3/13b-sketchbook" aria-label="Strapivo home"><img src="/v3/13b-sketchbook/assets/strapivo.svg" alt="Strapivo" width="103" height="26"></a>
+    <p>Strapivo is a strategic intelligence platform built in Europe.</p>
+    <p>Currently in use with selected strategy teams across Europe.</p>
+  </div>
+  <div class="foot-b" data-ink="rule" data-w="2.2">
+    <p class="mono">© 2026 Strapivo</p>
+    <nav aria-label="Footer"><a href="/v3/13b-sketchbook/pricing">Pricing</a><a href="/v3/13b-sketchbook/about">About</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/dpa">DPA (draft)</a><a href="#" data-cookie-settings>Cookie settings</a><a href="https://strapivo.app">Sign in</a><a href="/v3">All versions</a></nav>
+  </div>
 </footer>
 </body>
 </html>

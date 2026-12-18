@@ -99,11 +99,22 @@ function deco(e){
   });
   return sc;
 }
-var live=[],io;
+/* one pen line under the key words of a heading: <span class="u">. One stroke per line of text, so the phrase is free to wrap. */
+function under(host){
+  var W=host.offsetWidth,H=host.offsetHeight,s=fresh(host,W,H),sc=new Scene(s,{speed:1100}),o=host.getBoundingClientRect();sc.t=.25;
+  [].forEach.call(host.querySelectorAll('.u'),function(u){
+    var fs=parseFloat(getComputedStyle(u).fontSize)||40,w=+(u.dataset.w||0)||Math.max(2.4,Math.min(4.6,fs*.072)),c=u.dataset.c||'#006FD1';
+    [].forEach.call(u.getClientRects(),function(r){if(r.width<4)return;var x=r.left-o.left,y=r.top-o.top+r.height*.5+fs*.47,L=r.width;
+      sc.ink('M'+(x-3).toFixed(1)+' '+(y+1.5).toFixed(1)+'C'+(x+L*.3).toFixed(1)+' '+(y-fs*.05).toFixed(1)+' '+(x+L*.68).toFixed(1)+' '+(y-fs*.045).toFixed(1)+' '+(x+L+4).toFixed(1)+' '+(y+.5).toFixed(1),{w:w,c:c})})});
+  return sc;
+}
+var live=[],io,io2;
 /* register a scene: build(svg,W) returns a Scene. It plays once, when seen. */
 function stage(host,build,o){
   o=o||{};var rec={host:host,build:build,o:o,seen:still};live.push(rec);make(rec);
-  if(still)rec.sc.end();else{if(!io)io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){live.forEach(function(r){if(r.host===x.target&&!r.o.manual){r.seen=true;r.sc.play()}});io.unobserve(x.target)}})},{rootMargin:'0px 0px -16% 0px',threshold:.12});if(!o.manual)io.observe(host)}
+  if(still)rec.sc.end();else{if(!io)io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){live.forEach(function(r){if(r.host===x.target&&!r.o.manual){r.seen=true;r.sc.play()}});io.unobserve(x.target)}})},{rootMargin:'0px 0px -16% 0px',threshold:.12});if(o.near){/* small marks draw as soon as any part of them is on screen */
+      if(!io2)io2=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){live.forEach(function(r){if(r.host===x.target){r.seen=true;r.sc.play()}});io2.unobserve(x.target)}})},{rootMargin:'0px 0px 40px 0px'});io2.observe(host)}
+    else if(!o.manual)io.observe(host)}
   return rec;
 }
 function make(rec){if(rec.sc)rec.sc.dead=true;rec.W=rec.host.offsetWidth;rec.H=rec.host.offsetHeight;rec.sc=rec.build(rec.host,rec.W);if(rec.seen)rec.sc.end();else rec.sc.set(0)}
@@ -112,11 +123,12 @@ var tm,lw=innerWidth;addEventListener('resize',function(){clearTimeout(tm);tm=se
 function start(){
   document.querySelectorAll('[data-vivo]').forEach(function(h){var s=vivo(h);if(h.hasAttribute('data-draw')&&h.dataset.draw!=='manual'){if(still)s.classList.add('on');else new IntersectionObserver(function(e,ob){if(e[0].isIntersecting){s.classList.add('on');ob.disconnect()}},{threshold:.3}).observe(h)}});
   (window.SKETCH||[]).forEach(function(f){f()});
-  document.querySelectorAll('[data-ink]').forEach(function(e){stage(e,deco)});
+  var heads=[];document.querySelectorAll('.u').forEach(function(u){var h=u.closest('h1,h2,h3')||u.parentNode;if(heads.indexOf(h)<0){heads.push(h);h.classList.add('uh');stage(h,under,{fit:true})}});
+  document.querySelectorAll('[data-ink]').forEach(function(e){stage(e,deco,e.dataset.ink==='tick'?{near:true}:null)});
 }
 /* after a text swap: redraw the scenes that follow the text, and any small mark whose element changed size */
 function refresh(){live.forEach(function(r){if(r.o.fit||r.host.offsetWidth!==r.W||(r.host.dataset.ink&&r.host.offsetHeight!==r.H))make(r)})}
-window.Ink={refresh:refresh,Scene:Scene,el:el,rng:rng,noise:noise,stage:stage,fresh:fresh,still:still,loopPath:loopPath,make:make};window.SKETCH=window.SKETCH||[];
+window.Ink={vivo:vivo,refresh:refresh,Scene:Scene,el:el,rng:rng,noise:noise,stage:stage,fresh:fresh,still:still,loopPath:loopPath,make:make};window.SKETCH=window.SKETCH||[];
 var go=false;function boot(){if(go)return;go=true;start()}
 addEventListener('DOMContentLoaded',function(){var f=document.fonts;if(f&&f.load)Promise.race([Promise.all(['500 60px Inter','400 18px Inter','30px "Nanum Pen Script"','14px "JetBrains Mono"'].map(function(x){return f.load(x)})),new Promise(function(r){setTimeout(r,1500)})]).then(boot,boot);else boot()});
 })();

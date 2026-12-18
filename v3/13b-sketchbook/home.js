@@ -173,11 +173,33 @@ I.stage($('#ag'),function(h,W){
   /* column lines */
   if(rows)[1,2].forEach(function(i){var y=(C[i-1].b+C[i].y)/2;sc.ink('M'+(B.x+22)+' '+y+'L'+(B.r-24)+' '+(y-1),{w:1.5,c:SOFT})});
   else[1,2].forEach(function(i){var x=(C[i-1].r+C[i].x)/2;sc.ink('M'+x+' '+(C[i].y-4)+'L'+(x-1)+' '+(B.b-34),{w:1.6,c:SOFT})});
-  /* each card goes into the board */
+  /* three small tokens, straight on the paper: last week's list, the radar, and someone speaking up */
+  var K=$$('.feed .tok').map(at),u;
+  if(K[0]){u=K[0].w/78;var x=K[0].x,y=K[0].y,q=function(a,b){return (x+a*u).toFixed(1)+' '+(y+b*u).toFixed(1)};
+    sc.fill('M'+q(14,12)+'L'+q(64,10)+'L'+q(66,72)+'L'+q(13,74)+'Z','#fff').ink('M'+q(13,12)+'L'+q(65,10)+'M'+q(64,9)+'L'+q(66,73)+'M'+q(67,72)+'L'+q(12,74)+'M'+q(13,75)+'L'+q(14,10),{w:2.4,lap:.4});
+    sc.fill('M'+q(28,4)+'L'+q(51,3)+'L'+q(52,16)+'L'+q(28,17)+'Z','#fff').ink('M'+q(28,4)+'L'+q(51,3)+'L'+q(52,16)+'L'+q(28,17)+'Z',{w:2});
+    sc.ink('M'+q(21,31)+'L'+q(25,36)+'L'+q(32,25)+'M'+q(38,32)+'L'+q(58,31)+'M'+q(21,48)+'L'+q(25,53)+'L'+q(32,42)+'M'+q(38,49)+'L'+q(54,48)+'M'+q(22,63)+'L'+q(30,63)+'M'+q(38,64)+'L'+q(57,63),{w:2,lap:.3,step:3})}
+  if(K[1]){u=K[1].w/78;var cx=K[1].x+39*u,cy=K[1].y+40*u;
+    sc.loop(cx,cy,35*u,33*u,{w:2.4,c:AZ}).loop(cx,cy,22*u,21*u,{w:1.6,c:AZ,o:.7,lap:.3}).loop(cx,cy,9*u,8.6*u,{w:1.6,c:AZ,o:.7,lap:.3});
+    sc.fill('M'+cx+' '+cy+'L'+(cx+15*u)+' '+(cy-30*u)+'L'+(cx+31*u)+' '+(cy-12*u)+'Z','#DCEBFA',{o:.95}).ink('M'+cx+' '+cy+'L'+(cx+15*u)+' '+(cy-30*u),{w:2.6,c:AZ});
+    [[19,-13,3.4],[-17,-9,2.8],[-10,18,2.8]].forEach(function(p){sc.fill('M'+(cx+(p[0]-p[2])*u)+' '+(cy+p[1]*u)+'a'+p[2]*u+' '+p[2]*u+' 0 1 0 '+2*p[2]*u+' 0a'+p[2]*u+' '+p[2]*u+' 0 1 0 '+(-2*p[2]*u)+' 0Z',AZ)})}
+  if(K[2]){u=K[2].w/78;var px=K[2].x,py=K[2].y,g=function(a,b){return (px+a*u).toFixed(1)+' '+(py+b*u).toFixed(1)};
+    /* a person, mouth open */
+    sc.loop(px+38*u,py+24*u,15*u,16.5*u,{w:2.5});
+    sc.ink('M'+g(24,17)+'C'+g(30,9)+' '+g(44,7)+' '+g(52,15),{w:2.2}).ink('M'+g(31,23)+'L'+g(33,23.4)+'M'+g(43,22)+'L'+g(45,22.4),{w:2.8,step:1,wob:0,dur:.08});
+    sc.ink('M'+g(34,31)+'C'+g(36,37)+' '+g(42,37)+' '+g(43,31)+'L'+g(34,31),{w:2,step:2});
+    sc.ink('M'+g(6,78)+'C'+g(7,52)+' '+g(24,46)+' '+g(38,46)+'C'+g(53,46)+' '+g(70,52)+' '+g(71,78),{w:2.6});
+    /* what they said, in a speech bubble */
+    var sh=$('.shout');if(sh){var b=at(sh),tx=K[2].x+50*u,ty=K[2].y+20*u,below=b.y>K[2].y+K[2].h*.5||b.x<K[2].r-4,R=10;
+      var tail=below?'L'+(b.x+34)+' '+(b.b)+'L'+(b.x+16)+' '+(b.b+15)+'L'+(b.x+16)+' '+b.b:'';
+      sc.ink('M'+(b.x+R)+' '+b.y+'L'+(b.r-R)+' '+(b.y-1)+'C'+(b.r+2)+' '+(b.y-1)+' '+(b.r+3)+' '+(b.y+4)+' '+(b.r+2)+' '+(b.y+R)+'L'+(b.r+1)+' '+(b.b-R)+'C'+(b.r+2)+' '+(b.b+1)+' '+(b.r-4)+' '+(b.b+1)+' '+(b.r-R)+' '+b.b+tail+'L'+(b.x+R)+' '+(b.b+1)+'C'+(b.x-2)+' '+(b.b+1)+' '+(b.x-2)+' '+(b.b-4)+' '+(b.x-1)+' '+(b.b-R)+(below?'':'L'+(b.x-1)+' '+(b.y+b.h*.62)+'L'+(tx+4)+' '+(ty+6)+'L'+(b.x-1)+' '+(b.y+b.h*.3))+'L'+b.x+' '+(b.y+R)+'C'+(b.x-1)+' '+(b.y+1)+' '+(b.x+4)+' '+(b.y-1)+' '+(b.x+R)+' '+b.y,{w:2.3,c:RED,dur:.7})}}
+  /* each one feeds the board, on a loose hand-drawn curve */
   sc.wait(.2);
-  [INK,AZ,RED].forEach(function(c,i){var q=F[i],y,x;
-    if(wide){y=Math.min(q.y+q.h/2,B.b-40);sc.arrow('M'+(q.r+10)+' '+(q.y+q.h/2)+'C'+(q.r+(B.x-q.r)*.4)+' '+(q.y+q.h/2-5)+' '+(q.r+(B.x-q.r)*.6)+' '+(y+4)+' '+(B.x-9)+' '+y,{w:2.8,h:13,c:c,lap:.5})}
-    else{var y0=Math.max(F[0].b,F[1].b,F[2].b)+12,split=F[1].y>F[0].y+20;x=split?B.x+B.w*(.28+.22*i):(q.x+q.w/2);sc.arrow('M'+x+' '+y0+'C'+(x+5)+' '+(y0+(B.y-y0)*.4)+' '+(x-4)+' '+(y0+(B.y-y0)*.6)+' '+x+' '+(B.y-9),{w:2.8,h:13,c:c,lap:.5})}
+  [INK,AZ,RED].forEach(function(c,i){var q=F[i],y,x,y1,sw=[-1,1,-1][i];
+    if(wide){y1=q.y+Math.min(q.h/2,70);y=Math.max(B.y+70,Math.min(B.y+B.h*(.3+.2*i),B.b-50));x=Math.max(q.x+q.w*.86,B.x-150);var dx=B.x-x;
+      sc.arrow('M'+x+' '+y1+'C'+(x+dx*.42)+' '+(y1+sw*42)+' '+(x+dx*.5)+' '+(y-sw*46)+' '+(B.x-10)+' '+y,{w:2.8,h:13,c:c,lap:.5})}
+    else{var y0=Math.max(F[0].b,F[1].b,F[2].b)+14,split=F[1].y>F[0].y+20,dy=B.y-y0;x=split?B.x+B.w*(.26+.24*i):(q.x+Math.min(q.w/2,120));
+      sc.arrow('M'+x+' '+y0+'C'+(x+sw*26)+' '+(y0+dy*.35)+' '+(x-sw*24)+' '+(y0+dy*.62)+' '+(x+sw*3)+' '+(B.y-10),{w:2.8,h:13,c:c,lap:.5})}
   });
   /* who flagged it */
   var fl=at($('.flag')),it=at($('.cols .red li')),ax=fl.x+Math.min(34,fl.w*.2),g=fl.y-it.b;
@@ -185,8 +207,88 @@ I.stage($('#ag'),function(h,W){
   return sc;
 },{fit:true});
 
-/* ---------- five rubber stamps, one colour each ---------- */
+/* ---------- five moves: one small route map per stance ---------- */
 var PAD={Hold:'#EBC400',Adapt:'#006FD1',Pivot:'#D2452F','Take advantage':'#1E9E5A','Not yet':'#8A8A8A'};
+var MOVES=[
+ {st:'Hold',big:'Keep going.',small:'Change nothing.',d:'M112 226L112 66',head:[112,62,-90],sig:[158,136]},
+ {st:'Adapt',big:'Same goal.',small:'New route.',d:'M112 226L112 186C112 162 70 162 70 134C70 106 112 108 112 88L112 66',head:[112,62,-90],sig:[112,134]},
+ {st:'Pivot',big:'New goal.',small:'New route.',d:'M112 226L112 196C112 172 128 162 146 150L178 124',head:[181,121.5,-39],sig:[112,134]},
+ {st:'Take advantage',big:'A shortcut opens.',small:'Take it now.',d:'M112 226L112 66',head:[112,62,-90],sig:[150,150]},
+ {st:'Not yet',big:'Too early to call.',small:'Look again on 6 May.',d:'M112 226L112 182',sig:[112,134]}];
+function flag(x,y){return 'M'+x+' '+(y+18)+'L'+(x+.5)+' '+(y-16)+'M'+x+' '+(y-16)+'L'+(x+22)+' '+(y-8)+'L'+(x+1)+' '+(y-1)}
+function route(h){
+  var m=MOVES[+h.dataset.i],s=I.fresh(h,224,236),sc=new I.Scene(s,{speed:1500}),G='#9AA5B1';s.setAttribute('viewBox','0 18 224 236');
+  function dash(d){I.el('path',{d:d,fill:'none',stroke:G,'stroke-width':2.4,'stroke-linecap':'round','stroke-dasharray':'2 9'},s)}
+  /* the old way, in pencil */
+  if(m.st==='Pivot'||m.st==='Not yet')dash('M112 118L112 70');
+  if(m.st==='Take advantage')dash('M110 226C24 200 28 78 100 56');
+  /* the coloured route is a real path, so it can draw itself in and then carry a slow pulse */
+  I.el('path',{'class':'rt',d:m.d,pathLength:1},s);
+  if(m.head){var x=m.head[0],y=m.head[1],r=m.head[2]*Math.PI/180,f=function(q){return (x-13*Math.cos(r+q)).toFixed(1)+' '+(y-13*Math.sin(r+q)).toFixed(1)};I.el('path',{'class':'rh',d:'M'+f(.55)+'L'+x+' '+y+'L'+f(-.55)},s)}
+  else I.el('path',{'class':'rh',d:'M96 170L128 169M96 158L128 157'},s);
+  I.el('path',{'class':'pl',d:m.d,pathLength:1},s);
+  /* where you are, the goal, and the signal */
+  sc.fill('M103 236a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z','#fff').loop(112,236,9,8.6,{w:2.6});
+  if(m.st==='Pivot'){sc.ink(flag(112,42),{w:2.4,c:G}).ink('M100 28L128 56M127 29L101 55',{w:2.2,c:G});sc.ink(flag(190,92),{w:2.8})}
+  else sc.ink(flag(112,42),{w:2.8});
+  var g=m.sig;sc.fill('M'+(g[0]-6)+' '+g[1]+'a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z',INK).loop(g[0],g[1],12,11.4,{w:1.7,lap:.3});
+  if(m.st==='Hold'){sc.text(140,40,'the goal',{}).text(176,138,'a signal',{})}
+  if(m.st==='Not yet')sc.text(138,152,'?',{s:34});
+  return sc;
+}
+$$('.moves').forEach(function(ol){
+  MOVES.forEach(function(m,i){
+    var li=document.createElement('li');li.className='mv';li.dataset.st=m.st;li.dataset.ink='sheet shade';li.style.setProperty('--i',i);
+    li.innerHTML='<div class="scene mv-s" data-i="'+i+'" aria-hidden="true"></div><h3></h3><p class="mv-b"></p><p class="mv-m"></p>';
+    li.children[1].textContent=m.st;li.children[2].textContent=m.big;li.children[3].textContent=m.small;ol.appendChild(li);
+    I.stage(li.firstChild,route);
+  });
+  if(I.still){ol.classList.add('on');return}
+  /* draw the routes in when the row comes into view; pause the pulse when it leaves */
+  new IntersectionObserver(function(es){var x=es[es.length-1];if(x.isIntersecting)ol.classList.add('on');ol.classList.toggle('rest',!x.isIntersecting)},{threshold:.18}).observe(ol);
+});
+/* preview B: sixty years of strategy books, poured through a funnel */
+var SHELF=[['SWOT',1965,58,190],['Growth-Share Matrix',1970,64,226],['Scenario Planning',1973,56,206],['Five Forces',1979,70,236],['Value Chain',1985,54,200],['Core Competence',1990,62,228],['Balanced Scorecard',1992,66,214],['Disruption',1997,52,196],['Three Horizons',1999,58,222],['Blue Ocean',2005,68,238],['Business Model Canvas',2010,72,230],['Lean Startup',2011,54,200],['Platform Strategy',2016,60,216]];
+if($('#shelf'))I.stage($('#shelf'),function(h,W){
+  if(!W){return new I.Scene(I.fresh(h,10,10))}
+  var two=W<760,rows=two?[SHELF.slice(0,7),SHELF.slice(7)]:[SHELF],gap=3,k=1,rh=250,top=two?8:34;
+  rows.forEach(function(r){var w=r.reduce(function(a,b){return a+b[2]+gap},-gap);k=Math.min(k,(W-(two?16:40))/w)});
+  var H=top+rows.length*(rh*k+16)+(two?122:138);h.style.height=H+'px';
+  var s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:2600}),fs=Math.max(13,Math.min(20,20*k*1.12)),base=top,x0=W,x1=0;
+  rows.forEach(function(r,ri){
+    var w=r.reduce(function(a,b){return a+(b[2]+gap)*k},-gap*k),x=(W-w)/2;base+=rh*k+(ri?16:0);x0=Math.min(x0,x);x1=Math.max(x1,x+w);
+    r.forEach(function(b,i){var bw=b[2]*k,bh=b[3]*k,y=base-bh,tint=(i+ri*3)%4===1;
+      sc.fill('M'+x.toFixed(1)+' '+y.toFixed(1)+'h'+bw.toFixed(1)+'v'+bh.toFixed(1)+'h'+(-bw).toFixed(1)+'Z',tint?'#DCEBFA':'#fff',{dur:.08});
+      sc.box(x,y,bw,bh,{w:2.2,k:1.5,lap:.12,dur:.1});
+      sc.ink('M'+(x+2)+' '+(y+12*k)+'L'+(x+bw-2)+' '+(y+12*k-.6)+'M'+(x+2)+' '+(base-30*k)+'L'+(x+bw-2)+' '+(base-30*k-.5),{w:1.5,lap:.1,dur:.07,o:.8});
+      sc.text(x+bw/2+fs*.3,base-38*k,b[0],{r:-90,s:fs,dur:.1,lap:.2});
+      var t=I.el('text',{x:(x+bw/2).toFixed(1),y:(base-11*k).toFixed(1),'text-anchor':'middle','class':'wr yr',fill:'#6B747D'},s);t.textContent=b[1];sc.show(t,{dur:.05,lap:.3});
+      x+=bw+gap*k});
+    sc.ink('M'+((W-w)/2-16)+' '+(base+2)+'L'+((W+w)/2+16)+' '+(base+1),{w:3.4,lap:.3});
+  });
+  if(!two){sc.text(x0-6,22,'60 years of strategy models',{s:27,c:AZ,a:'start'});sc.text(x1+6,22,'built for the annual offsite',{s:27,c:AZ,a:'end'})}
+  /* the funnel */
+  var m=W/2,y=base+18,fw=Math.min(W*.46,300),fh=two?58:66;
+  sc.ink('M'+(m-fw)+' '+y+'C'+(m-fw*.5)+' '+(y+6)+' '+(m-26)+' '+(y+fh*.5)+' '+(m-15)+' '+(y+fh)+'L'+(m-14)+' '+(y+fh+16),{w:2.8});
+  sc.ink('M'+(m+fw)+' '+y+'C'+(m+fw*.5)+' '+(y+6)+' '+(m+26)+' '+(y+fh*.5)+' '+(m+15)+' '+(y+fh)+'L'+(m+14)+' '+(y+fh+16),{w:2.8});
+  sc.hatch([[m-fw*.62,y+6],[m+fw*.62,y+6],[m+20,y+fh*.78],[m-20,y+fh*.78]],{g:8,w:1.3,o:.55,c:AZ,lap:.05});
+  sc.arrow('M'+m+' '+(y+fh+22)+'L'+(m+1)+' '+(H-8),{w:3,h:13,c:AZ});
+  sc.text(m+26,y+fh+34,'distilled',{s:30,c:AZ});
+  return sc;
+},{fit:true});
+/* the two previews share one place on the page */
+(function(){
+  var bs=$$('.ab button'),ps=$$('[data-ab-panel]');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    if(b.getAttribute('aria-pressed')==='true')return;
+    bs.forEach(function(q){q.setAttribute('aria-pressed',q===b)});
+    ps.forEach(function(p){var on=p.dataset.abPanel===b.dataset.ab,ol=p.querySelector('.moves');p.hidden=!on;if(!I.still)ol.classList.remove('on')});
+    I.refresh();
+    if(!I.still)requestAnimationFrame(function(){requestAnimationFrame(function(){ps.forEach(function(p){if(!p.hidden){p.querySelector('.moves').classList.add('on');p.querySelector('.moves').classList.remove('rest')}})})});
+  })});
+})();
+
+/* ---------- five rubber stamps, one colour each ---------- */
 var btns=$$('#stamps button'),imp=$('#imp'),ans=$('#ans'),refn=$('#refn');
 function thunk(e){if(I.still)return;var p=e.parentNode;e.classList.remove('hit');p.classList.remove('hit');void e.offsetWidth;e.classList.add('hit');p.classList.add('hit')}
 btns.forEach(function(b,i){
@@ -218,6 +320,25 @@ I.stage($('#tryit'),function(h,W){var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I
   var ob=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;ob.unobserve(x.target);var i=im.indexOf(x.target),d=innerWidth>=900?i*300:120;setTimeout(function(){x.target.classList.remove('wait');thunk(x.target)},500+d)})},{threshold:.9});
   im.forEach(function(e){ob.observe(e)});
 })();
+
+/* ---------- tools and agents ask Vivo through MCP ---------- */
+if($('#hub'))I.stage($('#hub'),function(h,W){
+  var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:1300}),o=h.getBoundingClientRect();
+  function at(e){var b=e.getBoundingClientRect();return{x:b.left-o.left,y:b.top-o.top,w:b.width,h:b.height,r:b.right-o.left,b:b.bottom-o.top}}
+  var C=$$('#hub .hcard').map(at),V=at($('#hub .hv')),M=at($('#hub .hmem')),side=C[1].x>C[0].r,cy=V.y+V.h/2,cx=V.x+V.w/2;
+  function pair(a,b,lab){ /* two arrows, one each way, with the protocol written above them */
+    if(side){var L=b-a;sc.arrow('M'+a+' '+(cy-9)+'C'+(a+L*.4)+' '+(cy-15)+' '+(a+L*.7)+' '+(cy-13)+' '+b+' '+(cy-9),{w:2.6,h:11,c:AZ});
+      sc.arrow('M'+b+' '+(cy+11)+'C'+(a+L*.6)+' '+(cy+17)+' '+(a+L*.3)+' '+(cy+15)+' '+a+' '+(cy+11),{w:2.6,h:11,c:AZ});sc.text((a+b)/2,cy-28,'MCP',{c:AZ,a:'middle',s:32})}
+    else{var T=b-a;sc.arrow('M'+(cx-10)+' '+a+'C'+(cx-16)+' '+(a+T*.4)+' '+(cx-14)+' '+(a+T*.7)+' '+(cx-10)+' '+b,{w:2.6,h:11,c:AZ});
+      sc.arrow('M'+(cx+10)+' '+b+'C'+(cx+16)+' '+(a+T*.6)+' '+(cx+14)+' '+(a+T*.3)+' '+(cx+10)+' '+a,{w:2.6,h:11,c:AZ});sc.text(cx+30,(a+b)/2+9,'MCP',{c:AZ,s:32})}
+  }
+  if(side){pair(C[0].r+26,V.x-4);pair(V.r+4,C[1].x-14)}
+  else{pair(C[0].b+24,V.y-6);pair(M.b+26,C[1].y-12)}
+  /* Vivo reads from the approved record */
+  var d='',y;for(y=V.b+4;y<M.y-8;y+=11)d+='M'+cx+' '+y+'L'+(cx+.4)+' '+Math.min(y+5,M.y-6);
+  if(d)sc.ink(d,{w:2.4,c:AZ,dur:.06,lap:.6,step:2,wob:0});
+  return sc;
+},{fit:true});
 
 /* ---------- a padlock for the memory ---------- */
 I.stage($('#lock'),function(h){

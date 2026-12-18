@@ -9,6 +9,8 @@
 <link rel="icon" href="/v3/13b-sketchbook/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/v3/13b-sketchbook/ink.css">
 <link rel="stylesheet" href="/v3/13b-sketchbook/home.css">
+<script defer src="/v3/13b-sketchbook/modal.js"></script>
+<script defer src="/consent.js"></script>
 <script defer src="/v3/13b-sketchbook/ink.js"></script>
 <script defer src="/v3/13b-sketchbook/plans.js"></script>
 <script defer src="/v3/13b-sketchbook/cases.js"></script>
@@ -26,7 +28,7 @@
       <a href="/v3/13b-sketchbook/pricing">Pricing</a>
       <a href="/v3/13b-sketchbook/about">About</a>
       <a href="https://strapivo.app">Sign in</a>
-      <a class="btn hide-s" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation</a>
+      <button type="button" class="btn hide-s" data-modal-plan="General conversation">Start a conversation</button>
     </nav>
   </header>
   <main id="main" class="wrap hero-in">
@@ -35,7 +37,7 @@
       <p class="upd"><i class="live" aria-hidden="true"></i><span>Last updated <span class="az nw" data-ink="under" data-w="4.4" data-c="#006FD1">just now.</span></span></p>
       <p class="sub">Strapivo checks thousands of sources against the strategy you approved. Once a week, your team looks at what matters and decides what to do about it.</p>
       <div class="acts">
-        <a class="btn" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation</a>
+        <button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button>
         <a class="btn line" data-ink="box" data-w="2" href="/v3/13b-sketchbook/pricing">See pricing</a>
       </div>
       <div class="film">
@@ -53,7 +55,7 @@
 </div>
 
 <section class="wrap trust" aria-label="Trusted by">
-  <h2>Trusted by</h2>
+  <h2><span class="u" data-w="2.2">Trusted by</span></h2>
   <div class="logos">
     <ul>
       <li style="--w:113"><img src="/v3/13b-sketchbook/assets/logos/l00.png" alt="LEGO" width="480" height="216"></li>
@@ -84,7 +86,7 @@
 <section class="sec wrap prob">
   <div class="prob-g">
     <div>
-      <h2>You review your strategy once a year. The world moves every day.</h2>
+      <h2>You review your strategy once a year. The world moves <span class="u">every day.</span></h2>
       <p class="sub">Say a rival changes its offer in week 9. Wait for the annual review, and you'll get to it 43 weeks later. Meet every week, and you'll get to it that Thursday.</p>
     </div>
     <div class="scene easel" id="easel" role="img" aria-label="A flipchart with this year's strategy on it, crossed out because it is out of date"></div>
@@ -93,8 +95,7 @@
 </section>
 
 <section class="sec wrap pick" id="dynamic">
-  <p class="eyebrow">Strapivo Dynamic Strategy</p>
-  <h2>See it run for a company like yours.</h2>
+  <h2>See <span class="u">Strapivo Dynamic Strategy</span> run for a company like yours.</h2>
   <p class="sub">Pick an industry and follow one week of strategy through the rest of this page.</p>
   <div class="pills" role="group" aria-label="Pick an industry">
     <button type="button" class="pill" data-pick="generic" aria-pressed="true">Any company</button>
@@ -113,8 +114,8 @@
 
 <section class="sec wrap viv" id="vivo">
   <div class="viv-t">
-    <h2>Vivo checks the news against your approved strategy.</h2>
-    <p class="sub">Vivo is your Sparring Partner. It reads thousands of sources every day and brings you the few that matter, so your team doesn't have to go looking.</p>
+    <h2>Vivo checks the news against <span class="u">your approved strategy.</span></h2>
+    <p class="sub">Vivo is your sparring partner, the agent that knows your company better than anyone else. It reads thousands of sources every day and brings you the few that matter.</p>
   </div>
   <div class="scene field" id="field">
     <div class="vring" data-vivo data-draw></div>
@@ -129,38 +130,92 @@
 <section class="sec wrap inbox">
   <div class="inbox-h">
     <div>
-      <h2>New signals wait in your inbox until your team sorts them.</h2>
-      <p class="sub">Vivo screens out the noise first. Your team marks what's relevant, and that goes to Thursday's session.</p>
+      <h2>New signals wait in your inbox until <span class="u">your team sorts them.</span></h2>
+      <p class="sub">Vivo bins the noise first. Your team sorts the rest: signals worth watching go to the Radar, and topics that need a decision go to Thursday's agenda.</p>
     </div>
     <div class="scene bin" id="bin" role="img" aria-label="A waste paper basket full of noise that Vivo has screened out"></div>
   </div>
   <div class="trays">
     <article><div class="scene tray"><div class="slip show"><i class="dot"></i><p data-case="in1">Rival offers free remote monitoring with every contract</p></div></div>
-      <h3 class="az">Relevant</h3><p>It goes to your next session, linked to the part of your strategy it affects.</p><p class="hand az" data-case="in1n">touches: 15% more service contracts</p></article>
+      <h3 class="az">Needs a decision</h3><p>It goes on Thursday's agenda, linked to the part of your strategy it affects.</p><p class="hand az" data-case="in1n">touches: 15% more service contracts</p></article>
     <article><div class="scene tray"><div class="slip show"><p data-case="in2">New EU rule: old equipment must be replaced sooner</p></div></div>
-      <h3 class="az">Relevant</h3><p>Anyone on your team can open the source and read it before Thursday.</p><p class="hand az" data-case="in2n">touches: equipment and service</p></article>
+      <h3 class="az">Relevant</h3><p>It goes to the Radar, where anyone on your team can open the source and read it.</p><p class="hand az" data-case="in2n">touches: equipment and service</p></article>
     <article class="noise"><div class="scene tray"><div class="slip show"><p data-case="in3">Football club finds a new sponsor</p></div></div>
-      <h3>Noise</h3><p>Vivo screened it out. If you disagree, you can bring it back.</p><p class="hand" data-case="in3n">nothing to do with your strategy</p></article>
+      <h3>Noise</h3><p>Vivo binned it. If you disagree, you can bring it back.</p><p class="hand" data-case="in3n">nothing to do with your strategy</p></article>
+  </div>
+</section>
+
+<section class="sec wrap mc" id="mission">
+  <div class="mc-h">
+    <div>
+      <h2>Everything moving on your strategy, <span class="u">in one view.</span></h2>
+      <p class="sub">Start each day knowing what changed, what needs you and what's on track.</p>
+    </div>
+    <p class="hand az mc-note">Tuesday's briefing</p>
+  </div>
+  <div class="mc-win" data-ink="sheet shade" data-w="2.6">
+    <div class="mc-top">
+      <div><p class="mc-t"><b>Mission Control</b><span class="mono">Tuesday 6 April 2027</span></p><p class="mc-b" data-case="mcline">Good morning. A rival's new offer puts your service contract target at risk.</p></div>
+      <p class="mc-acts"><span class="mc-a">Ask the team</span><span class="mc-btn">Schedule session</span></p>
+    </div>
+    <div class="mc-g">
+      <div class="mc-p mc-rad" data-ink="sheet" data-w="1.5" data-c="#647582">
+        <div class="mc-sp"><h3>Radar</h3><span class="mc-a">Open Radar →</span></div>
+        <p class="mc-chips"><span>C-PESTEL</span><span>Business model</span><span>Success criteria</span><span>Square</span></p>
+        <svg class="mc-radar" viewBox="-230 -187 460 365" role="img" aria-label="17 signals. Competitive has five, including one urgent alert. Political and Economic each have two, Social one, Technological four, Environmental zero and Legal three."><defs><pattern id="mc-hatch" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0L1.3 6" stroke="#0059ab" stroke-width="1.4"/></pattern><linearGradient id="mc-split"><stop offset="50%" stop-color="#D2452F"/><stop offset="50%" stop-color="#006FD1"/></linearGradient></defs><circle r="154" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="154.65" ry="153.6" stroke="#637688" opacity=".32" fill="none"/><circle r="143.22" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="143.87" ry="142.82" stroke="#637688" opacity=".32" fill="none"/><circle r="107.8" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="108.45" ry="107.39" stroke="#637688" opacity=".32" fill="none"/><circle r="67.76" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="68.41" ry="67.36" stroke="#637688" opacity=".32" fill="none"/><circle r="27.72" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="28.36" ry="27.32" stroke="#637688" opacity=".32" fill="none"/><path d="M0 0 L66.82 -138.75" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-63.23 -134.37 A148.5 148.5 0 0 1 63.23 -134.37" stroke-width="11" opacity="0.84"/><path d="M-65.40 -138.98 A153.6 153.6 0 0 1 65.40 -138.98" opacity="0.95" stroke-width="2.5"/><path d="M-63.23 -134.37 A148.5 148.5 0 0 1 63.23 -134.37" stroke="url(#mc-hatch)" stroke-width="11" opacity="0.8"/></g><text x="0" y="-166" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Competitive</text><path d="M0 0 L150.14 -34.27" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M66.96 -135.90 A151.5 151.5 0 0 1 147.39 -35.04" stroke-width="5" opacity="0.45"/><path d="M67.88 -137.79 A153.6 153.6 0 0 1 149.44 -35.52" opacity="0.5" stroke-width="1.42"/><path d="M66.96 -135.90 A151.5 151.5 0 0 1 147.39 -35.04" stroke="url(#mc-hatch)" stroke-width="5" opacity="0.32"/></g><text x="139" y="-108" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Political</text><path d="M0 0 L120.40 96.02" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M148.00 -32.38 A151.5 151.5 0 0 1 119.29 93.39" stroke-width="5" opacity="0.45"/><path d="M150.05 -32.83 A153.6 153.6 0 0 1 120.94 94.69" opacity="0.5" stroke-width="1.42"/><path d="M148.00 -32.38 A151.5 151.5 0 0 1 119.29 93.39" stroke="url(#mc-hatch)" stroke-width="5" opacity="0.32"/></g><text x="188" y="44" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Economic</text><path d="M0 0 L0.00 154.00" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M118.76 96.46 A153.0 153.0 0 0 1 1.37 152.99" stroke-width="2" opacity="0.24"/><path d="M119.22 96.84 A153.6 153.6 0 0 1 1.38 153.59" opacity="0.35" stroke-width="1.06"/><path d="M118.76 96.46 A153.0 153.0 0 0 1 1.37 152.99" stroke="url(#mc-hatch)" stroke-width="2" opacity="0.16"/></g><text x="82" y="159" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Social</text><path d="M0 0 L-120.40 96.02" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-1.34 148.99 A149.0 149.0 0 0 1 -115.65 93.94" stroke-width="10" opacity="0.72"/><path d="M-1.38 153.59 A153.6 153.6 0 0 1 -119.22 96.84" opacity="0.8" stroke-width="2.13"/><path d="M-1.34 148.99 A149.0 149.0 0 0 1 -115.65 93.94" stroke="url(#mc-hatch)" stroke-width="10" opacity="0.64"/></g><text x="-86" y="159" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Technological</text><path d="M0 0 L-150.14 -34.27" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-120.90 94.66 A153.55 153.55 0 0 1 -150.00 -32.82" stroke-width="0.9" opacity="0.12"/><path d="M-120.94 94.69 A153.6 153.6 0 0 1 -150.05 -32.83" opacity="0.2" stroke-width="0.7"/><path d="M-120.90 94.66 A153.55 153.55 0 0 1 -150.00 -32.82" stroke="url(#mc-hatch)" stroke-width="0.9" opacity="0.0"/></g><text x="-174" y="102" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Environmental</text><path d="M0 0 L-66.82 -138.75" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-145.93 -34.69 A150.0 150.0 0 0 1 -66.29 -134.56" stroke-width="8" opacity="0.62"/><path d="M-149.44 -35.52 A153.6 153.6 0 0 1 -67.88 -137.79" opacity="0.64" stroke-width="1.78"/><path d="M-145.93 -34.69 A150.0 150.0 0 0 1 -66.29 -134.56" stroke="url(#mc-hatch)" stroke-width="8" opacity="0.48"/></g><text x="-137" y="-108" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Legal</text><circle cx="0" transform="translate(0.00 -119.00)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-24.36 -82.48)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(20.59 -77.30)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(-10.04 -47.96)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-36.83 -124.67)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(71.93 -57.36)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(110.85 -50.95)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(124.00 1.11)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(46.44 23.40)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(37.75 78.38)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(-20.71 120.23)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(-52.16 74.57)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(-7.71 14.02)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(-83.35 97.15)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-76.09 -40.07)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-81.75 -91.90)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(-34.91 -37.18)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><g fill="none" stroke="#D2452F" transform="translate(0 -119)"><circle r="10"/><circle r="14" stroke-width="1.8" opacity=".7"/><g transform="translate(24 0)"><path d="M-8 5 Q-5 2 -5 -3 Q-5 -8 0 -8 Q5 -8 5 -3 Q5 2 8 5Z M-2 7 Q0 11 2 7 M0 -10 V-8" fill="#fff" stroke="#172531" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g><circle transform="translate(82.76 35.37)" r="5" stroke="#D2452F" stroke-width="2" fill="white"/><circle transform="translate(-51.59 -73.75)" r="5" stroke="#006fd1" stroke-width="2" fill="white"/></svg>
+        <p class="mc-rings"><b>Outside in</b> Watching → Relevant → Decided → Acted on</p>
+        <p class="mc-leg"><span><i class="mc-d"></i>Threat</span><span><i class="mc-d bl"></i>Opportunity</span><span><i class="mc-d bo"></i>Both</span><span><i class="mc-d ec"></i>Echo</span><span><svg class="mc-bell" width="20" height="22" viewBox="-10 -11 20 22" aria-hidden="true"><path d="M-8 5 Q-5 2 -5 -3 Q-5 -8 0 -8 Q5 -8 5 -3 Q5 2 8 5Z M-2 7 Q0 11 2 7 M0 -10 V-8" fill="#fff" stroke="#0A0A0A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Alert</span></p>
+        <p class="mc-sum"><b>17 Spotted · <mark>1 urgent</mark> · 3 in Matters most</b></p>
+      </div>
+      <div class="mc-col">
+        <div class="mc-p" data-ink="sheet" data-w="1.5" data-c="#647582">
+          <div class="mc-sp"><h3>Needs you</h3><span class="mc-s">4 open</span></div>
+          <ul class="mc-q">
+            <li><svg class="mc-bell" width="20" height="22" viewBox="-10 -11 20 22" aria-hidden="true"><path d="M-8 5 Q-5 2 -5 -3 Q-5 -8 0 -8 Q5 -8 5 -3 Q5 2 8 5Z M-2 7 Q0 11 2 7 M0 -10 V-8" fill="#fff" stroke="#0A0A0A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b data-case="mc1">Rival offers free remote monitoring</b><small>Urgent · Competitive alert</small></div><span class="mc-a">Review alert →</span></li>
+            <li><i class="mc-d bl"></i><div data-case="mc2">Service pilot budget · €12,000</div><span class="mc-a">Approve →</span></li>
+            <li><i class="hand az">?</i><div data-case="mc3">Should the pilot include dealers?</div><span class="mc-a">Answer →</span></li>
+            <li><i class="mc-d bo"></i><div data-case="mc4">Operations added two supplier quotes</div><span class="mc-a">Read update →</span></li>
+          </ul>
+        </div>
+        <div class="mc-p mc-ses" data-ink="sheet" data-w="1.5" data-c="#647582">
+          <div><h3>Thursday's session</h3><p><b>8 April · 09:00 · 3 topics</b></p></div>
+          <p><span class="mc-pill">Agenda drafted</span><span class="mc-a">View agenda →</span></p>
+        </div>
+        <div class="mc-p" data-ink="sheet" data-w="1.5" data-c="#647582">
+          <div class="mc-sp"><h3>Success criteria</h3><span class="mc-s">2 updates to review</span></div>
+          <ul class="mc-k">
+            <li><span data-case="k1">Service contracts +15%</span><span><i class="mc-d am"></i>Watch</span></li>
+            <li><span data-case="k2">Renewal rate 90%</span><span><i class="mc-d gr"></i>On track</span></li>
+            <li><span data-case="k3">Parts margin 25%</span><span><i class="mc-d"></i>At risk</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mc-bar">
+      <b>Recent decisions</b>
+      <p><span class="mc-a">SDS-2027-013</span><span data-case="r1">Look again at the dealer trial in May</span></p>
+      <p><span class="mc-a">SDS-2027-012</span><span data-case="r2">Keep parts prices flat</span></p>
+      <span class="hand az mc-ok">✓ Confirmed</span>
+    </div>
   </div>
 </section>
 
 <section class="sec wrap agenda" id="agenda">
   <div class="mid">
-    <p class="eyebrow">Dynamic agenda</p>
-    <h2>A dynamic strategy needs a dynamic agenda.</h2>
-    <p class="sub">Through the week, open items, relevant signals and team updates flow onto Thursday's board before anyone sits down.</p>
+    <h2>A dynamic strategy needs a <span class="u">dynamic agenda.</span></h2>
+    <p class="sub">Through the week, open items, signals from the Radar and team updates flow onto Thursday's board before anyone sits down.</p>
   </div>
   <div class="scene ag" id="ag">
     <div class="feeds">
-      <article class="feed" data-ink="sheet"><p class="mono">from last week</p><h3>Open decisions and actions</h3><ul data-case-list="carry"><li>Margin check on service contracts</li><li>Material costs up 9%</li></ul></article>
-      <article class="feed blue" data-ink="sheet" data-c="#006FD1"><p class="mono">from the inbox</p><h3>Signals marked Relevant</h3><ul data-case-list="fresh"><li>Rival's free remote monitoring</li><li>New EU replacement rule</li></ul></article>
-      <article class="feed red" data-ink="sheet"><p class="mono">from across the company</p><h3>Contributor updates</h3><ul data-case-list="help"><li>Distributor onboarding stalled</li></ul></article>
+      <article class="feed"><i class="tok" aria-hidden="true"></i><div><p class="mono">From last week</p><h3>Open decisions and actions</h3><ul data-case-list="carry"><li>Margin check on service contracts</li><li>Material costs up 9%</li></ul></div></article>
+      <article class="feed blue"><i class="tok" aria-hidden="true"></i><div><p class="mono">From radar</p><h3>Signals that need a decision</h3><ul data-case-list="fresh"><li>Rival's free remote monitoring</li><li>New EU replacement rule</li></ul></div></article>
+      <article class="feed red"><i class="tok" aria-hidden="true"></i><div><p class="hand shout"><span data-case="shout">"Onboarding stalled!"</span></p><p class="mono">From across the company</p><h3>Contributor updates</h3><ul data-case-list="help"><li>Distributor onboarding stalled</li></ul></div></article>
     </div>
     <div class="board" id="board">
       <div class="b-h"><p class="hand">Thursday session</p><p class="mono">09:00 · 60 min</p></div>
       <div class="cols">
         <div><h3 class="hand">Carry over</h3><ul class="hand" data-case-list="carry"><li>Margin check on service contracts</li><li>Material costs up 9%</li></ul></div>
-        <div class="blue"><h3 class="hand">New from inbox</h3><ul class="hand" data-case-list="fresh"><li>Rival's free remote monitoring</li><li>New EU replacement rule</li></ul></div>
+        <div class="blue"><h3 class="hand">New from radar</h3><ul class="hand" data-case-list="fresh"><li>Rival's free remote monitoring</li><li>New EU replacement rule</li></ul></div>
         <div class="red"><h3 class="hand">Needs help now</h3><ul class="hand" data-case-list="help"><li>Distributor onboarding stalled</li></ul><p class="hand flag" data-case="flag">flagged by Operations on Tuesday</p></div>
       </div>
     </div>
@@ -168,12 +223,25 @@
 </section>
 
 <section class="sec wrap dec" id="stances">
-  <div class="mid">
-    <p class="eyebrow">Every Thursday</p>
-    <h2>Every week, your team picks one of five answers.</h2>
-    <p class="sub">One hour, one board, one answer per signal. That is the weekly ritual.</p>
+  <p class="ab" role="group" aria-label="Preview two versions of this section"><span>Preview:</span><button type="button" data-ab="a" aria-pressed="true">A · Five Moves</button><span aria-hidden="true">|</span><button type="button" data-ab="b" aria-pressed="false">B · 13 Books + Five Moves</button></p>
+  <div class="mv-p" data-ab-panel="a">
+    <div class="mid">
+      <h2>Every signal gets one of <span class="u">five moves.</span></h2>
+      <p class="sub">Sixty years of strategy models, distilled. Your team picks the move every week, not once a year.</p>
+    </div>
+    <ol class="moves" aria-label="The five moves"></ol>
   </div>
-  <div class="stamps" id="stamps" role="group" aria-label="Pick an answer for the first signal">
+  <div class="mv-p" data-ab-panel="b" hidden>
+    <div class="mid">
+      <h2>Sixty years of strategy models, boiled down to <span class="u">five moves.</span></h2>
+      <p class="sub">Every signal gets one of them. Your team decides every week, not once a year at the offsite.</p>
+    </div>
+    <div class="scene shelf" id="shelf" role="img" aria-label="A shelf of thirteen strategy books, from SWOT in 1965 to Platform Strategy in 2016, poured through a funnel and distilled into five moves."></div>
+    <ol class="moves" aria-label="The five moves"></ol>
+  </div>
+  <p class="hand az mv-n">one move per signal, picked every week</p>
+  <p class="sub try-s">One hour, one board, one move per signal. Try it on this week's first signal.</p>
+  <div class="stamps" id="stamps" role="group" aria-label="Pick a move for the first signal">
     <button type="button" data-st="Hold" aria-pressed="false"><span>Hold</span></button>
     <button type="button" data-st="Adapt" aria-pressed="true"><span>Adapt</span></button>
     <button type="button" data-st="Pivot" aria-pressed="false"><span>Pivot</span></button>
@@ -220,16 +288,36 @@
   </div>
   <div class="mem-t">
     <div class="scene lock" id="lock" aria-hidden="true"></div>
-    <h2>Your strategic memory, locked in.</h2>
+    <h2>Your strategic memory, <span class="u">locked in.</span></h2>
     <p class="sub">Your approved strategy and every decision are kept in one governed record, with who approved what.</p>
     <div class="ask"><div class="aring" data-vivo="small"></div><p>Vivo informs. People decide.</p></div>
+  </div>
+</section>
+
+<section class="sec wrap mcp" id="mcp">
+  <div class="mid">
+    <h2>Ask Vivo <span class="u">where you work.</span></h2>
+    <p class="sub">Connect your company's tools and agents through MCP. They can ask Vivo about your strategy and get an answer tied to a decision your team approved.</p>
+  </div>
+  <div class="scene hub" id="hub">
+    <article class="hcard" data-ink="sheet shade"><h3 class="hand az">Enterprise tools</h3><ul><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5L36 4V34L4 35Z M5 12H36 M10 9H12 M16 9H18 M10 28V23 M18 28V17 M26 28V20"/></svg><div><b>Sales CRM</b><span>Prepare a quote</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6H36L35 28H18L10 35V28H4Z M11 14H29 M11 20H23"/></svg><div><b>Team chat</b><span>Check a decision</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H25L33 12V37H8Z M25 4V13H33 M14 20H27 M14 27H24"/></svg><div><b>Planning tools</b><span>Review a target</span></div></li></ul></article>
+    <div class="hmid">
+      <div class="hv"><div data-vivo data-draw></div><p>Vivo</p></div>
+      <div class="hmem" data-ink="sheet shade"><h3>Approved strategic memory</h3><p>Strategy · Success criteria · Decisions</p></div>
+    </div>
+    <article class="hcard" data-ink="sheet shade"><h3 class="hand az">Agent to agent</h3><ul><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19L19 4H35V20L20 35Z M25 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/></svg><div><b>Sales agent</b><span>Check offer terms</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18V10L20 3L35 10V18 M3 35H37 M7 30H33 M11 14V27 M20 14V27 M29 14V27"/></svg><div><b>Finance agent</b><span>Check pricing rules</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9L20 3L36 9V30L20 37L4 30Z M4 9L20 16L36 9 M20 16V37 M12 6L28 12V20"/></svg><div><b>Operations agent</b><span>Plan delivery</span></div></li></ul></article>
+  </div>
+  <p class="gov"><span data-ink="under" data-w="2.6" data-c="#006FD1">They read the approved strategy. They can't change it.</span></p>
+  <div class="qa" data-ink="wash">
+    <div><p class="hand az">Sales agent asks Vivo</p><p class="qq" data-case="mq">Should I include remote monitoring in this new Q3 service contract?</p></div>
+    <div><p class="hand az">Vivo answers</p><p class="qq" data-case="ma">Yes. Include it in every new service contract from Q3.</p><p class="mono">View decision SDS-2027-014 · Approved 8 April 2027</p></div>
   </div>
 </section>
 
 <section class="black" id="signoff">
   <div class="wrap black-in">
     <div class="mid">
-      <h2>Vivo suggests. Your team signs off.</h2>
+      <h2>Vivo suggests. <span class="u" data-c="#3FA0FA">Your team signs off.</span></h2>
       <p class="sub">Nothing in your strategy changes until your people say yes. Every suggestion shows which part of your strategy it's about, and you can open the source yourself.</p>
     </div>
     <div class="scene flow" id="flow">
@@ -268,23 +356,25 @@
 
 <section class="sec wrap team" id="team">
   <div class="mid">
-    <h2>Made by people who've done strategy for 20+ years.</h2>
+    <h2>Made by people who've done strategy for <span class="u">20+ years.</span></h2>
     <p class="sub">We've helped SMEs and large enterprises make hard calls. With Strapivo, your team can work like that every week.</p>
   </div>
   <ul class="faces">
-    <li><img src="/v3/13b-sketchbook/assets/team/paris.png" alt="Ink portrait of Paris Thomas" width="700" height="700" loading="lazy"><b>Paris Thomas</b><span>CEO, Co-founder</span></li>
-    <li><img src="/v3/13b-sketchbook/assets/team/mathias.png" alt="Ink portrait of Mathias Maisberger" width="700" height="700" loading="lazy"><b>Mathias Maisberger</b><span>CTO, Co-founder</span></li>
-    <li><img src="/v3/13b-sketchbook/assets/team/michael.png" alt="Ink portrait of Michael N. Wilkens" width="700" height="700" loading="lazy"><b>Michael N. Wilkens</b><span>CCO, Co-founder</span></li>
-    <li><img src="/v3/13b-sketchbook/assets/team/paul.png" alt="Ink portrait of Paul Cubbon" width="700" height="700" loading="lazy"><b>Paul Cubbon</b><span>Co-founder</span></li>
+    <li><img src="/v3/13b-sketchbook/assets/team/paris.png" alt="Ink portrait of Paris Thomas" width="700" height="700" loading="lazy"><b>Paris Thomas</b><span>Founder &amp; CEO</span><p>Strategy educator and executive advisor. Advises leadership teams at Nestlé, Roche, Microsoft, and Audi; lectures at London Business School and IMD.</p></li>
+    <li><img src="/v3/13b-sketchbook/assets/team/mathias.png" alt="Ink portrait of Mathias Maisberger" width="700" height="700" loading="lazy"><b>Mathias Maisberger</b><span>Co-founder &amp; CTO</span><p>Enterprise software architect and product engineer. Eight years as Senior Product Engineer on the Strategyzer platform, with a background in SAP solutions architecture.</p></li>
+    <li><img src="/v3/13b-sketchbook/assets/team/michael.png" alt="Ink portrait of Michael N. Wilkens" width="700" height="700" loading="lazy"><b>Michael N. Wilkens</b><span>Co-founder &amp; CCO</span><p>Board chair and adviser to global enterprises. Twenty years advising Bayer, Lego, Microsoft, and UK Strategic Command; author of the Resilience Lens.</p></li>
+    <li><img src="/v3/13b-sketchbook/assets/team/paul.png" alt="Ink portrait of Paul Cubbon" width="700" height="700" loading="lazy"><b>Paul Cubbon</b><span>Co-founder &amp; Advisor</span><p>Award-winning professor of innovation and marketing at UBC Sauder. First site lead and Academic Director of CDL-Vancouver, after ten years in global innovation at Unilever.</p></li>
   </ul>
+  <p class="rv">Portraits drawn with <a href="https://rapidvisual.ai" rel="noopener">Rapid Visual</a>.</p>
   <p class="mid"><a class="go" data-ink="under" href="/v3/13b-sketchbook/about">Meet the team</a></p>
 </section>
 
 <section class="sec wrap">
   <div class="book scene" id="book">
     <article>
-      <h2>Plans start at €5,000 a year.</h2>
+      <h2>Plans start at <span class="u">€5,000 a year.</span></h2>
       <p class="sub">Map your business with Core, or run your strategy every week with Pro. Vivo is in every plan.</p>
+      <p class="vline">Vivo is your sparring partner, the agent that knows your company better than anyone else.</p>
       <a class="go" data-ink="under" href="/v3/13b-sketchbook/pricing">See pricing</a>
     </article>
     <article>
@@ -294,14 +384,21 @@
 </section>
 
 <section class="sec wrap end">
-  <h2>What should your team decide next Thursday?</h2>
+  <h2>What should your team decide <span class="u">next Thursday?</span></h2>
   <p class="sub">Bring us one real question, and we'll show you how your team would work through it in Strapivo. There's no checkout, just a conversation.</p>
-  <div class="ering"><div data-vivo data-draw></div><a class="btn" href="mailto:strategy@strapivo.com?subject=Start%20a%20conversation">Start a conversation</a></div>
+  <div class="orb"><div data-vivo data-draw></div><button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button></div>
 </section>
 
 <footer class="foot wrap">
-  <a href="/v3/13b-sketchbook" aria-label="Strapivo home"><img src="/v3/13b-sketchbook/assets/strapivo.svg" alt="Strapivo" width="95" height="24"></a><span class="sp"></span>
-  <a href="/v3/13b-sketchbook/pricing">Pricing</a><a href="/v3/13b-sketchbook/about">About</a><a href="https://strapivo.app">Sign in</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/v3">All versions</a>
+  <div class="foot-t">
+    <a href="/v3/13b-sketchbook" aria-label="Strapivo home"><img src="/v3/13b-sketchbook/assets/strapivo.svg" alt="Strapivo" width="103" height="26"></a>
+    <p>Strapivo is a strategic intelligence platform built in Europe.</p>
+    <p>Currently in use with selected strategy teams across Europe.</p>
+  </div>
+  <div class="foot-b" data-ink="rule" data-w="2.2">
+    <p class="mono">© 2026 Strapivo</p>
+    <nav aria-label="Footer"><a href="/v3/13b-sketchbook/pricing">Pricing</a><a href="/v3/13b-sketchbook/about">About</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/dpa">DPA (draft)</a><a href="#" data-cookie-settings>Cookie settings</a><a href="https://strapivo.app">Sign in</a><a href="/v3">All versions</a></nav>
+  </div>
 </footer>
 </body>
 </html>

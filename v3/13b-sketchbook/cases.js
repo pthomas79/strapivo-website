@@ -34,7 +34,14 @@ generic:{
   source:"The rival's own announcement, 5 April 2027",
   who:'Owner (CEO) and Members (Finance, Service)',
   m1:'Finance',m2:'Service',
-  contrib:'Operations sends the distributor update'
+  contrib:'Operations sends the distributor update',
+  shout:'"Onboarding stalled!"',
+  mcline:"Good morning. A rival's new offer puts your service contract target at risk.",
+  mc1:'Rival offers free remote monitoring',mc2:'Service pilot budget · €12,000',mc3:'Should the pilot include dealers?',mc4:'Operations added two supplier quotes',
+  k1:'Service contracts +15%',k2:'Renewal rate 90%',k3:'Parts margin 25%',
+  r1:'Look again at the dealer trial in May',r2:'Keep parts prices flat',
+  mq:'Should I include remote monitoring in this new Q3 service contract?',
+  ma:'Yes. Include it in every new service contract from Q3.'
 },
 telecom:{
   ambition:"By 2030, become the region's most trusted enterprise connectivity partner, generating 40% of revenue from B2B fiber, private 5G, and managed services.",
@@ -68,7 +75,14 @@ telecom:{
   source:"The rival's published prices, 5 April 2027",
   who:'Owner (CEO) and Members (Commercial, Finance)',
   m1:'Commercial',m2:'Finance',
-  contrib:'Network Ops sends the permit update'
+  contrib:'Network Ops sends the permit update',
+  shout:'"Permits stalled!"',
+  mcline:"Good morning. A rival's price cut puts your enterprise margin at risk.",
+  mc1:'Rival cuts B2B fiber bundles by 18%',mc2:'Managed security bundle budget · €40,000',mc3:'Should the bundle cover small business too?',mc4:'Network Ops added the permit timeline',
+  k1:'Enterprise margin held',k2:'Churn below 1.2%',k3:'B2B share of revenue 40%',
+  r1:'Look again at the roaming offer in May',r2:'Keep enterprise service terms',
+  mq:"Should I match the rival's 18% cut in this mid-market renewal quote?",
+  ma:'No. Bundle managed security into the renewal instead of matching the cut.'
 }};
 var CASE=(function(){
 'use strict';

@@ -1,11 +1,11 @@
 /* Hero: a few small ink dots drift in from the edges. They can't get past Vivo's ring, so they slide round it and leave.
-   A quiet version of the dots in 19-ambition-magnet: about a third as many, pale, slow, 30 frames a second at most. */
+   A quiet version of the dots in 19-ambition-magnet: pale, slow, small and sharp, 30 frames a second at most. */
 SKETCH.push(function(){
 'use strict';
 var I=Ink,hero=document.querySelector('#hero'),cv=hero.querySelector('canvas'),cx=cv.getContext('2d'),ring=hero.querySelector('.hring');
 var W,H,X,Y,R,phone,masks,dots,R0=I.rng(2027),T=0,raf=0,last=0,seen=true,fade=0;
 function layout(){
-  var b=hero.getBoundingClientRect(),q=ring.getBoundingClientRect(),dpr=Math.min(1.5,devicePixelRatio||1);
+  var b=hero.getBoundingClientRect(),q=ring.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);
   W=b.width;H=b.height;phone=W<900;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cx.setTransform(dpr,0,0,dpr,0,0);
   X=q.left-b.left+q.width/2;Y=q.top-b.top+q.height/2;R=q.width*.437;
   /* clear paper: [left, top, right, bottom, how far the dots fade out around it] */
@@ -43,7 +43,7 @@ function paint(){
   for(i=0;i<6;i++){if(!B[i].length)continue;cx.globalAlpha=(i+.5)/10;cx.beginPath();for(j=0;j<B[i].length;j++){p=B[i][j];cx.moveTo(p.x+p.r,p.y);cx.arc(p.x,p.y,p.r,0,6.284)}cx.fill()}
 }
 function build(){
-  layout();dots=[];var n=phone?190:Math.min(980,Math.round(W*H/1420)),i;
+  layout();dots=[];var n=phone?570:Math.min(2940,Math.round(W*H/473)),i;
   for(i=0;i<n;i++)dots.push(born({},false));
   for(i=0;i<260;i++)step(.12);
   if(I.still)fade=1;paint();
