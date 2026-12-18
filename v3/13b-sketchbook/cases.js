@@ -49,7 +49,7 @@ generic:{
 },
 telecom:{
   label:'Telecom',
-  ambition:"By 2030, become the region's most trusted enterprise connectivity partner, generating 40% of revenue from B2B fiber, private 5G, and managed services.",
+  ambition:"By 2030, become the region's most trusted enterprise connectivity partner, with 40% of revenue from B2B.",
   model:'Postpaid 5G mobile and B2B enterprise connectivity',
   criteria:'Protect enterprise margin, hold churn below 1.2%',
   portfolio:'Consumer 5G, B2B Fiber, Private 5G & IoT',
@@ -92,7 +92,7 @@ telecom:{
 },
 manufacturing:{
   label:'Industrial B2B manufacturing',
-  ambition:'By 2030, become the preferred precision machinery partner for European mid-sized plants, earning 45% of revenue from retrofit upgrades and service contracts.',
+  ambition:'By 2030, be the preferred machinery partner for mid-sized plants, with 45% of revenue from retrofits.',
   model:'Precision machinery sales, OEM assemblies and retrofits',
   criteria:'Protect machinery margin, keep delivery above 94%',
   portfolio:'CNC machines, OEM assemblies, Retrofit upgrades',
@@ -135,7 +135,7 @@ manufacturing:{
 },
 retail:{
   label:'Consumer brand / Retail B2C',
-  ambition:"By 2030, become Europe's favourite everyday essentials brand, earning 40% of revenue from our own online shop, stores, and refill membership.",
+  ambition:"By 2030, become Europe's favourite everyday essentials brand, with 40% of revenue from our own channels.",
   model:'Own online shop, flagship stores and refill memberships',
   criteria:'Protect gross margin, keep repeat buyers above 40%',
   portfolio:'Online shop, Flagship stores, Refill membership',
@@ -178,7 +178,7 @@ retail:{
 },
 maritime:{
   label:'Maritime and shipping',
-  ambition:'By 2030, be the first choice for ship owners moving to cleaner fleets, with half of the ships we manage running on dual fuel.',
+  ambition:'By 2030, be the first choice for ship owners moving to cleaner fleets, with half our ships on dual fuel.',
   model:'Technical and crew management for ship owners',
   criteria:'Protect fee margin, keep crew retention above 90%',
   portfolio:'Technical Management, Crew Management, Retrofits',
@@ -221,7 +221,7 @@ maritime:{
 },
 financial:{
   label:'Financial services',
-  ambition:"By 2030, become the region's most trusted bank for SMEs and private wealth clients, earning 40% of income from fees, treasury, and advisory.",
+  ambition:"By 2030, be the region's most trusted bank for SMEs and wealth clients, with 40% of income from fees.",
   model:'SME lending and fee-based treasury and advisory',
   criteria:'Protect SME fee margin, keep fee churn low',
   portfolio:'SME loans, Treasury & Payments, Private Wealth',

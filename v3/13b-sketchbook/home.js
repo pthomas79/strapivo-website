@@ -201,6 +201,8 @@ I.stage($('#ag'),function(h,W){
   if(rows)[1,2].forEach(function(i){var y=(C[i-1].b+C[i].y)/2;sc.ink('M'+(B.x+22)+' '+y+'L'+(B.r-24)+' '+(y-1),{w:1.5,c:SOFT})});
   else[1,2].forEach(function(i){var x=(C[i-1].r+C[i].x)/2;sc.ink('M'+x+' '+(C[i].y-4)+'L'+(x-1)+' '+(B.b-34),{w:1.6,c:SOFT})});
   /* three small tokens, straight on the paper: last week's list, the radar, and someone speaking up */
+  /* draw these alongside the board: they start at t=0, the same moment the whiteboard starts, instead of queueing after it */
+  var tend=sc.t;sc.t=0;
   var K=$$('.feed .tok').map(at),u;
   if(K[0]){u=K[0].w/78;var x=K[0].x,y=K[0].y,q=function(a,b){return (x+a*u).toFixed(1)+' '+(y+b*u).toFixed(1)};
     sc.fill('M'+q(14,12)+'L'+q(64,10)+'L'+q(66,72)+'L'+q(13,74)+'Z','#fff').ink('M'+q(13,12)+'L'+q(65,10)+'M'+q(64,9)+'L'+q(66,73)+'M'+q(67,72)+'L'+q(12,74)+'M'+q(13,75)+'L'+q(14,10),{w:2.4,lap:.4});
@@ -220,6 +222,7 @@ I.stage($('#ag'),function(h,W){
     var sh=$('.shout');if(sh){var b=at(sh),tx=K[2].x+50*u,ty=K[2].y+20*u,below=b.y>K[2].y+K[2].h*.5||b.x<K[2].r-4,R=10;
       var tail=below?'L'+(b.x+34)+' '+(b.b)+'L'+(b.x+16)+' '+(b.b+15)+'L'+(b.x+16)+' '+b.b:'';
       sc.ink('M'+(b.x+R)+' '+b.y+'L'+(b.r-R)+' '+(b.y-1)+'C'+(b.r+2)+' '+(b.y-1)+' '+(b.r+3)+' '+(b.y+4)+' '+(b.r+2)+' '+(b.y+R)+'L'+(b.r+1)+' '+(b.b-R)+'C'+(b.r+2)+' '+(b.b+1)+' '+(b.r-4)+' '+(b.b+1)+' '+(b.r-R)+' '+b.b+tail+'L'+(b.x+R)+' '+(b.b+1)+'C'+(b.x-2)+' '+(b.b+1)+' '+(b.x-2)+' '+(b.b-4)+' '+(b.x-1)+' '+(b.b-R)+(below?'':'L'+(b.x-1)+' '+(b.y+b.h*.62)+'L'+(tx+4)+' '+(ty+6)+'L'+(b.x-1)+' '+(b.y+b.h*.3))+'L'+b.x+' '+(b.y+R)+'C'+(b.x-1)+' '+(b.y+1)+' '+(b.x+4)+' '+(b.y-1)+' '+(b.x+R)+' '+b.y,{w:2.3,c:RED,dur:.7})}}
+  sc.t=Math.max(sc.t,tend);
   /* each one feeds the board, on a loose hand-drawn curve */
   sc.wait(.2);
   [INK,AZ,RED].forEach(function(c,i){var q=F[i],y,x,y1,sw=[-1,1,-1][i];
