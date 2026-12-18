@@ -23,7 +23,7 @@ if(chip){
   });
   /* The dialog borrows the paper, frame, close button and backdrop of the conversation form (.md in ink.css).
      The video's address is VIDEO_URL, read from data-video on the pill in index.html. Empty means "coming soon". */
-  var VIDEO_URL=(chip.dataset.video||'').trim(),isFile=/\.(mp4|webm|ogv|mov)(\?|#|$)/i.test(VIDEO_URL);
+  var VIDEO_URL=(chip.dataset.video||'').trim(),VIDEO_POSTER=(chip.dataset.poster||'').trim(),isFile=/\.(mp4|webm|ogv|mov)(\?|#|$)/i.test(VIDEO_URL);
   var vd=document.createElement('dialog');vd.className='md vid';vd.id='watch';vd.setAttribute('aria-labelledby','vid-h');
   vd.innerHTML='<div class="md-sheet" data-ink="box shade" data-w="2.6">'
    +'<button type="button" class="md-x" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5.4L19 18.8M18.6 5L5.3 19"/></svg></button>'
@@ -35,7 +35,7 @@ if(chip){
   function vfill(){
     var m;vf.textContent='';
     if(!VIDEO_URL){vf.innerHTML='<div class="vid-soon"><span class="play" aria-hidden="true"></span><p class="hand az">Explainer video coming soon</p></div>';vn.textContent='A two-minute walkthrough of one week with Strapivo.';return}
-    if(isFile){m=document.createElement('video');m.controls=true;m.autoplay=true;m.playsInline=true}
+    if(isFile){m=document.createElement('video');m.controls=true;m.autoplay=true;m.playsInline=true;m.preload='metadata';if(VIDEO_POSTER)m.poster=VIDEO_POSTER}
     else{m=document.createElement('iframe');m.allow='autoplay; fullscreen; picture-in-picture';m.allowFullscreen=true;m.title='Strapivo walkthrough video'}
     m.src=VIDEO_URL;vf.appendChild(m);vn.textContent='';vn.hidden=true;
   }
