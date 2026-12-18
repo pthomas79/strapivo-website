@@ -353,6 +353,16 @@ if($('#hub'))I.stage($('#hub'),function(h,W){
   return sc;
 },{fit:true});
 
+/* ---------- a padlock for the memory ---------- */
+I.stage($('#lock'),function(h){
+  var s=I.fresh(h,100,112),sc=new I.Scene(s,{speed:700});sc.t=.5;
+  sc.ink('M27 52C25 34 26 8 50 8C74 8 76 34 74 52',{w:4}).ink('M37 52C36 36 38 19 50 19C63 19 64 36 63 52',{w:2});
+  sc.fill('M13 51L88 50L89 104L12 105Z','#fff').box(13,51,75,54,{w:3,k:3});
+  sc.fill('M50 70a6.500 6.500 0 1 1 .1 0M47 74h7l3 16h-13Z',AZ).ink('M44 71C43 62 57 62 57 71C57 75 54 76 54 78L57 91L44 91L47 78C47 76 44 75 44 71',{w:1.8,c:AZ});
+  sc.hatch([[68,54],[86,54],[87,102],[74,102]],{g:6,w:1.2,o:.7,lap:.07});
+  return sc;
+});
+
 /* ---------- Vivo suggests, the team signs off, it goes on the record ---------- */
 I.stage($('#flow'),function(h,W){
   var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:900}),b=$$('.fb').map(function(e){return{x:e.offsetLeft,y:e.offsetTop,r:e.offsetLeft+e.offsetWidth,b:e.offsetTop+e.offsetHeight,w:e.offsetWidth,h:e.offsetHeight}}),L='#A9D6FF',G='#9AA5B1',y,x,o={w:3,h:14};
