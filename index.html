@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
 <script>
   !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Mi Ri init Vi Gi Rr Wi Ji Bi capture calculateEventProperties tn register register_once register_for_session unregister unregister_for_session an getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync un identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty nn Xi createPersonProfile setInternalOrTestUser sn Hi cn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ki debug Lr rn getPageViewId captureTraceFeedback captureTraceMetric Di".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -13,1337 +13,380 @@
     opt_out_capturing_by_default: true
   })
 </script>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Strapivo · Strategy has a home now.</title>
-<meta name="description" content="Bring your judgment. Strapivo brings the intelligence. The more you use it, the sharper your strategy gets. Built for the person accountable for the direction of a business.">
-<link rel="canonical" href="https://strapivo.com/">
+<title>Strapivo. Your strategy. Last updated just now.</title>
+<meta name="description" content="Strapivo checks the news against the strategy you approved, every week. Your team decides what to do about it, and every decision is kept with who approved it.">
+<link rel="icon" href="/sketchbook/assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.strapivo.com/">
 <meta name="theme-color" content="#EEF6FF">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Strapivo">
-<meta property="og:title" content="Strapivo · Strategy has a home now.">
-<meta property="og:description" content="Bring your judgment. Strapivo brings the intelligence. The more you use it, the sharper your strategy gets.">
-<meta property="og:url" content="https://strapivo.com/">
-<meta property="og:image" content="https://strapivo.com/assets/strapivo-social.jpg">
+<meta property="og:title" content="Strapivo. Your strategy. Last updated just now.">
+<meta property="og:description" content="Strapivo checks the news against the strategy you approved, every week. Your team decides what to do about it, and every decision is kept with who approved it.">
+<meta property="og:url" content="https://www.strapivo.com/">
+<meta property="og:image" content="https://www.strapivo.com/assets/strapivo-social.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Strapivo: Strategy has a home now. Bring your judgment. Strapivo brings the intelligence.">
+<meta property="og:image:alt" content="Strapivo. Your strategy. Last updated just now.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Strapivo · Strategy has a home now.">
-<meta name="twitter:description" content="Bring your judgment. Strapivo brings the intelligence. The more you use it, the sharper your strategy gets.">
-<meta name="twitter:image" content="https://strapivo.com/assets/strapivo-social.jpg">
-<meta name="twitter:image:alt" content="Strapivo: Strategy has a home now. Bring your judgment. Strapivo brings the intelligence.">
-<link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
-<link rel="preload" href="fonts/Inter-Regular.otf" as="font" type="font/otf" crossorigin>
-<link rel="preload" href="fonts/Inter-Medium.otf" as="font" type="font/otf" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="orb.css">
-<script defer src="orb.js"></script>
-
-<style>
-/* ═══════════════════════════════════════════════════════════════
-   STRAPIVO V1  ·  Delta-V1 surface additions
-   Sky-only surface · App orb · Highlight ingredient
-   ═══════════════════════════════════════════════════════════════ */
-
-/* Tokens shorthand */
-:root {
-  --sky:    #EEF6FF;
-  --sky2:   #D4EBFF;
-  --white:  #F6F9FB;
-  --ink:    #141B24;
-  --p700:   #005DBD;
-  --p600:   #006FD1;
-  --p500:   #0082E6;
-  --p400:   #3FA0FA;
-  --p200:   #A9D6FF;
-  --n800:   #141B24;
-  --n700:   #2C343C;
-  --n600:   #495158;
-  --n500:   #6C727A;
-  --n400:   #999FA6;
-  --n200:   #E1E5EA;
-  --n100:   #EFF2F6;
-  --n50:    #F6F9FB;
-  --n900:   #050C14;
-}
-
-body { margin: 0; background: var(--sky); color: var(--n700); }
-
-/* Page wrapper */
-.pw { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
-@media (min-width: 1024px) { .pw { padding: 0 48px; } }
-
-/* Nav header */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  background: rgba(238,246,255,0.88);
-  border-bottom: 1px solid var(--n200);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
-/* Eyebrow */
-.ey {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--p700);
-  display: block;
-  margin-bottom: 18px;
-}
-.ey-light { color: var(--p200); }
-
-/* ── Highlight ingredient ─── locked May 2026 ──────────────────── */
-.hl {
-  position: relative;
-  display: inline-block;
-  padding: 0 0.16em;
-  isolation: isolate;
-}
-.hl::before {
-  content: '';
-  position: absolute;
-  inset: 0.12em -0.12em 0em -0.20em;
-  background: #DEA143;
-  opacity: 0.58;
-  transform: skewX(-7deg) rotate(-0.5deg);
-  z-index: -1;
-  border-radius: 2px 4px 3px 5px / 4px 3px 5px 2px;
-}
-.on-dark .hl::before { opacity: 0.65; }
-
-
-/* ── Section backgrounds ──────────────────────────────────────── */
-.s-sky   { background: var(--sky);  }
-.s-white { background: var(--white); }
-.s-ink   { background: var(--n800); }
-.s-foot  { background: var(--n900); }
-.s-div   { border-bottom: 1px solid var(--n200); }
-.s-div-sky { border-bottom: 1px solid var(--sky2); }
-
-/* ── CTA button ───────────────────────────────────────────────── */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 500;
-  text-decoration: none;
-  border-radius: 8px;
-  transition: background 150ms ease-out, color 150ms ease-out;
-}
-.btn-primary {
-  background: var(--p700);
-  color: #ffffff;
-  font-size: 15px;
-  padding: 12px 22px;
-}
-.btn-primary:hover { background: var(--p600); color: #ffffff; }
-.btn-primary.sm { font-size: 14px; padding: 9px 18px; }
-.btn-primary.lg { font-size: 16px; padding: 14px 28px; }
-.btn-primary.on-dark { background: var(--p500); }
-.btn-primary.on-dark:hover { background: var(--p600); }
-.btn-secondary {
-  border: 1px solid var(--p200);
-  background: rgba(255,255,255,0.42);
-  color: var(--p700);
-  font-size: 14px;
-  padding: 8px 17px;
-}
-.btn-secondary:hover { background: #ffffff; color: var(--p700); }
-.nav-actions { display: flex; align-items: center; gap: 10px; }
-@media (max-width: 520px) {
-  .nav-actions { gap: 6px; }
-  .site-header .btn-primary.sm { font-size: 12px; padding: 8px 10px; }
-  .site-header .btn-secondary { font-size: 12px; padding: 7px 9px; }
-}
-
-.ea-form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  max-width: 520px;
-  margin-bottom: 16px;
-}
-.ea-input {
-  box-sizing: border-box;
-  width: 100%;
-  border: 1px solid #2F3945;
-  border-radius: 8px;
-  background: #0D141D;
-  color: var(--n50);
-  font: inherit;
-  font-size: 16px;
-  padding: 15px 16px;
-  outline: none;
-  transition: border-color 150ms ease-out, box-shadow 150ms ease-out;
-}
-.ea-input::placeholder { color: #8B919A; }
-.ea-input:focus {
-  border-color: var(--p400);
-  box-shadow: 0 0 0 3px rgba(63, 160, 250, 0.18);
-}
-.ea-submit {
-  border: 0;
-  cursor: pointer;
-  justify-content: center;
-}
-.ea-confirmation {
-  margin: 0 0 16px;
-  color: var(--n50);
-  font-size: 18px;
-  font-weight: 500;
-}
-@media (min-width:640px) {
-  .ea-form { display: grid; grid-template-columns: 1fr 1fr; }
-  .ea-input { min-width: 0; }
-  .ea-org { grid-column: 1 / -1; }
-  .ea-submit { grid-column: 1 / -1; justify-self: start; white-space: nowrap; }
-}
-
-/* ── Hero responsive grid ────────────────────────────────────── */
-.hero-grid { display:grid; grid-template-columns:1fr; gap:40px; align-items:center; }
-/* Mobile-first: the Ovatar + live-output card stack under the copy.
-   The column is capped to the card width so the Ovatar anchors to the
-   card's top-right corner; extra top margin gives it room to peek above
-   the card without overlapping the copy. */
-.hero-right { position:relative; margin-top:48px; max-width:460px; }
-#hero-ovatar { position:absolute; width:130px; height:130px; top:-58px; right:6px; }
-@media (min-width:1024px) {
-  .hero-grid { grid-template-columns:1.2fr 1fr; gap:64px; padding-top:112px !important; padding-bottom:144px !important; }
-  .hero-right { margin-top:0; max-width:none; }
-  #hero-ovatar { width:200px; height:200px; top:-96px; right:0; }
-}
-
-
-
-
-/* ── Section heading ──────────────────────────────────────────── */
-.sh { font-size: clamp(26px, 4.5vw, 52px); line-height: 1.08; letter-spacing: -0.022em; font-weight: 500; color: var(--n800); text-wrap: pretty; }
-.sh-lg { font-size: clamp(28px, 5vw, 56px); }
-
-/* ═══════════════════════════════════════════════════════════════
-   THE SESSION  ·  app UI recreation (matches real product)
-   ═══════════════════════════════════════════════════════════════ */
-
-
-/* ── Session frame ─────────────────────────────────────────────── */
-.sf-wrap { position: relative; max-width: 1240px; margin: 0 auto; }
-
-/* Browser frame */
-.sf-browser {
-  background: #ffffff;
-  border-radius: 14px;
-  border: 1px solid var(--n200);
-  overflow: hidden;
-  box-shadow: 0 1px 2px rgba(5,12,20,.04), 0 18px 40px rgba(5,12,20,.08);
-}
-.sf-browser .sf-chrome {
-  display: flex; align-items: center; gap: 10px;
-  padding: 10px 16px;
-  border-bottom: 1px solid var(--n100);
-  background: var(--n50);
-}
-.sf-browser .sf-dots { display: flex; gap: 6px; }
-.sf-browser .sf-dot { width: 11px; height: 11px; border-radius: 50%; background: #DCDFE3; }
-.sf-browser .sf-url {
-  flex: 1;
-  background: #ffffff;
-  border: 1px solid var(--n200);
-  border-radius: 8px;
-  padding: 6px 14px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11.5px;
-  color: var(--n500);
-  display: flex; align-items: center; gap: 8px;
-  max-width: 540px; margin: 0 auto; min-width: 0;
-}
-.sf-browser .sf-url .lock { color: var(--n400); width: 11px; height: 11px; flex-shrink: 0; }
-.sf-browser .sf-url .sf-url-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-
-/* Screenshot stage — real product screenshot with an animated Ovatar
-   overlayed on top of the static one (so it appears to talk). */
-.sf-screenshot {
-  position: relative;
-  width: 100%;
-  line-height: 0;
-  background: #ffffff;
-}
-.sf-screenshot img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-/* Mask covers the static Ovatar in the screenshot. */
-.sf-screenshot .sf-ov-mask,
-.sf-screenshot .sf-ov-live {
-  position: absolute;
-  /* Ovatar center in image: ~88.56% × 39.26%, ~5.85% wide */
-  left: 84.6%;
-  top: 31.0%;
-  width: 8.0%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  pointer-events: none;
-}
-.sf-screenshot .sf-ov-mask {
-  background: #ffffff;
-}
-.sf-screenshot .sf-ov-live {
-  z-index: 2;
-}
-
-
-/* ═══════════════════════════════════════════════════════════════
-   PULL QUOTE  ·  its own slim section
-   ═══════════════════════════════════════════════════════════════ */
-.quote-band {
-  background: #00285C;
-  border-top: none;
-  border-bottom: none;
-}
-.quote-band .quote-inner {
-  display: flex; align-items: center; gap: 32px;
-  padding: 56px 0;
-}
-.quote-band .quote-mark {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 96px; line-height: 0.8;
-  color: #3FA0FA;
-  flex-shrink: 0;
-  align-self: flex-start;
-}
-.quote-band .quote-text {
-  font-size: clamp(22px, 3.4vw, 38px);
-  line-height: 1.18;
-  letter-spacing: -0.018em;
-  font-weight: 500;
-  color: var(--n50);
-  text-wrap: pretty;
-  max-width: 26ch;
-  margin: 0;
-}
-@media (max-width: 640px) {
-  .quote-band .quote-inner { flex-direction: column; align-items: flex-start; gap: 4px; padding: 44px 0; }
-  .quote-band .quote-mark { font-size: 64px; }
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   PROBLEM · page-stack scroll (each card slides up over the last)
-   The section pins to the viewport for the duration of the stack;
-   the user has to scroll through all 4 cards before the page
-   releases and continues.
-   ═══════════════════════════════════════════════════════════════ */
-.ps-scroll {
-  position: relative;
-  /* Outer height = (n_cards) × 100vh; populated by JS for accuracy. */
-}
-.ps-sticky {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-.ps-stage-wrap {
-  width: 100%;
-  max-width: 1280px;
-  padding: 0 24px;
-  margin: 0 auto;
-  position: relative;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 28px;
-}
-.ps-stage-title {
-  text-align: center;
-  max-width: 30ch;
-}
-.ps-stage-title .ey { margin-bottom: 10px; }
-.ps-stage-title h3 {
-  font-size: clamp(30px, 4.4vw, 48px);
-  line-height: 1.06;
-  letter-spacing: -0.022em;
-  font-weight: 500;
-  color: var(--n800);
-  margin: 0;
-  text-wrap: pretty;
-}
-.ps-stage {
-  position: relative;
-  width: 100%;
-  max-width: 1080px;
-  height: min(62vh, 460px);
-}
-.ps-card {
-  position: absolute;
-  inset: 0;
-  background: #ffffff;
-  border: 1px solid var(--n200);
-  border-radius: 18px;
-  padding: 36px 40px 36px 44px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  grid-template-rows: auto auto 1fr auto;
-  column-gap: 36px;
-  row-gap: 10px;
-  align-items: start;
-  box-shadow: 0 24px 60px rgba(5,12,20,0.10), 0 4px 12px rgba(5,12,20,0.04);
-  will-change: transform;
-  transform: translateY(110%);
-  overflow: hidden;
-}
-.ps-card .ps-eyebrow { grid-column: 1; grid-row: 1; }
-.ps-card h3          { grid-column: 1; grid-row: 2; }
-.ps-card p.body      { grid-column: 1; grid-row: 3; align-self: start; }
-.ps-card .ps-answer  {
-  grid-column: 1;
-  grid-row: 4;
-  align-self: end;
-  margin: 0;
-  padding: 14px 0 0;
-  border-top: 1px solid;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  max-width: 60ch;
-}
-.ps-card .ps-answer .ans-eyebrow {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0;
-}
-.ps-card .ps-answer .ans-eyebrow .ans-arrow {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  line-height: 1;
-}
-.ps-card .ps-answer .ans-eyebrow .ans-arrow svg { display: block; }
-.ps-card .ps-answer .ans-text {
-  font-size: 16px;
-  line-height: 1.45;
-  color: var(--n800);
-  font-weight: 500;
-  margin: 0;
-  letter-spacing: -0.005em;
-}
-.ps-card:nth-child(1) { z-index: 1; transform: translateY(0); }
-.ps-card:nth-child(2) { z-index: 2; }
-.ps-card:nth-child(3) { z-index: 3; }
-.ps-card:nth-child(4) { z-index: 4; }
-
-.ps-card .ps-eyebrow {
-  position: relative;
-  display: inline-block;
-  isolation: isolate;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em;
-  font-weight: 500;
-  color: var(--p700); margin: 0;
-  padding: 2px 0.28em 3px;
-  justify-self: start;
-  align-self: start;
-}
-.ps-card .ps-eyebrow::before {
-  content: '';
-  position: absolute;
-  inset: 0.18em -0.18em 0.04em -0.22em;
-  background: currentColor;
-  opacity: 0.32;
-  transform: skewX(-7deg) rotate(-0.5deg);
-  z-index: -1;
-  border-radius: 2px 4px 3px 5px / 4px 3px 5px 2px;
-}
-.ps-card h3 {
-  font-size: clamp(26px, 3.6vw, 40px);
-  line-height: 1.1; letter-spacing: -0.02em;
-  font-weight: 500; color: var(--n800);
-  margin: 6px 0 4px;
-  text-wrap: pretty;
-}
-.ps-card p.body {
-  font-size: 17px; line-height: 1.55; color: var(--n600);
-  margin: 0; max-width: 56ch;
-}
-.ps-card .ps-mode {
-  grid-column: 2;
-  grid-row: 1 / -1;
-  align-self: stretch;
-  justify-self: end;
-  margin: 0;
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: clamp(32px, 9vw, 72px);
-  line-height: 0.9;
-  letter-spacing: -0.035em;
-  text-transform: uppercase;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 4px 0;
-  position: relative;
-}
-.ps-card .ps-mode::after {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 -18px;
-  width: 1px;
-  background: currentColor;
-  opacity: 0.18;
-}
-
-@media (max-width: 760px) {
-  /* Cards pin under the header and stack as you scroll — the mobile echo
-     of the desktop page-stack, built on native position:sticky (no
-     scroll-jacking). Each card pins a little lower than the last so the
-     pile reads as a deck. */
-  .ps-scroll { height: auto !important; }
-  .ps-sticky { position: static; height: auto; padding: 0; overflow: visible; }
-  .ps-stage-wrap { padding: 0 16px; height: auto; display: block; }
-  .ps-stage { height: auto; max-width: 100%; display: block; }
-  .ps-card {
-    position: sticky;
-    top: 84px;
-    inset: auto;
-    transform: none !important;
-    margin-bottom: 22px;
-    padding: 24px 24px 22px;
-    border-radius: 14px;
-    column-gap: 14px;
-  }
-  .ps-card:nth-child(2) { top: 92px; }
-  .ps-card:nth-child(3) { top: 100px; }
-  .ps-card:nth-child(4) { top: 108px; }
-  .ps-card:last-child { margin-bottom: 0; }
-  .ps-card h3 { font-size: clamp(22px, 6.4vw, 30px); }
-  .ps-card p.body { font-size: 15px; line-height: 1.5; }
-}
-
-.ps-card[data-tone] { border-width: 1px; }
-.ps-card[data-tone="defend"]  { background: #FBF1DD; border-color: #EFD9A6; }
-.ps-card[data-tone="defend"]  .ps-eyebrow,
-.ps-card[data-tone="defend"]  .ps-mode,
-.ps-card[data-tone="defend"]  .ans-eyebrow { color: #8A5B0E; }
-.ps-card[data-tone="defend"]  .ps-eyebrow::before { background: #C68920; opacity: 0.40; }
-.ps-card[data-tone="defend"]  .ps-answer { border-top-color: rgba(198,137,32,0.30); }
-.ps-card[data-tone="exploit"] { background: #E0F1ED; border-color: #B8DDD2; }
-.ps-card[data-tone="exploit"] .ps-eyebrow,
-.ps-card[data-tone="exploit"] .ps-mode,
-.ps-card[data-tone="exploit"] .ans-eyebrow { color: #006A66; }
-.ps-card[data-tone="exploit"] .ps-eyebrow::before { background: #008A88; opacity: 0.30; }
-.ps-card[data-tone="exploit"] .ps-answer { border-top-color: rgba(0,138,136,0.30); }
-.ps-card[data-tone="explore"] { background: #ECE4FB; border-color: #D2C2F4; }
-.ps-card[data-tone="explore"] .ps-eyebrow,
-.ps-card[data-tone="explore"] .ps-mode,
-.ps-card[data-tone="explore"] .ans-eyebrow { color: #4F2EBF; }
-.ps-card[data-tone="explore"] .ps-eyebrow::before { background: #6940D6; opacity: 0.28; }
-.ps-card[data-tone="explore"] .ps-answer { border-top-color: rgba(105,64,214,0.28); }
-.ps-card[data-tone="plan"]    { background: #DAEBFB; border-color: #B1D2F2; }
-.ps-card[data-tone="plan"]    .ps-eyebrow,
-.ps-card[data-tone="plan"]    .ps-mode,
-.ps-card[data-tone="plan"]    .ans-eyebrow { color: #005DBD; }
-.ps-card[data-tone="plan"]    .ps-eyebrow::before { background: #0082E6; opacity: 0.30; }
-.ps-card[data-tone="plan"]    .ps-answer { border-top-color: rgba(0,130,230,0.30); }
-
-/* Tonal accent stripe on the left */
-.ps-card[data-tone]::before {
-  content: "";
-  position: absolute;
-  top: 28px; bottom: 28px;
-  left: 0;
-  width: 4px;
-  border-radius: 0 4px 4px 0;
-  background: currentColor;
-  opacity: 0;
-}
-.ps-card[data-tone="defend"]::before  { background: #C68920; opacity: 0.85; }
-.ps-card[data-tone="exploit"]::before { background: #008A88; opacity: 0.85; }
-.ps-card[data-tone="explore"]::before { background: #6940D6; opacity: 0.85; }
-.ps-card[data-tone="plan"]::before    { background: #0082E6; opacity: 0.85; }
-
-
-/* ═══════════════════════════════════════════════════════════════
-   HOW IT WORKS  ·  large flywheel
-   ═══════════════════════════════════════════════════════════════ */
-.hw-section { position: relative; overflow: hidden; }
-
-.hw-inner {
-  position: relative;
-  z-index: 1;
-}
-
-/* Big flywheel */
-.fw2-wrap {
-  position: relative;
-  width: 100%;
-  max-width: 820px;
-  aspect-ratio: 1;
-  margin: 0 auto;
-}
-.fw2-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
-
-.fw2-node {
-  position: absolute;
-  width: 22%; min-width: 170px;
-  transform: translate(-50%, -50%);
-}
-/* 5 nodes, centered at (50%, 50%), r = 40% */
-.fw2-n1 { top: 10%;   left: 50%; }
-.fw2-n2 { top: 33.8%; left: 88%; }
-.fw2-n3 { top: 86%;   left: 70.5%; }
-.fw2-n4 { top: 86%;   left: 29.5%; }
-.fw2-n5 { top: 33.8%; left: 12%; }
-
-.fw2-card {
-  background: #ffffff;
-  border: 1px solid var(--p200);
-  border-radius: 12px;
-  padding: 16px 18px;
-  transition: background 350ms ease-out, border-color 350ms ease-out, box-shadow 350ms ease-out, transform 350ms ease-out;
-  cursor: pointer;
-}
-.fw2-card:hover,
-.fw2-card.is-active {
-  background: var(--p700);
-  border-color: var(--p700);
-  box-shadow: 0 4px 16px rgba(0,93,189,0.28);
-  transform: translateY(-2px) scale(1.03);
-}
-.fw2-card:hover .fw2-num,
-.fw2-card:hover .fw2-title,
-.fw2-card:hover .fw2-body,
-.fw2-card.is-active .fw2-num,
-.fw2-card.is-active .fw2-title,
-.fw2-card.is-active .fw2-body { color: #ffffff; }
-.fw2-card:hover .fw2-num,
-.fw2-card.is-active .fw2-num { color: rgba(255,255,255,0.7); }
-.fw2-num { font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:0.1em; color:var(--p700); display:block; margin-bottom:6px; transition: color 350ms ease-out; }
-.fw2-title { font-size:14.5px; font-weight:500; color:var(--n800); line-height:1.35; margin-bottom:4px; transition: color 350ms ease-out; }
-.fw2-body { font-size:12.5px; color:var(--n500); line-height:1.5; transition: color 350ms ease-out; }
-
-.fw2-center {
-  position: absolute;
-  top: 50%; left: 50%;
-  transform: translate(-50%, -50%);
-  width: 26%; max-width: 220px;
-  text-align: center;
-  z-index: 1;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-}
-.fw2-center .ov-shell {
-  width: 100%;
-  aspect-ratio: 1;
-  display: flex; align-items: center; justify-content: center;
-  margin: 0 auto;
-  position: relative;
-}
-.fw2-center svg { width: 100%; height: 100%; display: block; }
-.fw2-center .center-cap {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
-  color: var(--p700);
-  margin-top: 10px;
-}
-
-/* Ring connecting the nodes */
-.fw2-ring {
-  stroke: var(--p200);
-  stroke-width: 1.5;
-  stroke-dasharray: 5 9;
-  fill: none;
-}
-.fw2-arrow-arc {
-  stroke: var(--p500);
-  stroke-width: 2;
-  fill: none;
-}
-
-/* The loop cue closes the timeline on mobile (hidden in the circle). */
-.fw2-loop { display: none; }
-
-/* Mobile flywheel — vertical timeline with the engine Ovatar on top,
-   steps connected by a rail, and an auto-cycling active step. */
-@media (max-width: 760px) {
-  .fw2-wrap { aspect-ratio: auto; max-width: 440px; margin: 0 auto; }
-  .fw2-svg { display: none; }
-
-  /* Engine Ovatar at the top of the timeline */
-  .fw2-center {
-    display: flex; position: static; transform: none;
-    width: 104px; max-width: 104px; margin: 0 auto;
-  }
-  .fw2-center::after {
-    content: ""; width: 2px; height: 22px; margin: 4px auto 0;
-    background: linear-gradient(var(--p200), var(--p400));
-  }
-
-  .fw2-node {
-    position: relative; left: auto; top: auto; transform: none;
-    width: 100%; min-width: 0;
-    margin: 0 0 22px; padding: 0;
-  }
-  /* Connector rail between consecutive steps */
-  .fw2-node:not(:last-of-type)::after {
-    content: ""; position: absolute; left: 50%; bottom: -22px;
-    width: 2px; height: 22px; background: var(--p200); transform: translateX(-50%);
-  }
-  .fw2-card { padding: 16px 18px; }
-
-  /* Closing loop cue — the wheel keeps turning */
-  .fw2-loop {
-    display: inline-flex; align-items: center; gap: 8px;
-    margin: 6px auto 0;
-    padding: 8px 16px;
-    border: 1px dashed var(--p200);
-    border-radius: 999px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--p700);
-  }
-  .fw2-loop-wrap { display: flex; justify-content: center; }
-}
-
-/* The strategic formula follows the hero, reading across or down. */
-.strategy-formula { scroll-margin-top: 88px; }
-.formula-inner { padding-top: 64px; padding-bottom: 64px; }
-.formula-grid { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; gap: 20px; align-items: start; }
-.formula-term { min-width: 0; }
-.formula-term h3 { font-size: clamp(21px, 2.2vw, 28px); line-height: 1.2; margin: 0 0 16px; }
-.formula-term p { font-size: 15px; line-height: 1.65; color: var(--n600); margin: 0; }
-.formula-operator { font-size: 28px; line-height: 1.2; color: var(--p700); font-weight: 400; }
-.formula-result h3 { color: var(--p700); }
-.session-expertise { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--n200); display: grid; grid-template-columns: 1fr 2fr; gap: 32px; }
-.session-expertise h3 { font-size: 23px; line-height: 1.3; margin: 0; max-width: 24ch; }
-.session-expertise p { font-size: 16px; line-height: 1.7; color: var(--n600); margin: 0; max-width: 68ch; }
-@media (max-width: 900px) {
-  .formula-grid { grid-template-columns: 32px 1fr; gap: 20px 12px; }
-  .formula-term:first-child { grid-column: 2; }
-  .formula-term h3 { margin-bottom: 8px; }
-  .formula-operator { grid-column: 1; }
-  .formula-result { padding-top: 4px; }
-  .session-expertise { grid-template-columns: 1fr; gap: 16px; }
-}
-</style>
+<meta name="twitter:title" content="Strapivo. Your strategy. Last updated just now.">
+<meta name="twitter:description" content="Strapivo checks the news against the strategy you approved, every week. Your team decides what to do about it, and every decision is kept with who approved it.">
+<meta name="twitter:image" content="https://www.strapivo.com/assets/strapivo-social.jpg">
+<meta name="twitter:image:alt" content="Strapivo. Your strategy. Last updated just now.">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
+<link rel="stylesheet" href="/sketchbook/ink.css">
+<link rel="stylesheet" href="/sketchbook/home.css">
+<script defer src="/sketchbook/modal.js"></script>
+<script defer src="/consent.js"></script>
+<script defer src="/sketchbook/ink.js"></script>
+<script defer src="/sketchbook/plans.js"></script>
+<script defer src="/sketchbook/cases.js"></script>
+<script defer src="/sketchbook/hero.js"></script>
+<script defer src="/sketchbook/home.js"></script>
 </head>
-
 <body>
-<a href="#main" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" onfocus="this.style.cssText='position:fixed;top:12px;left:12px;z-index:9999;background:#141B24;color:#F6F9FB;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;'">Skip to content</a>
-
-<!-- ═══════════════════════════════════════════════════════════
-     NAV  —  logo left · primary CTA and sign-in right
-     ═══════════════════════════════════════════════════════════ -->
-<header class="site-header">
-  <div class="pw" style="display:flex; align-items:center; justify-content:space-between; padding-top:14px; padding-bottom:14px;">
-    <a href="/" aria-label="Strapivo home" style="display:flex; align-items:center; text-decoration:none;">
-      <img src="assets/logo/strategy-primary-azure.svg" alt="Strapivo" style="height:28px; width:auto; display:block;">
-    </a>
-    <nav class="nav-actions" aria-label="Account and access">
-      <a href="#access" class="btn btn-primary sm">Request early access</a>
-      <a href="https://strapivo.app" class="btn btn-secondary">Sign in</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero" id="hero">
+  <canvas aria-hidden="true"></canvas>
+  <header class="top wrap">
+    <a class="logo" href="/" aria-label="Strapivo home"><img src="/sketchbook/assets/strapivo.svg" alt="Strapivo" width="115" height="29"></a>
+    <nav aria-label="Main">
+      <a class="hide-s" href="#vivo">Product</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/about">About</a>
+      <a href="https://strapivo.app">Sign in</a>
+      <button type="button" class="btn hide-s" data-modal-plan="General conversation">Start a conversation</button>
     </nav>
-  </div>
-</header>
-
-<main id="main">
-
-<!-- ═══════════════════════════════════════════════════════════
-     01 · HERO  ·  Sky variant
-     Ovatar (soundwave) replaces plain pulse ring.
-     H1 locked. Subtitle + self-selection line updated.
-     ═══════════════════════════════════════════════════════════ -->
-<section id="hero" class="s-sky s-div-sky" style="overflow:hidden;">
-  <div class="pw hero-grid" style="padding-top:80px; padding-bottom:96px;">
-
-    <!-- Left: copy -->
-    <div style="max-width:600px;">
-      <span class="ey" data-edit="hero.eyebrow">Strategic intelligence platform</span>
-      <h1 data-edit="hero.h1" style="font-size:clamp(42px,7.5vw,84px); line-height:1.02; letter-spacing:-0.025em; font-weight:500; color:var(--n800); margin:0 0 24px; text-wrap:pretty;">
-        Strategy has a home now.
-      </h1>
-      <p data-edit="hero.subtitle" style="font-size:clamp(16px,2vw,19px); line-height:1.6; color:var(--n600); max-width:52ch; margin:0 0 32px;">
-        Bring your judgment. Strapivo brings the intelligence. The more you use it, the <span class="hl">sharper your strategy gets</span>.
-      </p>
-      <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:20px;">
-        <a href="#access" class="btn btn-primary">Request early access</a>
+  </header>
+  <main id="main" class="wrap hero-in">
+    <div class="hero-t">
+      <h1>Your strategy.</h1>
+      <p class="upd"><i class="live" aria-hidden="true"></i><span>Last updated <span class="az nw" data-ink="under" data-w="4.4" data-c="#006FD1">just now.</span></span></p>
+      <p class="sub">Strapivo checks thousands of sources against the strategy you approved. Once a week, your team looks at what matters and decides what to do about it.</p>
+      <div class="acts">
+        <button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button>
+        <a class="btn line" data-ink="box" data-w="2" href="/pricing">See pricing</a>
       </div>
-      <p data-edit="hero.tagline" style="font-size:13px; color:var(--n500); font-family:'JetBrains Mono',monospace; letter-spacing:0.04em; line-height:1.5;">
-        Built for the person accountable for the direction of a business.
-      </p>
+      <!-- The walkthrough video. Put its address in data-video: an .mp4 or .webm file, or an embed link from a video host.
+           While data-video is empty, the dialog shows a "coming soon" frame. -->
+      <button type="button" class="chip scene" id="chip" data-video="" aria-haspopup="dialog"><span class="play" aria-hidden="true"></span>Watch 2-min walkthrough</button>
     </div>
-
-    <!-- Right: Ovatar (soundwave) + live-output card (desktop only) -->
-    <div class="hero-right" style="position:relative;">
-
-      <!-- Ovatar: the agentic persona of Strapivo — alive, listening -->
-      <svg id="hero-ovatar" viewBox="0 0 100 100" fill="none" role="img"
-           aria-label="Strapivo Ovatar, the agentic intelligence, listening"
-           xmlns="http://www.w3.org/2000/svg"
-           style="color:var(--p700); z-index:0; pointer-events:none;">
-        <g data-ov-waves transform="translate(50 50)"></g>
-      </svg>
-
-      <!-- Live output card -->
-      <aside style="position:relative; z-index:1; background:#ffffff; border:1px solid var(--p200); border-radius:12px; padding:24px; box-shadow:0 1px 2px rgba(5,12,20,.04),0 8px 24px rgba(5,12,20,.06);" aria-hidden="true">
-        <p style="font-family:'JetBrains Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--p700); margin-bottom:16px; display:flex; align-items:center; gap:8px;">
-          <svg viewBox="0 0 100 100" overflow="visible" aria-hidden="true" style="width:10px;height:10px;flex-shrink:0;color:var(--p500);">
-            <circle class="pulse-out" cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="6"/>
-            <circle cx="50" cy="50" r="22" fill="currentColor"/>
-          </svg>
-          First strategy session · live output
-        </p>
-        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;">
-          <li style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--n100);padding:10px 0;font-size:13px;">
-            <span style="color:var(--n700);">Business Model Canvas</span>
-            <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--p700);">Drafted · 4 min</span>
-          </li>
-          <li style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--n100);padding:10px 0;font-size:13px;">
-            <span style="color:var(--n700);">Competitive landscape</span>
-            <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--p700);">Mapped · 5 players</span>
-          </li>
-          <li style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--n100);padding:10px 0;font-size:13px;">
-            <span style="color:var(--n700);">Environment signals</span>
-            <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--p700);display:inline-flex;align-items:center;gap:5px;">
-              <svg viewBox="0 0 100 100" overflow="visible" aria-hidden="true" style="width:9px;height:9px;flex-shrink:0;color:var(--p500);">
-                <circle class="pulse-out" cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="6"/>
-                <circle cx="50" cy="50" r="26" fill="currentColor"/>
-              </svg>
-              Live · 4,200 sources
-            </span>
-          </li>
-          <li style="display:flex;align-items:center;justify-content:space-between;padding:10px 0 0;font-size:13px;">
-            <span style="color:var(--n700);">Action plan</span>
-            <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--p700);">30/60/90 · 3 cards</span>
-          </li>
-        </ul>
-        <p style="font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:0.06em;color:var(--n400);margin-top:16px;">Aurelia Coffee Co. · strategy session #1</p>
-      </aside>
+    <div class="hero-r">
+      <div class="hring" data-vivo data-draw></div>
+      <p class="hand n1 show">thousands of sources</p>
+      <p class="hand n2 show">your approved<br>strategy</p>
+      <div class="scene notes" id="notes"></div>
     </div>
+  </main>
+</div>
 
+<section class="wrap trust" aria-label="Trusted by">
+  <h2><span class="u" data-w="2.2">Trusted by</span></h2>
+  <div class="logos">
+    <ul>
+      <li style="--w:113"><img src="/sketchbook/assets/logos/l00.png" alt="LEGO" width="480" height="216"></li>
+      <li style="--w:176"><img src="/sketchbook/assets/logos/l01.png" alt="Nespresso" width="322" height="59"></li>
+      <li style="--w:190"><img src="/sketchbook/assets/logos/l02.png" alt="The University of British Columbia (UBC)" width="323" height="68"></li>
+      <li style="--w:98"><img src="/sketchbook/assets/logos/l03.png" alt="stc" width="236" height="118"></li>
+      <li style="--w:176"><img src="/sketchbook/assets/logos/l04.png" alt="Strategyzer" width="323" height="52"></li>
+      <li style="--w:112"><img src="/sketchbook/assets/logos/l05.png" alt="IMD" width="275" height="101"></li>
+    </ul>
+    <ul>
+      <li style="--w:161"><img src="/sketchbook/assets/logos/l06.png" alt="Survitec" width="315" height="87"></li>
+      <li style="--w:172"><img src="/sketchbook/assets/logos/l07.png" alt="Sanovo Technology Group" width="323" height="73"></li>
+      <li style="--w:176"><img src="/sketchbook/assets/logos/l08.png" alt="Laurastar" width="323" height="50"></li>
+      <li style="--w:112"><img src="/sketchbook/assets/logos/l09.png" alt="Lorenz" width="246" height="112"></li>
+      <li style="--w:64"><img src="/sketchbook/assets/logos/l10.png" alt="OneCare Group" width="148" height="150"></li>
+      <li style="--w:124"><img src="/sketchbook/assets/logos/l11.png" alt="Alumeco" width="239" height="113"></li>
+    </ul>
+    <ul>
+      <li style="--w:176"><img src="/sketchbook/assets/logos/l12.png" alt="QleanAir" width="323" height="61"></li>
+      <li style="--w:116"><img src="/sketchbook/assets/logos/l13.png" alt="BSM" width="286" height="97"></li>
+      <li style="--w:158"><img src="/sketchbook/assets/logos/l14.png" alt="Ramseyer" width="323" height="56"></li>
+      <li style="--w:123"><img src="/sketchbook/assets/logos/l15.png" alt="Copenhagen Changery" width="236" height="117"></li>
+      <li style="--w:131"><img src="/sketchbook/assets/logos/l16.png" alt="Nordic Powergroup" width="267" height="104"></li>
+    </ul>
   </div>
 </section>
 
-
-<!-- ═══════════════════════════════════════════════════════════
-     THE STRATEGIC FORMULA
-     ═══════════════════════════════════════════════════════════ -->
-<section id="strategic-formula" class="strategy-formula s-white s-div" aria-labelledby="formula-heading">
-  <div class="pw formula-inner">
-    <h2 id="formula-heading" class="ey" data-edit="formula.eyebrow">The formula for your unfair advantage</h2>
-    <div class="formula-grid">
-      <div class="formula-term">
-        <h3 data-edit="formula.memory.title">Strategic memory</h3>
-        <p data-edit="formula.memory.body">Your business model, priorities, and decisions, validated by you and carried forward.</p>
-      </div>
-      <span class="formula-operator" aria-label="plus">+</span>
-      <div class="formula-term">
-        <h3 data-edit="formula.intelligence.title">Market intelligence</h3>
-        <p data-edit="formula.intelligence.body">Signals from outside your company, interpreted against your strategy.</p>
-      </div>
-      <span class="formula-operator" aria-label="plus">+</span>
-      <div class="formula-term">
-        <h3 data-edit="formula.sessions.title">Strategic sessions</h3>
-        <p data-edit="formula.sessions.body">Where the two meet your judgment, turning context into decisions.</p>
-      </div>
-      <span class="formula-operator" aria-label="equals">=</span>
-      <div class="formula-term formula-result">
-        <h3 data-edit="formula.result.title">Unfair advantage</h3>
-        <p data-edit="formula.result.body">Decisions grounded in what makes your business yours.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════
-     02 · THE SESSION
-     Real product screenshot inside a browser frame, with an animated
-     Ovatar overlayed on top of the static one.
-     ═══════════════════════════════════════════════════════════ -->
-<section id="session" class="s-white s-div">
-  <div class="pw" style="padding-top:80px; padding-bottom:96px;">
-
-    <span class="ey" data-edit="session.eyebrow">The strategy session</span>
-    <h2 class="sh" data-edit="session.h2" style="max-width:34ch; margin-bottom:20px;">
-      Ask. It already knows your business. <span class="hl">Every session makes it sharper</span>.
-    </h2>
-    <p data-edit="session.body" style="font-size:17px;line-height:1.6;color:var(--n600);max-width:60ch;margin:0 0 48px;">Open a strategy session. The intelligence is already there: your business model, your strategic environment, your competitive landscape, every decision you've made before.</p>
-
-    <!-- Beat 1: The conversation — UI as you actually see it -->
+<section class="sec wrap prob">
+  <div class="prob-g">
     <div>
-      <div id="session-beat1" class="sf-wrap">
-        <!-- screenshot injected by session-ui.js -->
-      </div>
+      <h2>You review your strategy once a year. The world moves <span class="u">every day.</span></h2>
+      <p class="sub">Say a rival changes its offer in week 9. Wait for the annual review, and you'll get to it 43 weeks later. Meet every week, and you'll get to it that Thursday.</p>
     </div>
+    <div class="scene easel" id="easel" role="img" aria-label="A flipchart with this year's strategy on it, crossed out because it is out of date"></div>
+  </div>
+  <div class="scene year" id="year" role="img" aria-label="A year drawn as 52 weeks. A rival changes its offer in week 9. The annual review is in week 52, 43 weeks later. A weekly session picks it up the same week."></div>
+</section>
 
-    <div class="session-expertise">
-      <h3 data-edit="session.expertise.title">Built on business-model design expertise.</h3>
-      <p data-edit="session.expertise.body">Grounded in the Business Model Canvas and decades of strategic practice. Apply different practitioner perspectives to your own business, while keeping your approved strategic memory at the centre.</p>
-    </div>
-
+<section class="sec wrap pick" id="dynamic">
+  <h2>See <span class="u">Strapivo Dynamic Strategy</span> run for a company like yours.</h2>
+  <p class="sub">Pick an industry and follow one week of strategy through the rest of this page.</p>
+  <div class="pills" role="group" aria-label="Pick an industry">
+    <button type="button" class="pill" data-pick="generic" aria-pressed="true">Any company</button>
+    <button type="button" class="pill" data-pick="telecom" aria-pressed="false">Telecom</button>
+    <button type="button" class="pill" data-pick="manufacturing" aria-pressed="false">Industrial B2B manufacturing</button>
+    <button type="button" class="pill" data-pick="retail" aria-pressed="false">Consumer brand / Retail B2C</button>
+    <button type="button" class="pill" data-pick="maritime" aria-pressed="false">Maritime and shipping</button>
+    <button type="button" class="pill" data-pick="financial" aria-pressed="false">Financial services</button>
+  </div>
+  <p class="vh" id="said" role="status"></p>
+  <div class="goal" id="goal" data-ink="sheet shade">
+    <p class="mono">The Ambition</p>
+    <p class="hand" data-case="ambition">By 2030, earn half of our profit from service contracts.</p>
   </div>
 </section>
 
+<section class="sec wrap viv" id="vivo">
+  <div class="viv-t">
+    <h2>Vivo checks the news against <span class="u">your approved strategy.</span></h2>
+    <p class="sub">Vivo is your sparring partner, the agent that knows your company better than anyone else. It reads thousands of sources every day and brings you the few that matter.</p>
+  </div>
+  <div class="scene field" id="field">
+    <div class="vring" data-vivo data-draw></div>
+    <div class="amb show"><span>Ambition</span><p data-case="ambition">By 2030, earn half of our profit from service contracts.</p></div>
+    <div class="in i1 show"><p class="hand">Your business model</p><p data-case="model">Equipment sales and service contracts</p></div>
+    <div class="in i2 show"><p class="hand">Your success criteria</p><p data-case="criteria">Grow service contracts by 15% a year</p></div>
+    <div class="in i3 show"><p class="hand">Your portfolio</p><p data-case="portfolio">Equipment, spare parts and service</p></div>
+    <div class="in i4 show"><p class="hand">Your alerts</p><p data-case="alerts">Rival offers, material costs, EU rules</p></div>
+  </div>
+</section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     02b · PULL QUOTE  ·  its own slim band, paper surface
-     ═══════════════════════════════════════════════════════════ -->
-<section id="quote" class="quote-band on-dark">
-  <div class="pw">
-    <div class="quote-inner">
-      <div class="quote-mark" aria-hidden="true">&ldquo;</div>
-      <p class="quote-text" data-edit="quote.text">You lose credibility not when you&rsquo;re wrong, but when you&rsquo;re uninformed.</p>
+<section class="sec wrap inbox">
+  <div class="inbox-h">
+    <div>
+      <h2>New signals wait in your inbox until <span class="u">your team sorts them.</span></h2>
+      <p class="sub">Vivo bins the noise first. Your team sorts the rest: signals worth watching go to the Radar, and topics that need a decision go to Thursday's agenda.</p>
+    </div>
+    <div class="scene bin" id="bin" role="img" aria-label="A waste paper basket full of noise that Vivo has screened out"></div>
+  </div>
+  <div class="trays">
+    <article><div class="scene tray"><div class="slip show"><i class="dot"></i><p data-case="in1">Rival offers free remote monitoring with every contract</p></div></div>
+      <h3 class="az">Needs a decision</h3><p>It goes on Thursday's agenda, linked to the part of your strategy it affects.</p><p class="hand az" data-case="in1n">touches: 15% more service contracts</p></article>
+    <article><div class="scene tray"><div class="slip show"><p data-case="in2">New EU rule: old equipment must be replaced sooner</p></div></div>
+      <h3 class="az">Relevant</h3><p>It goes to the Radar, where anyone on your team can open the source and read it.</p><p class="hand az" data-case="in2n">touches: equipment and service</p></article>
+    <article class="noise"><div class="scene tray"><div class="slip show"><p data-case="in3">Football club finds a new sponsor</p></div></div>
+      <h3>Noise</h3><p>Vivo binned it. If you disagree, you can bring it back.</p><p class="hand" data-case="in3n">nothing to do with your strategy</p></article>
+  </div>
+</section>
+
+<section class="sec wrap mc" id="mission">
+  <div class="mc-h">
+    <div>
+      <h2>Everything moving on your strategy, <span class="u">in one view.</span></h2>
+      <p class="sub">Start each day knowing what changed, what needs you and what's on track.</p>
+    </div>
+    <p class="hand az mc-note">Tuesday's briefing</p>
+  </div>
+  <div class="mc-win" data-ink="sheet shade" data-w="2.6">
+    <div class="mc-top">
+      <div><p class="mc-t"><b>Mission Control</b><span class="mono">Tuesday 6 April 2027</span></p><p class="mc-b" data-case="mcline">Good morning. A rival's new offer puts your service contract target at risk.</p></div>
+      <p class="mc-acts"><span class="mc-a">Ask the team</span><span class="mc-btn">Schedule session</span></p>
+    </div>
+    <div class="mc-g">
+      <div class="mc-p mc-rad" data-ink="sheet" data-w="1.5" data-c="#647582">
+        <div class="mc-sp"><h3>Radar</h3><span class="mc-a">Open Radar →</span></div>
+        <p class="mc-chips"><span>C-PESTEL</span><span>Business model</span><span>Success criteria</span><span>Square</span></p>
+        <svg class="mc-radar" viewBox="-230 -187 460 365" role="img" aria-label="17 signals. Competitive has five, including one urgent alert. Political and Economic each have two, Social one, Technological four, Environmental zero and Legal three."><defs><pattern id="mc-hatch" width="4" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0L1.3 6" stroke="#0059ab" stroke-width="1.4"/></pattern><linearGradient id="mc-split"><stop offset="50%" stop-color="#D2452F"/><stop offset="50%" stop-color="#006FD1"/></linearGradient></defs><circle r="154" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="154.65" ry="153.6" stroke="#637688" opacity=".32" fill="none"/><circle r="143.22" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="143.87" ry="142.82" stroke="#637688" opacity=".32" fill="none"/><circle r="107.8" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="108.45" ry="107.39" stroke="#637688" opacity=".32" fill="none"/><circle r="67.76" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="68.41" ry="67.36" stroke="#637688" opacity=".32" fill="none"/><circle r="27.72" fill="#006fd1" fill-opacity=".034" stroke="#849aae" stroke-width=".92"/><ellipse rx="28.36" ry="27.32" stroke="#637688" opacity=".32" fill="none"/><path d="M0 0 L66.82 -138.75" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-63.23 -134.37 A148.5 148.5 0 0 1 63.23 -134.37" stroke-width="11" opacity="0.84"/><path d="M-65.40 -138.98 A153.6 153.6 0 0 1 65.40 -138.98" opacity="0.95" stroke-width="2.5"/><path d="M-63.23 -134.37 A148.5 148.5 0 0 1 63.23 -134.37" stroke="url(#mc-hatch)" stroke-width="11" opacity="0.8"/></g><text x="0" y="-166" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Competitive</text><path d="M0 0 L150.14 -34.27" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M66.96 -135.90 A151.5 151.5 0 0 1 147.39 -35.04" stroke-width="5" opacity="0.45"/><path d="M67.88 -137.79 A153.6 153.6 0 0 1 149.44 -35.52" opacity="0.5" stroke-width="1.42"/><path d="M66.96 -135.90 A151.5 151.5 0 0 1 147.39 -35.04" stroke="url(#mc-hatch)" stroke-width="5" opacity="0.32"/></g><text x="139" y="-108" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Political</text><path d="M0 0 L120.40 96.02" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M148.00 -32.38 A151.5 151.5 0 0 1 119.29 93.39" stroke-width="5" opacity="0.45"/><path d="M150.05 -32.83 A153.6 153.6 0 0 1 120.94 94.69" opacity="0.5" stroke-width="1.42"/><path d="M148.00 -32.38 A151.5 151.5 0 0 1 119.29 93.39" stroke="url(#mc-hatch)" stroke-width="5" opacity="0.32"/></g><text x="188" y="44" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Economic</text><path d="M0 0 L0.00 154.00" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M118.76 96.46 A153.0 153.0 0 0 1 1.37 152.99" stroke-width="2" opacity="0.24"/><path d="M119.22 96.84 A153.6 153.6 0 0 1 1.38 153.59" opacity="0.35" stroke-width="1.06"/><path d="M118.76 96.46 A153.0 153.0 0 0 1 1.37 152.99" stroke="url(#mc-hatch)" stroke-width="2" opacity="0.16"/></g><text x="82" y="159" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Social</text><path d="M0 0 L-120.40 96.02" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-1.34 148.99 A149.0 149.0 0 0 1 -115.65 93.94" stroke-width="10" opacity="0.72"/><path d="M-1.38 153.59 A153.6 153.6 0 0 1 -119.22 96.84" opacity="0.8" stroke-width="2.13"/><path d="M-1.34 148.99 A149.0 149.0 0 0 1 -115.65 93.94" stroke="url(#mc-hatch)" stroke-width="10" opacity="0.64"/></g><text x="-86" y="159" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Technological</text><path d="M0 0 L-150.14 -34.27" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-120.90 94.66 A153.55 153.55 0 0 1 -150.00 -32.82" stroke-width="0.9" opacity="0.12"/><path d="M-120.94 94.69 A153.6 153.6 0 0 1 -150.05 -32.83" opacity="0.2" stroke-width="0.7"/><path d="M-120.90 94.66 A153.55 153.55 0 0 1 -150.00 -32.82" stroke="url(#mc-hatch)" stroke-width="0.9" opacity="0.0"/></g><text x="-174" y="102" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Environmental</text><path d="M0 0 L-66.82 -138.75" stroke="#8ca1b3"/><g fill="none" stroke="#006FD1" stroke-linecap="round"><path d="M-145.93 -34.69 A150.0 150.0 0 0 1 -66.29 -134.56" stroke-width="8" opacity="0.62"/><path d="M-149.44 -35.52 A153.6 153.6 0 0 1 -67.88 -137.79" opacity="0.64" stroke-width="1.78"/><path d="M-145.93 -34.69 A150.0 150.0 0 0 1 -66.29 -134.56" stroke="url(#mc-hatch)" stroke-width="8" opacity="0.48"/></g><text x="-137" y="-108" text-anchor="middle" fill="#24394b" font-size="12.2" font-weight="550">Legal</text><circle cx="0" transform="translate(0.00 -119.00)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-24.36 -82.48)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(20.59 -77.30)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(-10.04 -47.96)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-36.83 -124.67)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(71.93 -57.36)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(110.85 -50.95)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(124.00 1.11)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(46.44 23.40)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(37.75 78.38)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(-20.71 120.23)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(-52.16 74.57)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(-7.71 14.02)" r="6.3" stroke="white" stroke-width="1.6" fill="#006FD1"/><circle cx="0" transform="translate(-83.35 97.15)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-76.09 -40.07)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><circle cx="0" transform="translate(-81.75 -91.90)" r="6.3" stroke="white" stroke-width="1.6" fill="url(#mc-split)"/><circle cx="0" transform="translate(-34.91 -37.18)" r="6.3" stroke="white" stroke-width="1.6" fill="#D2452F"/><g fill="none" stroke="#D2452F" transform="translate(0 -119)"><circle r="10"/><circle r="14" stroke-width="1.8" opacity=".7"/><g transform="translate(24 0)"><path d="M-8 5 Q-5 2 -5 -3 Q-5 -8 0 -8 Q5 -8 5 -3 Q5 2 8 5Z M-2 7 Q0 11 2 7 M0 -10 V-8" fill="#fff" stroke="#172531" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g><circle transform="translate(82.76 35.37)" r="5" stroke="#D2452F" stroke-width="2" fill="white"/><circle transform="translate(-51.59 -73.75)" r="5" stroke="#006fd1" stroke-width="2" fill="white"/></svg>
+        <p class="mc-rings"><b>Outside in</b> Watching → Relevant → Decided → Acted on</p>
+        <p class="mc-leg"><span><i class="mc-d"></i>Threat</span><span><i class="mc-d bl"></i>Opportunity</span><span><i class="mc-d bo"></i>Both</span><span><i class="mc-d ec"></i>Echo</span><span><svg class="mc-bell" width="20" height="22" viewBox="-10 -11 20 22" aria-hidden="true"><path d="M-8 5 Q-5 2 -5 -3 Q-5 -8 0 -8 Q5 -8 5 -3 Q5 2 8 5Z M-2 7 Q0 11 2 7 M0 -10 V-8" fill="#fff" stroke="#0A0A0A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Alert</span></p>
+        <p class="mc-sum"><b>17 Spotted · <mark>1 urgent</mark> · 3 in Matters most</b></p>
+      </div>
+      <div class="mc-col">
+        <div class="mc-p" data-ink="sheet" data-w="1.5" data-c="#647582">
+          <div class="mc-sp"><h3>Needs you</h3><span class="mc-s">4 open</span></div>
+          <ul class="mc-q">
+            <li><svg class="mc-bell" width="20" height="22" viewBox="-10 -11 20 22" aria-hidden="true"><path d="M-8 5 Q-5 2 -5 -3 Q-5 -8 0 -8 Q5 -8 5 -3 Q5 2 8 5Z M-2 7 Q0 11 2 7 M0 -10 V-8" fill="#fff" stroke="#0A0A0A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b data-case="mc1">Rival offers free remote monitoring</b><small>Urgent · Competitive alert</small></div><span class="mc-a">Review alert →</span></li>
+            <li><i class="mc-d bl"></i><div data-case="mc2">Service pilot budget · €12,000</div><span class="mc-a">Approve →</span></li>
+            <li><i class="hand az">?</i><div data-case="mc3">Should the pilot include dealers?</div><span class="mc-a">Answer →</span></li>
+            <li><i class="mc-d bo"></i><div data-case="mc4">Operations added two supplier quotes</div><span class="mc-a">Read update →</span></li>
+          </ul>
+        </div>
+        <div class="mc-p mc-ses" data-ink="sheet" data-w="1.5" data-c="#647582">
+          <div><h3>Thursday's session</h3><p><b>8 April · 09:00 · 3 topics</b></p></div>
+          <p><span class="mc-pill">Agenda drafted</span><span class="mc-a">View agenda →</span></p>
+        </div>
+        <div class="mc-p" data-ink="sheet" data-w="1.5" data-c="#647582">
+          <div class="mc-sp"><h3>Success criteria</h3><span class="mc-s">2 updates to review</span></div>
+          <ul class="mc-k">
+            <li><span data-case="k1">Service contracts +15%</span><span><i class="mc-d am"></i>Watch</span></li>
+            <li><span data-case="k2">Renewal rate 90%</span><span><i class="mc-d gr"></i>On track</span></li>
+            <li><span data-case="k3">Parts margin 25%</span><span><i class="mc-d"></i>At risk</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mc-bar">
+      <b>Recent decisions</b>
+      <p><span class="mc-a">SDS-2027-013</span><span data-case="r1">Look again at the dealer trial in May</span></p>
+      <p><span class="mc-a">SDS-2027-012</span><span data-case="r2">Keep parts prices flat</span></p>
+      <span class="hand az mc-ok">✓ Confirmed</span>
     </div>
   </div>
 </section>
 
-
-<!-- ═══════════════════════════════════════════════════════════
-     03 · THE PROBLEM
-     Page-stack scroll. The section pins to the viewport while
-     the user scrolls through 4 stacked cards.
-     ═══════════════════════════════════════════════════════════ -->
-<section id="problem" class="s-sky s-div">
-  <div class="pw" style="padding-top:96px; padding-bottom:32px;">
-    <div style="max-width:62ch; margin-bottom:8px;">
-      <span class="ey" data-edit="problem.eyebrow">The problem</span>
-      <h2 class="sh" data-edit="problem.h2" style="margin-bottom:20px;">
-        Every other solution <span class="hl">starts from scratch</span>.
-      </h2>
-      <p data-edit="problem.body" style="font-size:17px;line-height:1.6;color:var(--n600);max-width:56ch;margin:0 0 14px;">
-        Generic AI doesn&rsquo;t know your business model, your last board decision, or which competitor just moved. A consultant&rsquo;s report is out of date before it&rsquo;s delivered. A deck doesn&rsquo;t update itself. Every time you need an answer, you start over.
-      </p>
-      <p data-edit="problem.subtext" style="font-size:15px;line-height:1.55;color:var(--n500);max-width:56ch;margin:0;">
-        Four moments. Every one of them starts the same way: from nothing.
-      </p>
-    </div>
+<section class="sec wrap agenda" id="agenda">
+  <div class="mid">
+    <h2>A dynamic strategy needs a <span class="u">dynamic agenda.</span></h2>
+    <p class="sub">Through the week, open items, signals from the Radar and team updates flow onto Thursday's board before anyone sits down.</p>
   </div>
-
-  <!-- Page-stack scroll (default sticky layout) -->
-  <div id="problem-sticky" class="ps-scroll">
-    <div class="ps-sticky">
-      <div class="ps-stage-wrap">
-
-        <div class="ps-stage" data-ps-stage>
-          <article class="ps-card" data-idx="0" data-tone="defend">
-            <p class="ps-eyebrow">Something is under threat</p>
-            <h3 data-edit="problem.card1.h3">A competitor moves at the worst moment.</h3>
-            <p class="body" data-edit="problem.card1.body">You need an answer before the board meeting. You open a blank chat. The model doesn&rsquo;t know your market, your last decision, or what&rsquo;s actually at stake.</p>
-            <div class="ps-answer">
-              <p class="ans-eyebrow"><span class="ans-arrow" aria-hidden="true"><svg viewBox="0 0 100 100" style="width:14px;height:14px;display:block;"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="9"></circle></svg></span> With Strapivo</p>
-              <p class="ans-text" data-edit="problem.card1.answer">Your radar already saw the move. Open a strategy session and the response comes back board-ready, with your market and your last decision already in context.</p>
-            </div>
-            <p class="ps-mode">Defend</p>
-          </article>
-
-          <article class="ps-card" data-idx="1" data-tone="exploit">
-            <p class="ps-eyebrow">Something is working</p>
-            <h3 data-edit="problem.card2.h3">You have a winning product in one region.</h3>
-            <p class="body" data-edit="problem.card2.body">Scaling it means rebuilding the thinking from scratch again. The reasoning that won the first market lives in a deck nobody reads anymore.</p>
-            <div class="ps-answer">
-              <p class="ans-eyebrow"><span class="ans-arrow" aria-hidden="true"><svg viewBox="0 0 100 100" style="width:14px;height:14px;display:block;"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="9"></circle></svg></span> With Strapivo</p>
-              <p class="ans-text" data-edit="problem.card2.answer">The reasoning that won the first market is already loaded. Strapivo maps it onto the next one, and tells you where the model bends.</p>
-            </div>
-            <p class="ps-mode">Exploit</p>
-          </article>
-
-          <article class="ps-card" data-idx="2" data-tone="explore">
-            <p class="ps-eyebrow">Something is new</p>
-            <h3 data-edit="problem.card3.h3">A new market is on the table.</h3>
-            <p class="body" data-edit="problem.card3.body">Two options. Neither has a home. The analysis starts from a blank page, with no memory of what you ruled out last quarter and why.</p>
-            <div class="ps-answer">
-              <p class="ans-eyebrow"><span class="ans-arrow" aria-hidden="true"><svg viewBox="0 0 100 100" style="width:14px;height:14px;display:block;"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="9"></circle></svg></span> With Strapivo</p>
-              <p class="ans-text" data-edit="problem.card3.answer">Your strategy room remembers what you ruled out last quarter, and why. New options inherit that judgment instead of re-litigating it.</p>
-            </div>
-            <p class="ps-mode">Explore</p>
-          </article>
-
-          <article class="ps-card" data-idx="3" data-tone="plan">
-            <p class="ps-eyebrow">The board wants a plan</p>
-            <h3 data-edit="problem.card4.h3">3-year growth plan. Six weeks.</h3>
-            <p class="body" data-edit="problem.card4.body">Every decision you&rsquo;ve made scattered across ten documents. Every assumption from the last cycle re-litigated. No system has been carrying any of this with you.</p>
-            <div class="ps-answer">
-              <p class="ans-eyebrow"><span class="ans-arrow" data-comment-anchor="0b9af342ab-span" aria-hidden="true"><svg viewBox="0 0 100 100" style="width:14px;height:14px;display:block;"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="9"></circle></svg></span> With Strapivo</p>
-              <p class="ans-text" data-edit="problem.card4.answer">Every decision you&rsquo;ve made is already carried forward. The plan compounds from there, instead of starting from a blank page.</p>
-            </div>
-            <p class="ps-mode">Plan</p>
-          </article>
-        </div>
-
+  <div class="scene ag" id="ag">
+    <div class="feeds">
+      <article class="feed"><i class="tok" aria-hidden="true"></i><div><p class="mono">From last week</p><h3>Open decisions and actions</h3><ul data-case-list="carry"><li>Margin check on service contracts</li><li>Material costs up 9%</li></ul></div></article>
+      <article class="feed blue"><i class="tok" aria-hidden="true"></i><div><p class="mono">From radar</p><h3>Signals that need a decision</h3><ul data-case-list="fresh"><li>Rival's free remote monitoring</li><li>New EU replacement rule</li></ul></div></article>
+      <article class="feed red"><i class="tok" aria-hidden="true"></i><div><p class="hand shout"><span data-case="shout">"Onboarding stalled!"</span></p><p class="mono">From across the company</p><h3>Contributor updates</h3><ul data-case-list="help"><li>Distributor onboarding stalled</li></ul></div></article>
+    </div>
+    <div class="board" id="board">
+      <div class="b-h"><p class="hand">Thursday session</p><p class="mono">09:00 · 60 min</p></div>
+      <div class="cols">
+        <div><h3 class="hand">Carry over</h3><ul class="hand" data-case-list="carry"><li>Margin check on service contracts</li><li>Material costs up 9%</li></ul></div>
+        <div class="blue"><h3 class="hand">New from radar</h3><ul class="hand" data-case-list="fresh"><li>Rival's free remote monitoring</li><li>New EU replacement rule</li></ul></div>
+        <div class="red"><h3 class="hand">Needs help now</h3><ul class="hand" data-case-list="help"><li>Distributor onboarding stalled</li></ul><p class="hand flag" data-case="flag">flagged by Operations on Tuesday</p></div>
       </div>
     </div>
-  </div>
-
-  <div style="padding-bottom: 96px;"></div>
-
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════════════
-     04 · HOW IT WORKS  ·  flywheel of five steps that compound over time.
-     ═══════════════════════════════════════════════════════════ -->
-<section id="how-it-works" class="hw-section s-white s-div">
-  <div class="pw hw-inner" style="padding-top:96px; padding-bottom:128px;">
-
-    <div style="max-width:52ch; margin: 0 auto 64px; text-align:center;">
-      <span class="ey" data-edit="hiw.eyebrow">How it works</span>
-      <h2 class="sh sh-lg" data-edit="hiw.h2" style="margin-bottom: 0;">It learns from every <span class="hl">strategy session</span>.</h2>
-    </div>
-
-    <!-- Big flywheel: 5 cards in a circle, optional centre pulse + Ovatar, dashed connecting ring -->
-    <div class="fw2-wrap">
-      <svg class="fw2-svg" viewBox="0 0 820 820" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <marker id="fw2-arr" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
-            <path d="M 0 0.5 L 6 3 L 0 5.5 z" fill="var(--p500)"/>
-          </marker>
-        </defs>
-        <!-- Dashed ring at r=288 (cards orbit at r=328 ≈ 40% of 820) -->
-        <circle class="fw2-ring" cx="410" cy="410" r="288"/>
-        <!-- Direction arc (clockwise hint at top) -->
-        <path class="fw2-arrow-arc" d="M 340 138 A 288 288 0 0 1 470 138" marker-end="url(#fw2-arr)"/>
-      </svg>
-
-      <div class="fw2-center" aria-hidden="true">
-        <div class="ov-shell">
-          <svg id="fw2-center-ov" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="color:var(--p500);">
-            <g data-ov-waves transform="translate(50 50)"></g>
-          </svg>
-        </div>
-      </div>
-
-      <!-- Node 1: top -->
-      <div class="fw2-node fw2-n1">
-        <div class="fw2-card" data-fw-step="1">
-          <span class="fw2-num">Step 01</span>
-          <p class="fw2-title" data-edit="hiw.step1.title">You open a strategy session</p>
-          <p class="fw2-body" data-edit="hiw.step1.body">A question, a challenge, a decision to make.</p>
-        </div>
-      </div>
-
-      <!-- Node 2 -->
-      <div class="fw2-node fw2-n2">
-        <div class="fw2-card" data-fw-step="2">
-          <span class="fw2-num">Step 02</span>
-          <p class="fw2-title" data-edit="hiw.step2.title">Context already loaded</p>
-          <p class="fw2-body" data-edit="hiw.step2.body">Your model, environment, and last decisions are already present.</p>
-        </div>
-      </div>
-
-      <!-- Node 3 -->
-      <div class="fw2-node fw2-n3">
-        <div class="fw2-card" data-fw-step="3">
-          <span class="fw2-num">Step 03</span>
-          <p class="fw2-title" data-edit="hiw.step3.title">You bring your judgment</p>
-          <p class="fw2-body" data-edit="hiw.step3.body">Confirm, correct, add what the AI can&rsquo;t know.</p>
-        </div>
-      </div>
-
-      <!-- Node 4 -->
-      <div class="fw2-node fw2-n4">
-        <div class="fw2-card" data-fw-step="4">
-          <span class="fw2-num">Step 04</span>
-          <p class="fw2-title" data-edit="hiw.step4.title">The output gets sharper</p>
-          <p class="fw2-body" data-edit="hiw.step4.body">Strategy grounded in your specific business.</p>
-        </div>
-      </div>
-
-      <!-- Node 5 -->
-      <div class="fw2-node fw2-n5">
-        <div class="fw2-card" data-fw-step="5">
-          <span class="fw2-num">Step 05</span>
-          <p class="fw2-title" data-edit="hiw.step5.title">Next strategy session starts smarter</p>
-          <p class="fw2-body" data-edit="hiw.step5.body">Your judgment is now part of the system.</p>
-        </div>
-      </div>
-
-      <!-- Loop cue (mobile timeline only) -->
-      <div class="fw2-loop-wrap" aria-hidden="true">
-        <span class="fw2-loop">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v5h-5"/></svg>
-          And the loop compounds
-        </span>
-      </div>
-
-    </div>
-
-    <p data-edit="hiw.caption" style="margin-top:64px;font-size:16px;line-height:1.65;color:var(--n500);max-width:60ch;text-align:center;margin-left:auto;margin-right:auto;">Strategy discipline comes built in. And when you're ready to explore what you might build next, that's coming too.</p>
-
   </div>
 </section>
 
+<section class="sec wrap dec" id="stances">
+  <div class="mid">
+    <h2>Sixty years of strategy models, boiled down to <span class="u">five moves.</span></h2>
+    <p class="sub">Every signal gets one of them. Your team decides every week, not once a year at the offsite.</p>
+  </div>
+  <div class="scene shelf" id="shelf" role="img" aria-label="A shelf of thirteen strategy books, from SWOT in 1965 to Platform Strategy in 2016, poured through a funnel and distilled into five moves."></div>
+  <p class="mv-tip" id="mv-tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9C6 5 10 3.500 14 4.500C18 5.500 20.500 9 20 13M20 13L16.500 10.500M20 13L22 9M20 15C18 19 14 20.500 10 19.500C6 18.500 3.500 15 4 11M4 11L7.500 13.500M4 11L2 15"/></svg><span>Click any move to see how it plays out for <b id="mv-for">any company</b></span></p>
+  <ol class="moves" id="moves" aria-label="The five moves. Each card flips to show an example decision."></ol>
+  <p class="hand az mv-n">one move per signal, picked every week</p>
+</section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     05 · ACCESS / CTA  ·  ink surface
-     Trust anchor → H2 → formula → button → sub-CTA
-     ═══════════════════════════════════════════════════════════ -->
-<section id="access" class="s-ink on-dark">
-  <div class="pw" style="padding-top:96px; padding-bottom:96px;">
-
-    <div style="max-width:56ch;">
-      <span class="ey ey-light" data-edit="access.eyebrow">Access</span>
-      <h2 class="sh sh-lg" data-edit="access.h2" style="color:var(--n50);margin-bottom:28px;">
-        Ready to give strategy a home?
-      </h2>
-
-      <!-- Paul's formula — verbatim, locked -->
-      <p data-edit="access.formula" style="font-size:clamp(16px,2vw,20px);line-height:1.65;color:#CCD2D7;margin:0 0 36px;max-width:50ch;">An LLM does not know your business like you do. The more you use Strapivo, the better your strategy gets.
-Your experience &amp; judgment + Strapivo = winning results.</p>
-
-      <form id="early-access-form" class="ea-form">
-        <input type="text" id="ea-name" class="ea-input" placeholder="Your name" required />
-        <input type="email" id="ea-email" class="ea-input" placeholder="Your email" required />
-        <input type="text" id="ea-org" class="ea-input ea-org" placeholder="Organization (optional)" />
-        <button type="submit" class="btn btn-primary lg on-dark ea-submit">Get early access</button>
-      </form>
-      <p id="ea-confirmation" class="ea-confirmation" style="display:none;">You're on the list! 🎉</p>
-
-      <script>
-        document.getElementById('early-access-form').addEventListener('submit', function(e) {
-          e.preventDefault();
-
-          var name = document.getElementById('ea-name').value;
-          var email = document.getElementById('ea-email').value;
-          var org = document.getElementById('ea-org').value;
-
-          // Build person properties – only include organization if the user filled it in
-          var personProperties = { name: name, email: email };
-          if (org) personProperties.organization = org;
-
-          // Submitting name + email is explicit consent for this processing, so
-          // opt in to capturing — the signup is recorded even if the visitor
-          // declined analytics cookies in the consent banner.
-          if (window.__strapivoConsent) window.__strapivoConsent.accept();
-
-          // 1. Identify the user – must happen before enrollment because
-          //    PostHog is configured with person_profiles: 'identified_only'
-          posthog.identify(email, personProperties);
-
-          // 2. Enroll the user in the early access feature
-          posthog.updateEarlyAccessFeatureEnrollment('early-access-waitlist', true);
-
-          // 3. Track the signup as a named event
-          posthog.capture('early_access_signup', personProperties);
-
-          // 4. Show confirmation, hide form
-          e.target.style.display = 'none';
-          document.getElementById('ea-confirmation').style.display = 'block';
-        });
-      </script>
-
-      <!-- Sub-CTA — honest, no timing promise -->
-      <p data-edit="access.subcta" style="font-size:13px;color:var(--n600);font-family:'JetBrains Mono',monospace;letter-spacing:0.04em;margin-top:16px;">
-        Every application is reviewed personally. We'll be in touch.
-      </p>
+<section class="memo" id="memory">
+  <div class="wrap memo-in">
+    <div class="mid">
+      <div class="scene lock" id="lock" aria-hidden="true"></div>
+      <h2>Your strategic memory, <span class="u">locked in.</span></h2>
+      <p class="sub">Your approved strategy and every decision are kept in one governed record, with who approved what.</p>
     </div>
-
-    <!-- Trust anchor — signed sign-off at the foot of the section -->
-    <div style="margin-top:96px;padding-top:32px;border-top:1px solid #1F2731;max-width:62ch;display:flex;flex-direction:column;gap:10px;">
-      <p data-edit="access.trust.label" style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--p400);margin:0;">Why we built it</p>
-      <p data-edit="access.trust.text" style="font-size:17px;line-height:1.55;color:var(--n50);margin:0;font-weight:500;letter-spacing:-0.005em;">We&rsquo;ve run strategy at board level. <span style="color:#8B919A;font-weight:400;">This is the system we wished we had.</span></p>
-    </div>
-
+    <ul class="pil">
+      <li><h3>Human in the loop</h3><p>Vivo informs, people decide. Every call stays with your leadership team.</p></li>
+      <li><h3>New weekly rituals</h3><p>Sitting down together every week turns strategy into a living habit.</p></li>
+      <li><h3>Institutional memory</h3><p>Every decision and its reasoning stay in one enterprise memory that lasts.</p></li>
+    </ul>
   </div>
 </section>
 
-</main>
+<section class="sec wrap mcp" id="mcp">
+  <div class="mid">
+    <h2>Ask Vivo <span class="u">where you work.</span></h2>
+    <p class="sub">Connect your company's tools and agents through MCP. They can ask Vivo about your strategy and get an answer tied to a decision your team approved.</p>
+  </div>
+  <div class="scene hub" id="hub">
+    <article class="hcard" data-ink="sheet shade"><h3 class="hand az">Enterprise tools</h3><ul><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5L36 4V34L4 35Z M5 12H36 M10 9H12 M16 9H18 M10 28V23 M18 28V17 M26 28V20"/></svg><div><b>Sales CRM</b><span>Prepare a quote</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6H36L35 28H18L10 35V28H4Z M11 14H29 M11 20H23"/></svg><div><b>Team chat</b><span>Check a decision</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H25L33 12V37H8Z M25 4V13H33 M14 20H27 M14 27H24"/></svg><div><b>Planning tools</b><span>Review a target</span></div></li></ul></article>
+    <div class="hmid">
+      <div class="hv"><div data-vivo data-draw></div><p>Vivo</p></div>
+      <div class="hmem" data-ink="sheet shade"><h3>Approved strategic memory</h3><p>Strategy · Success criteria · Decisions</p></div>
+    </div>
+    <article class="hcard" data-ink="sheet shade"><h3 class="hand az">Agent to agent</h3><ul><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19L19 4H35V20L20 35Z M25 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/></svg><div><b>Sales agent</b><span>Check offer terms</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18V10L20 3L35 10V18 M3 35H37 M7 30H33 M11 14V27 M20 14V27 M29 14V27"/></svg><div><b>Finance agent</b><span>Check pricing rules</span></div></li><li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9L20 3L36 9V30L20 37L4 30Z M4 9L20 16L36 9 M20 16V37 M12 6L28 12V20"/></svg><div><b>Operations agent</b><span>Plan delivery</span></div></li></ul></article>
+  </div>
+  <p class="gov"><span data-ink="under" data-w="2.6" data-c="#006FD1">They read the approved strategy. They can't change it.</span></p>
+  <div class="qa" data-ink="wash">
+    <div><p class="hand az">Sales agent asks Vivo</p><p class="qq" data-case="mq">Should I include remote monitoring in this new Q3 service contract?</p></div>
+    <div><p class="hand az">Vivo answers</p><p class="qq" data-case="ma">Yes. Include it in every new service contract from Q3.</p><p class="mono">View decision SDS-2027-014 · Approved 8 April 2027</p></div>
+  </div>
+</section>
 
-<!-- ═══════════════════════════════════════════════════════════
-     FOOTER
-     Two lines of copy. Legal, sign-in, and admin links.
-     ═══════════════════════════════════════════════════════════ -->
-<footer class="s-foot" style="color:var(--n500);">
-  <div class="pw" style="padding-top:64px; padding-bottom:64px;">
-    <div style="padding-bottom:40px;border-bottom:1px solid #141B24;margin-bottom:32px;">
-      <img src="assets/logo/strategy-mono-paper.svg" alt="Strapivo" style="height:26px;width:auto;display:block;margin-bottom:20px;">
-      <p data-edit="footer.tagline1" style="font-size:15px;line-height:1.65;color:var(--n500);max-width:48ch;margin:0 0 6px;">
-        Strapivo is a strategic intelligence platform built in Europe.
-      </p>
-      <p data-edit="footer.tagline2" style="font-size:15px;line-height:1.65;color:var(--n600);max-width:48ch;margin:0;">
-        Currently in use with selected strategy teams across Europe.
-      </p>
+<section class="black" id="signoff">
+  <div class="wrap black-in">
+    <div class="mid">
+      <h2>Vivo suggests. <span class="u" data-c="#3FA0FA">Your team signs off.</span></h2>
+      <p class="sub">Nothing in your strategy changes until your people say yes. Every suggestion shows which part of your strategy it's about, and you can open the source yourself.</p>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;">
-      <p data-edit="footer.copy" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);letter-spacing:0.06em;margin:0;">© 2026 Strapivo</p>
-      <nav style="display:flex;gap:20px;flex-wrap:wrap;" aria-label="Footer">
-        <a href="imprint.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;transition:color 150ms;" onmouseover="this.style.color='#999FA6'" onmouseout="this.style.color='var(--n600)'">Imprint</a>
-        <a href="privacy.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;transition:color 150ms;" onmouseover="this.style.color='#999FA6'" onmouseout="this.style.color='var(--n600)'">Privacy</a>
-        <a href="terms.html" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;transition:color 150ms;" onmouseover="this.style.color='#999FA6'" onmouseout="this.style.color='var(--n600)'">Terms</a>
-        <a href="/dpa" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;transition:color 150ms;" onmouseover="this.style.color='#999FA6'" onmouseout="this.style.color='var(--n600)'">DPA (draft)</a>
-        <a href="#" data-cookie-settings style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;transition:color 150ms;" onmouseover="this.style.color='#999FA6'" onmouseout="this.style.color='var(--n600)'">Cookie settings</a>
-        <a href="https://strapivo.app" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;transition:color 150ms;" onmouseover="this.style.color='#999FA6'" onmouseout="this.style.color='var(--n600)'">Sign in</a>
-        <a href="/api/auth/login" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--n600);text-decoration:none;letter-spacing:0.06em;opacity:0.3;">Admin</a>
-      </nav>
+    <div class="scene flow" id="flow">
+      <div class="fb f1" data-ink="box" data-w="2.6">
+        <div class="fring" data-vivo="small"></div>
+        <h3>Vivo suggests</h3>
+        <p data-case="record">Adapt. Include remote monitoring in every new service contract.</p>
+      </div>
+      <div class="fb f2" data-ink="box" data-w="2.6">
+        <p class="hand">Owner and Members</p>
+        <h3>Your team signs off</h3>
+        <div class="scene signs" id="signs" role="img" aria-label="Three signatures from the leadership team"></div>
+        <ul class="who"><li><b>CEO</b>Owner</li><li><b data-case="m1">Finance</b>Member</li><li><b data-case="m2">Service</b>Member</li></ul>
+      </div>
+      <div class="fb f3" data-ink="box" data-w="2.6">
+        <p class="mono">On the record</p>
+        <h3>SDS-2027-014</h3>
+        <p><span class="tag" data-st="Adapt" data-case-st="st1">Adapt</span></p>
+        <p>8 April 2027<br>confirmed by your team</p>
+      </div>
+      <div class="fb f4" data-ink="box" data-w="2" data-c="#9AA5B1">
+        <h3>Contributors</h3>
+        <p data-case="contrib">Operations sends the distributor update</p>
+      </div>
     </div>
+    <ul class="ticks">
+      <li><i data-ink="tick" data-w="3.4" data-c="#A9D6FF"></i><span>Source linked</span></li>
+      <li><i data-ink="tick" data-w="3.4" data-c="#A9D6FF"></i><span>Dated</span></li>
+      <li><i data-ink="tick" data-w="3.4" data-c="#A9D6FF"></i><span>Traced to your strategy</span></li>
+      <li><i data-ink="tick" data-w="3.4" data-c="#A9D6FF"></i><span>Confirmed by your team</span></li>
+      <li><i data-ink="tick" data-w="3.4" data-c="#A9D6FF"></i><span>On the record</span></li>
+    </ul>
+    <p class="host">You also choose where we host your data: EU-only, or in the USA.</p>
+  </div>
+</section>
+
+<section class="sec wrap team" id="team">
+  <div class="mid">
+    <h2>Made by people who've done strategy for <span class="u">20+ years.</span></h2>
+    <p class="sub">We've helped SMEs and large enterprises make hard calls. With Strapivo, your team can work like that every week.</p>
+  </div>
+  <ul class="faces">
+    <li><img src="/sketchbook/assets/team/paris.png" alt="Ink portrait of Paris Thomas" width="700" height="700" loading="lazy"><b>Paris Thomas</b><span>Founder &amp; CEO</span><p>Strategy educator and executive advisor. Advises leadership teams at Nestlé, Roche, Microsoft, and Audi; lectures at London Business School and IMD.</p></li>
+    <li><img src="/sketchbook/assets/team/mathias.png" alt="Ink portrait of Mathias Maisberger" width="700" height="700" loading="lazy"><b>Mathias Maisberger</b><span>Co-founder &amp; CTO</span><p>Enterprise software architect and product engineer. Eight years as Senior Product Engineer on the Strategyzer platform, with a background in SAP solutions architecture.</p></li>
+    <li><img src="/sketchbook/assets/team/michael.png" alt="Ink portrait of Michael N. Wilkens" width="700" height="700" loading="lazy"><b>Michael N. Wilkens</b><span>Co-founder &amp; CCO</span><p>Board chair and adviser to global enterprises. Twenty years advising Bayer, Lego, Microsoft, and UK Strategic Command; author of the Resilience Lens.</p></li>
+    <li><img src="/sketchbook/assets/team/paul.png" alt="Ink portrait of Paul Cubbon" width="700" height="700" loading="lazy"><b>Paul Cubbon</b><span>Co-founder &amp; Advisor</span><p>Award-winning professor of innovation and marketing at UBC Sauder. First site lead and Academic Director of CDL-Vancouver, after ten years in global innovation at Unilever.</p></li>
+  </ul>
+  <p class="rv">The same founding team behind <a href="https://rapidvisual.ai" target="_blank" rel="noopener">Rapid Visual</a> (started in 2024), now evolved into Strapivo.</p>
+  <p class="mid"><a class="go" data-ink="under" href="/about">Meet the team</a></p>
+</section>
+
+<section class="sec wrap">
+  <div class="book scene" id="book">
+    <article>
+      <h2>Plans start at <span class="u">€5,000 a year.</span></h2>
+      <p class="sub">Map your business with Core, or run your strategy every week with Pro. Vivo is in every plan.</p>
+      <p class="vline">Vivo is your sparring partner, the agent that knows your company better than anyone else.</p>
+      <a class="go" data-ink="under" href="/pricing">See pricing</a>
+    </article>
+    <article>
+      <ul class="plans"><li><div class="scene" data-plan="core"></div>Core</li><li><div class="scene" data-plan="pro"></div>Pro</li><li><div class="scene" data-plan="enterprise"></div>Enterprise</li></ul>
+    </article>
+  </div>
+</section>
+
+<section class="sec wrap end" id="demo">
+  <h2>Want to see Strapivo run on your own company's <span class="u">public data?</span></h2>
+  <p class="sub">Tell us your company name. Before we even meet, we will run a simulated demo using public data on your company so your team can see real signals and moves on day one. No checkout, just a conversation.</p>
+  <div class="orb"><div data-vivo data-draw></div>
+    <div class="orb-a">
+      <button type="button" class="btn" data-modal-plan="Public-data simulated demo">See a demo with your public data</button>
+      <a class="btn line" data-ink="box" data-w="2" href="/pricing">See pricing</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot wrap">
+  <div class="foot-t">
+    <a href="/" aria-label="Strapivo home"><img src="/sketchbook/assets/strapivo.svg" alt="Strapivo" width="103" height="26"></a>
+    <p>Strapivo is a strategic intelligence platform built in Europe.</p>
+    <p>Currently in use with selected strategy teams across Europe.</p>
+  </div>
+  <div class="foot-b" data-ink="rule" data-w="2.2">
+    <p class="mono">© 2026 Strapivo</p>
+    <nav aria-label="Footer"><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/dpa">DPA (draft)</a><a href="#" data-cookie-settings>Cookie settings</a><a href="https://strapivo.app">Sign in</a></nav>
   </div>
 </footer>
-
-
-<!-- ═══════════════════════════════════════════════════════════
-     Interactive behaviour (shared orb renderer lives in orb.js)
-     - Drives the sticky-scroll counter (Problem)
-     - Auto-cycles the flywheel step (How It Works)
-     ═══════════════════════════════════════════════════════════ -->
-<script>
-(function () {
-  'use strict';
-
-
-
-  /* ─── Page-stack scroll (Problem) ─────────────────────────────
-     Outer container is N × 100vh tall. Inside, a sticky panel
-     pins to the viewport. As the user scrolls, each card slides
-     up from below to cover the previous one. Mobile (≤760px)
-     falls back to a vertical stack via CSS.
-  */
-  (function pageStack() {
-    var scroll = document.getElementById('problem-sticky');
-    if (!scroll || !scroll.classList.contains('ps-scroll')) return;
-    var cards   = scroll.querySelectorAll('.ps-card');
-    var dots    = scroll.querySelectorAll('.ps-dot');
-    var n = cards.length;
-    if (n < 2) return;
-
-    /* Disable scroll-jacking on mobile (CSS already neutralised the layout) */
-    function isMobile() { return window.matchMedia('(max-width: 760px)').matches; }
-    function disabled() {
-      return isMobile() || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    }
-
-    function setHeight() {
-      if (disabled()) { scroll.style.height = ''; return; }
-      /* (n) × viewport — first card visible at entry, last card fully up at exit */
-      scroll.style.height = (n * 100) + 'vh';
-    }
-
-    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
-
-    function update() {
-      if (disabled()) {
-        cards.forEach(function (c) { c.style.transform = ''; });
-        return;
-      }
-      var rect = scroll.getBoundingClientRect();
-      var vh = window.innerHeight;
-      var total = scroll.offsetHeight - vh;
-      var passed = -rect.top;
-      if (passed < 0) passed = 0;
-      if (passed > total) passed = total;
-      var progress = total > 0 ? passed / total : 0; /* 0..1 across the whole stack */
-
-      var activeIdx = 0;
-      for (var i = 1; i < n; i++) {
-        var start = (i - 1) / (n - 1);
-        var end   = i / (n - 1);
-        var t = (progress - start) / (end - start);
-        t = Math.max(0, Math.min(1, t));
-        var eased = easeOutCubic(t);
-        cards[i].style.transform = 'translateY(' + ((1 - eased) * 110) + '%)';
-        if (eased > 0.5) activeIdx = i;
-      }
-
-      dots.forEach(function (d, i) { d.classList.toggle('active', i <= activeIdx); });
-    }
-
-    setHeight();
-    update();
-
-    var rafPending = false;
-    function onScroll() {
-      if (rafPending) return;
-      rafPending = true;
-      requestAnimationFrame(function () { update(); rafPending = false; });
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', function () { setHeight(); update(); });
-  }());
-
-
-  /* ─── Flywheel auto-cycle (How It Works) ──────────────────────
-     Highlights each step in turn so the wheel reads as "turning",
-     on desktop and mobile alike. Pointer interaction takes over and
-     pins the hovered/tapped step. Only runs while the section is in
-     view, and never under prefers-reduced-motion.
-  */
-  (function flywheel() {
-    var cards = Array.prototype.slice.call(document.querySelectorAll('.fw2-card'));
-    if (cards.length < 2) return;
-
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var idx = 0, timer = null, paused = false;
-
-    function setActive(i) {
-      cards.forEach(function (c, k) { c.classList.toggle('is-active', k === i); });
-    }
-    function tick() {
-      if (paused) return;
-      setActive(idx);
-      idx = (idx + 1) % cards.length;
-    }
-    function start() { if (timer || reduce) return; tick(); timer = setInterval(tick, 2200); }
-    function stop() { if (timer) { clearInterval(timer); timer = null; } }
-
-    cards.forEach(function (c, i) {
-      c.addEventListener('mouseenter', function () { paused = true; setActive(i); });
-      c.addEventListener('mouseleave', function () { paused = false; idx = (i + 1) % cards.length; });
-      c.addEventListener('click', function () { paused = true; setActive(i); });
-    });
-
-    var section = document.getElementById('how-it-works');
-    if ('IntersectionObserver' in window && section) {
-      new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { e.isIntersecting ? start() : stop(); });
-      }, { threshold: 0.25 }).observe(section);
-    } else {
-      start();
-    }
-  }());
-
-}());
-</script>
-
-<!-- Session-UI mock renderer -->
-<script src="session-ui.js"></script>
-
-<!-- Admin CMS bootstrap — only loads for authenticated admins -->
-<script>
-  (function () {
-    function getCookie(name) {
-      return (document.cookie.split(';').map(function (c) { return c.trim(); }).find(function (c) { return c.startsWith(name + '='); }) || '').split('=')[1] || '';
-    }
-    if (getCookie('admin_hint') === '1') {
-      var s = document.createElement('script');
-      s.src = '/admin.js';
-      s.defer = true;
-      document.head.appendChild(s);
-    }
-  })();
-</script>
-
-
-<script defer src="consent.js"></script>
-
 </body>
 </html>
