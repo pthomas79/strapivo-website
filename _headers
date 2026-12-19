@@ -1,0 +1,6 @@
+# Carry over the Vercel X-Robots-Tag rules for the /v3 design archive.
+/v3
+  X-Robots-Tag: noindex, nofollow
+
+/v3/*
+  X-Robots-Tag: noindex, nofollow

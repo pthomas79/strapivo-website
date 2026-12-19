@@ -1,0 +1,32 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "strapivo-website",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.01
+    }
+  },
+  "vars": {
+    // Non-secret placeholder. Replace this URL in the Cloudflare dashboard
+    // (or override it per environment) before lead delivery can succeed.
+    "STAVROS_WEBHOOK_URL": "https://example.invalid/stavros-lead-webhook"
+  }
+  // STAVROS_WEBHOOK_SECRET must be set as an encrypted Worker secret on Cloudflare.
+  // Never put the real secret in git, wrangler.jsonc, or any committed file.
+  // Set it with: npx wrangler secret put STAVROS_WEBHOOK_SECRET
+  // For local wrangler dev, put it in .dev.vars (gitignored), never in this file.
+}

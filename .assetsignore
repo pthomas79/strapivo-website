@@ -1,0 +1,30 @@
+# Replaces .vercelignore for Cloudflare Workers Static Assets.
+# Wrangler will not upload files that match these gitignore-style rules.
+
+# Non-public project files and folders
+.git/
+.github/
+.wrangler/
+node_modules/
+archive/
+memory/
+api/
+src/
+*.md
+.gitignore
+.assetsignore
+.vercelignore
+.DS_Store
+package.json
+package-lock.json
+wrangler.jsonc
+wrangler.toml
+vercel.json
+.dev.vars
+.dev.vars.*
+consent.js
+
+# 27.37 MiB exceeds Cloudflare's 25 MiB static asset file limit.
+# The homepage player loads this video from R2 instead:
+# https://media.strapivo.com/explainer.mp4
+sketchbook/assets/explainer.mp4
