@@ -1,0 +1,31 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "strapivo-website",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.01
+    }
+  },
+  "vars": {
+    // Non-secret webhook URL. Keep it in wrangler.jsonc so deploys do not overwrite it.
+    "STAVROS_WEBHOOK_URL": "https://api2.cursor.sh/automations/webhook/a49feed1-9762-50af-9f73-893c1e68001c"
+  }
+  // STAVROS_WEBHOOK_SECRET must be set as an encrypted Worker secret on Cloudflare.
+  // Never put the real secret in git, wrangler.jsonc, or any committed file.
+  // Set it with: npx wrangler secret put STAVROS_WEBHOOK_SECRET
+  // For local wrangler dev, put it in .dev.vars (gitignored), never in this file.
+}
