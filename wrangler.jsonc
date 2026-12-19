@@ -21,9 +21,8 @@
     }
   },
   "vars": {
-    // Non-secret placeholder. Replace this URL in the Cloudflare dashboard
-    // (or override it per environment) before lead delivery can succeed.
-    "STAVROS_WEBHOOK_URL": "https://example.invalid/stavros-lead-webhook"
+    // Non-secret webhook URL. Keep it in wrangler.jsonc so deploys do not overwrite it.
+    "STAVROS_WEBHOOK_URL": "https://api2.cursor.sh/automations/webhook/a49feed1-9762-50af-9f73-893c1e68001c"
   }
   // STAVROS_WEBHOOK_SECRET must be set as an encrypted Worker secret on Cloudflare.
   // Never put the real secret in git, wrangler.jsonc, or any committed file.

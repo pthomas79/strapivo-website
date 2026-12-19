@@ -5,11 +5,12 @@
  * POST /api/lead validates a conversation request and forwards it to Stavros.
  *
  * Outbound webhook signing (HMAC-SHA256, not Bearer):
- *   X-Strapivo-Event-Id:   <eventId>
- *   X-Strapivo-Timestamp:  <submittedAt ISO-8601>
- *   X-Strapivo-Signature:  sha256=<hex HMAC-SHA256 of `${timestamp}.${eventId}.${rawBody}`>
+ *   X-Hub-Signature-256:   sha256=<lowercase hex HMAC-SHA256 of rawBody>
+ *   X-Strapivo-Event-Id:   <eventId> (informational)
+ *   X-Strapivo-Timestamp:  <submittedAt ISO-8601> (informational)
+ * HMAC-SHA256 is computed over ONLY the exact UTF-8 JSON string being POSTed.
  * The HMAC key is env.STAVROS_WEBHOOK_SECRET, which must be an encrypted Worker secret.
- * Bearer auth is not used: a static token would not bind the signature to this payload.
+ * Bearer auth is not used.
  */
 
 const MAX_BODY_BYTES = 8 * 1024;
@@ -109,7 +110,7 @@ async function handleLead(request, env) {
 
   let signature;
   try {
-    signature = await hmacSha256Hex(webhookSecret, `${submittedAt}.${eventId}.${body}`);
+    signature = await hmacSha256Hex(webhookSecret, body);
   } catch (err) {
     console.error(JSON.stringify({
       message: "failed to sign lead webhook",
@@ -125,9 +126,9 @@ async function handleLead(request, env) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
+        "X-Hub-Signature-256": `sha256=${signature}`,
         "X-Strapivo-Event-Id": eventId,
-        "X-Strapivo-Timestamp": submittedAt,
-        "X-Strapivo-Signature": `sha256=${signature}`
+        "X-Strapivo-Timestamp": submittedAt
       },
       body
     });
