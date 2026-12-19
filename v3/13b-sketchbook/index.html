@@ -52,9 +52,6 @@
         <button type="button" class="btn" data-modal-plan="General conversation">Start a conversation</button>
         <a class="btn line" data-ink="box" data-w="2" href="/v3/13b-sketchbook/pricing">See pricing</a>
       </div>
-      <!-- The walkthrough video. Put its address in data-video: an .mp4 or .webm file, or an embed link from a video host.
-           While data-video is empty, the dialog shows a "coming soon" frame. -->
-      <button type="button" class="chip scene" id="chip" data-video="/sketchbook/assets/explainer.mp4" data-poster="/sketchbook/assets/explainer-poster.jpg" aria-haspopup="dialog"><span class="play" aria-hidden="true"></span>Watch 2-min walkthrough</button>
     </div>
     <div class="hero-r">
       <div class="hring" data-vivo data-draw></div>
@@ -64,6 +61,22 @@
     </div>
   </main>
 </div>
+
+<section class="wrap explainer" aria-label="Explainer video">
+  <figure class="band" data-ink="rule" data-w="2.2">
+    <div class="player scene" id="player" data-video="/sketchbook/assets/explainer.mp4" data-poster="/sketchbook/assets/explainer-poster.jpg">
+      <button type="button" class="player-trigger" aria-label="Play 2-minute explainer video">
+        <img class="player-poster" src="/sketchbook/assets/explainer-poster.jpg" alt="Strapivo 2-minute explainer preview: Radar watches, Vivo clears the noise" width="1280" height="720">
+        <span class="play" aria-hidden="true"></span>
+      </button>
+    </div>
+    <figcaption class="caption">
+      <strong>See how it works</strong>
+      <span class="mono">2-minute explainer</span>
+      <div class="pointer scene" id="pointer" aria-hidden="true"></div>
+    </figcaption>
+  </figure>
+</section>
 
 <section class="wrap trust" aria-label="Trusted by">
   <h2><span class="u" data-w="2.2">Trusted by</span></h2>

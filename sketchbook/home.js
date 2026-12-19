@@ -13,42 +13,36 @@ I.stage($('#notes'),function(h,W){
   sc.show($('.n2'));
   return sc;
 });
-/* ---------- the walkthrough: a small pill under the buttons, and the dialog it opens ---------- */
-var chip=$('#chip');
-if(chip){
-  /* one thin pen line round the pill */
-  I.stage(chip,function(h,W){
-    var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:1500}),r=(H-2)/2;sc.t=.7;
-    return sc.ink('M'+(r+2)+' 1H'+(W-r-1)+'a'+r+' '+r+' 0 0 1 0 '+2*r+'H'+(r+2)+'a'+r+' '+r+' 0 0 1 0 '+(-2*r),{w:1.55,wob:.62});
-  });
-  /* The dialog borrows the paper, frame, close button and backdrop of the conversation form (.md in ink.css).
-     The video's address is VIDEO_URL, read from data-video on the pill in index.html. Empty means "coming soon". */
-  var VIDEO_URL=(chip.dataset.video||'').trim(),VIDEO_POSTER=(chip.dataset.poster||'').trim(),isFile=/\.(mp4|webm|ogv|mov)(\?|#|$)/i.test(VIDEO_URL);
-  var vd=document.createElement('dialog');vd.className='md vid';vd.id='watch';vd.setAttribute('aria-labelledby','vid-h');
-  vd.innerHTML='<div class="md-sheet" data-ink="box shade" data-w="2.6">'
-   +'<button type="button" class="md-x" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5.4L19 18.8M18.6 5L5.3 19"/></svg></button>'
-   +'<h3 id="vid-h">Strapivo in two minutes</h3>'
-   +'<div class="vid-f"></div>'
-   +'<p class="vid-n"></p></div>';
-  document.body.appendChild(vd);
-  var vf=vd.querySelector('.vid-f'),vn=vd.querySelector('.vid-n');
-  function vfill(){
-    var m;vf.textContent='';
-    if(!VIDEO_URL){vf.innerHTML='<div class="vid-soon"><span class="play" aria-hidden="true"></span><p class="hand az">Explainer video coming soon</p></div>';vn.textContent='A two-minute walkthrough of one week with Strapivo.';return}
-    if(isFile){m=document.createElement('video');m.controls=true;m.autoplay=true;m.playsInline=true;m.preload='metadata';if(VIDEO_POSTER)m.poster=VIDEO_POSTER}
-    else{m=document.createElement('iframe');m.allow='autoplay; fullscreen; picture-in-picture';m.allowFullscreen=true;m.title='Strapivo walkthrough video'}
-    m.src=VIDEO_URL;vf.appendChild(m);vn.textContent='';vn.hidden=true;
+/* ---------- Hero 02: dedicated explainer band with inline 16:9 player ---------- */
+var player=$('#player');
+if(player){
+  I.stage(player,function(h,W){
+    var H=h.offsetHeight,s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:1500});sc.t=.25;
+    sc.box(0,0,W,H,{w:2.7}).hatch([[W+3,8],[W+11,16],[W+11,H+11],[12,H+11],[5,H+3],[W+3,H+3]],{g:5,w:1.2,o:.56});
+    return sc;
+  },{near:true});
+  var trigger=player.querySelector('.player-trigger');
+  if(trigger){
+    trigger.addEventListener('click',function(){
+      var src=(player.dataset.video||'').trim(),poster=(player.dataset.poster||'').trim();
+      if(!src)return;
+      var v=document.createElement('video');
+      v.controls=true;v.autoplay=true;v.playsInline=true;v.preload='metadata';
+      if(poster)v.poster=poster;
+      v.src=src;
+      trigger.replaceWith(v);
+      var p=v.play();if(p&&p.catch)p.catch(function(){});
+    });
   }
-  function vshut(){vf.textContent='';document.documentElement.classList.remove('md-open');chip.focus()}
-  function vclose(){if(vd.close)vd.close();else{vd.removeAttribute('open');vshut()}}
-  chip.addEventListener('click',function(){
-    vfill();if(vd.showModal){if(!vd.open)vd.showModal()}else vd.setAttribute('open','');
-    document.documentElement.classList.add('md-open');I.refresh();
-    setTimeout(function(){vd.querySelector('.md-x').focus()},60);
-  });
-  /* Escape closes a dialog by itself; so does a click on the backdrop or the cross. Closing empties the frame, which stops the video. */
-  vd.addEventListener('close',vshut);
-  vd.addEventListener('click',function(e){if(e.target===vd||e.target.closest('.md-x'))vclose()});
+}
+var pointer=$('#pointer');
+if(pointer){
+  I.stage(pointer,function(h,W){
+    var H=h.offsetHeight;if(!W||!H)return new I.Scene(I.fresh(h,1,1));
+    var s=I.fresh(h,W,H),sc=new I.Scene(s,{speed:1200});sc.t=.35;
+    sc.arrow('M145 4 Q130 82 4 52',{w:2.6,h:16,c:'#006FD1'});
+    return sc;
+  },{near:true});
 }
 
 /* ---------- the annual plan on a flipchart, crossed out ---------- */

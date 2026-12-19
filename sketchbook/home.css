@@ -3,7 +3,7 @@
 .hero{position:relative;overflow:hidden}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%}
 .hero .top nav a{position:relative}
-.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:22px;padding-bottom:88px;min-height:min(800px,calc(100vh - 90px))}
+.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:28px;padding-bottom:44px;min-height:0}
 .hero-t{position:relative;z-index:2}
 .hero h1{font-size:clamp(50px,6.5vw,94px)}
 .upd{display:flex;align-items:center;gap:16px;margin-top:16px;font-size:clamp(27px,2.9vw,42px);line-height:1.2;letter-spacing:-.025em;color:rgba(10,10,10,.7)}
@@ -13,31 +13,31 @@
 .still .live::after{animation:none}
 .hero .sub{margin-top:30px}
 .acts{display:flex;flex-wrap:wrap;gap:20px;margin-top:34px}
-/* the walkthrough pill: a small play circle and a line of text; home.js draws the pen line round it */
-.chip{display:flex;align-items:center;gap:11px;width:fit-content;margin-top:28px;padding:8px 18px 8px 10px;color:var(--ink);font:500 16px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.01em;background:none;border:0;border-radius:24px;cursor:pointer;-webkit-appearance:none;appearance:none;transition:color .15s,transform .15s}
-.chip:hover{color:var(--az);transform:translateY(-1px)}
-.chip:focus-visible{border-radius:24px}
-.play{display:grid;place-items:center;flex:none;width:29px;aspect-ratio:1;border-radius:50%;background:var(--az)}
-.play::before{content:"";border:solid transparent;border-width:5px 0 5px 8px;border-left-color:#fff;margin-left:2px}
-/* the dialog the pill opens: the conversation form's sheet (.md in ink.css), wider, holding one 16:9 frame */
-.md.vid{width:min(900px,calc(100vw - 20px))}
-.vid .md-sheet{padding:30px 34px 32px}
-.vid h3{font-size:26px;letter-spacing:-.025em;padding-right:44px}
-.vid-f{aspect-ratio:16/9;margin-top:20px;background:var(--paper);display:grid}
-.vid-f video,.vid-f iframe{display:block;width:100%;height:100%;border:0;background:var(--paper)}
-.vid-soon{display:grid;place-content:center;justify-items:center;gap:18px;background:#E8F2FB;border:2px dashed #90B4D2;text-align:center;padding:20px}
-.vid-soon .play{width:74px;opacity:.9}.vid-soon .play::before{border-width:13px 0 13px 21px;margin-left:6px}
-.vid-soon .hand{font-size:36px;line-height:1}
-.vid-n{font-size:16px;line-height:1.5;color:var(--soft);margin-top:14px}
+/* Hero 02: dedicated explainer band below the hand-drawn rule */
+.band{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(44px,7.5vw,112px);padding:54px 0 58px;margin:0}
+.band .player{position:relative;flex:0 1 672px;width:100%;max-width:672px;aspect-ratio:16/9;background:var(--paper)}
+.band .player>svg.ink{z-index:2;pointer-events:none}
+.player-trigger{position:relative;z-index:1;display:block;width:100%;height:100%;padding:0;margin:0;border:0;background:var(--paper);cursor:pointer;overflow:hidden;-webkit-appearance:none;appearance:none}
+.player-trigger:focus-visible{outline:3px solid var(--az);outline-offset:6px}
+.player-poster{display:block;width:100%;height:100%;object-fit:cover;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.player-trigger:hover .player-poster{transform:scale(1.015)}
+.player-trigger .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:74px;aspect-ratio:1;border-radius:50%;background:var(--az);transition:background .2s,transform .2s}
+.player-trigger .play::before{content:"";border:solid transparent;border-width:13px 0 13px 21px;border-left-color:#fff;margin-left:6px}
+.player-trigger:hover .play{background:var(--az7);transform:translate(-50%,-50%) scale(1.06)}
+.band .player video{position:relative;z-index:1;display:block;width:100%;height:100%;border:0;background:var(--paper)}
+.band .caption{flex:0 0 auto;margin:0;color:var(--soft)}
+.band .caption strong{display:block;font:500 clamp(30px,3vw,42px)/1.2 Inter,system-ui,sans-serif;letter-spacing:-.035em;color:var(--ink);margin-bottom:10px}
+.band .caption .mono{display:block;font-size:18px;line-height:1.4;color:var(--soft)}
+.band .pointer{height:84px;width:160px;margin-top:12px}
 .hero-r{position:relative;height:600px}
 .hring{position:absolute;width:500px;left:50%;top:50%;margin:-250px 0 0 -250px}
 .hero-r .hand{position:absolute;margin:0;font-size:33px}
 .n1{right:-14px;top:-12px}.n2{left:50%;top:50%;margin:-38px 0 0 -130px!important;text-align:center;width:260px;font-size:40px!important}
 .notes{position:absolute;inset:0}
 @media(min-width:1400px){
- /* the hero with the pill: a shorter left column, so the page sits tighter round a slightly larger ring */
- .hero-in{min-height:0;padding-top:54px;padding-bottom:68px}.hero .sub{max-width:555px}
- .hero-r{height:590px}.hring{width:532px;margin:-266px 0 0 -266px}}
+ /* Hero 02: tight hero above the dedicated explainer band */
+ .hero-in{min-height:0;padding-top:36px;padding-bottom:40px}.hero .sub{max-width:555px}
+ .hero-r{height:550px}.hring{width:496px;margin:-248px 0 0 -248px}}
 /* trusted */
 .trust{padding-top:26px}
 .trust h2{font-size:19px;letter-spacing:-.01em;margin-bottom:34px;text-align:center}
@@ -164,7 +164,7 @@
 @media(max-width:899px){
  .hero-in{display:block;padding-top:14px;padding-bottom:26px;min-height:0}
  .hero-r{height:430px;margin-top:34px}.hring{width:330px;margin:-165px 0 0 -165px}.hero-r .hand{font-size:28px}.n1{right:0;top:-6px}.n2{margin:-32px 0 0 -130px!important;font-size:33px!important}
- .chip{margin-top:26px}
+ .band{flex-direction:column-reverse;align-items:stretch;gap:22px;padding:34px 10px 40px 0}.band .player{flex:none;max-width:100%}.band .caption{text-align:left}.band .pointer{display:none}
  .logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:30px 44px}.logos ul{display:contents}.logos img{width:calc(var(--w)*.86px)}
  .prob-g,.viv,.inbox-h{grid-template-columns:minmax(0,1fr);gap:40px}
  .pil{grid-template-columns:minmax(0,1fr);gap:36px;max-width:620px;margin-left:auto;margin-right:auto}
@@ -183,7 +183,7 @@
  .sec{padding-top:64px;padding-bottom:22px}h2,.end h2{font-size:32px}.sub,.mid .sub{font-size:17px;line-height:1.5;margin-top:16px;text-wrap:balance}
  .hero h1{font-size:49px}.upd{font-size:26px;gap:13px;margin-top:10px}.live{width:11px;height:11px}.hero .sub{margin-top:20px;text-wrap:pretty}
  .acts{gap:14px;margin-top:24px;flex-wrap:nowrap}.acts .btn{font-size:16px;padding:14px 17px 15px;white-space:nowrap}
- .chip{margin-top:22px}.vid .md-sheet{padding:24px 18px 22px}.vid h3{font-size:21px}.vid-f{margin-top:16px}.vid-soon{gap:12px}.vid-soon .play{width:54px}.vid-soon .play::before{border-width:9px 0 9px 15px;margin-left:4px}.vid-soon .hand{font-size:28px}.vid-n{font-size:15px}
+ .band{gap:18px;padding:28px 10px 32px 0}.band .caption strong{font-size:28px;margin-bottom:6px}.band .caption .mono{font-size:15px}.player-trigger .play{width:58px}.player-trigger .play::before{border-width:10px 0 10px 16px;margin-left:5px}
  .hero-in{padding-bottom:10px}.hero-r{height:362px;margin-top:22px}.hring{width:284px;margin:-132px 0 0 -142px}.n2{margin:-20px 0 0 -130px!important;font-size:30px!important}
  .trust{padding-top:18px}.trust h2{margin-bottom:20px;font-size:17px}.logos{gap:20px 26px}.logos img{width:calc(var(--w)*.6px)}
  .prob-g,.viv,.inbox-h{gap:26px}
